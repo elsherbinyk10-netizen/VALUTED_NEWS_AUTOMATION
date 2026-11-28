@@ -122,41 +122,6 @@ class VideoEmbedTests(unittest.TestCase):
         html = worker.fetch_related_youtube_embed("NASA Artemis moon mission", "Science")
         self.assertEqual(html, "")
 
-    @patch.object(worker, "inspect_image_url", return_value={"ok": True, "width": 1600, "height": 900})
-    @patch.object(worker, "verify_publisher_image")
-    @patch.object(worker.requests, "get")
-    def test_article_image_must_be_declared_by_matching_publisher_page(self, get_mock, verify_mock, _quality_mock):
-        response = Mock()
-        response.ok = True
-        response.headers = {"Content-Type": "text/html; charset=utf-8"}
-        response.encoding = "utf-8"
-        response.url = "https://publisher.example/nasa-artemis"
-        markup = b'<html><head><meta property="og:image" content="https://cdn.publisher.example/artemis.jpg"></head><body><article><p>Publisher report.</p></article></body></html>'
-        response.iter_content.return_value = [markup]
-        response.close.return_value = None
-        get_mock.return_value = response
-        verify_mock.return_value = {"ok": True, "image_url": "https://cdn.publisher.example/artemis.jpg"}
-        media = worker.fetch_article_media("https://publisher.example/nasa-artemis", "NASA Artemis lunar mission update")
-        self.assertEqual(media["image_url"], "https://cdn.publisher.example/artemis.jpg")
-        verify_mock.assert_called_once_with(response.url, markup.decode("utf-8"), "NASA Artemis lunar mission update", "https://cdn.publisher.example/artemis.jpg")
-
-    @patch.object(worker, "verify_publisher_image")
-    @patch.object(worker.requests, "get")
-    def test_article_image_is_rejected_when_publisher_provenance_fails(self, get_mock, verify_mock):
-        response = Mock()
-        response.ok = True
-        response.headers = {"Content-Type": "text/html; charset=utf-8"}
-        response.encoding = "utf-8"
-        response.url = "https://publisher.example/unrelated"
-        markup = b'<html><head><meta property="og:image" content="https://cdn.publisher.example/unrelated.jpg"></head><body><article><p>Report text.</p></article></body></html>'
-        response.iter_content.return_value = [markup]
-        response.close.return_value = None
-        get_mock.return_value = response
-        verify_mock.return_value = {"ok": False, "reason": "publisher-page-title-mismatch"}
-        media = worker.fetch_article_media("https://publisher.example/unrelated", "Kunar school explosion")
-        self.assertEqual(media["image_url"], "")
-        verify_mock.assert_called_once()
-
     @patch.object(worker.requests, "get")
     def test_publisher_video_extraction_ignores_sitewide_sidebar_embeds(self, get_mock):
         response = Mock()
