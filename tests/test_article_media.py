@@ -10,7 +10,7 @@ class ArticleMediaExtractionTests(unittest.TestCase):
     @patch("news_worker.inspect_image_url", return_value={"ok": True, "width": 1600, "height": 900})
     @patch("news_worker.requests.get")
     def test_extracts_high_resolution_image_from_json_ld(self, get_mock, inspect_mock, publisher_video, official_video):
-        markup = """<html><head><script type="application/ld+json">
+        markup = """<html><head><meta property="og:title" content="A publisher story"><script type="application/ld+json">
         {"@context":"https://schema.org","@type":"NewsArticle",
          "image":{"@type":"ImageObject","url":"https://images.publisher.example/story-1600x900.jpg"}}
         </script></head><body><article><p>This is the article body with enough text to be extracted safely.</p></article></body></html>"""
