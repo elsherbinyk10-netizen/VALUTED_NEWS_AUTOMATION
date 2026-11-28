@@ -57,4 +57,4 @@ The workflow runs three primary publishing windows daily (06:17, 12:17, and 18:1
 - The daily collector now includes 33 major-city discovery desks plus country desks across the existing international feed list.
 - Google News RSS is discovery-only: each candidate must resolve to a direct article on the approved publisher allowlist before article text, artwork, video, duplicate and editorial checks are applied. Aggregator pages are never credited as the publisher.
 - Country and city context from the selected desk is added to Shopify tags, even when the headline omits the location. The normal cap remains up to 5 verified articles per run, on the existing Cairo-time schedule.
-- Google Trends discovery now checks 29 country markets. The existing age, duplicate, risk, source-text, image and playable-video gates remain mandatory.
+- Google Trends discovery now checks 30 country markets. The existing age, duplicate, risk, source-text, image and playable-video gates remain mandatory.
