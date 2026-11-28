@@ -16,6 +16,7 @@ from article_quality import repair_mojibake, text_integrity_issues, seo_descript
 from image_quality import inspect_image_url
 from publisher_video import fetch_publisher_video, _trusted_player_url
 from official_channel_video import fetch_official_channel_video
+from publisher_image_policy import verify_publisher_image
 from dateutil import parser as dateparser
 
 ROOT = Path(__file__).resolve().parent
@@ -620,6 +621,16 @@ def fetch_article_media(source_url, story_title=""):
                         stack.extend(node)
                 if image_url:
                     break
+
+        # A current-news featured image must be declared by the exact cited publisher page.
+        # RSS thumbnails are discovery metadata, not sufficient image provenance.
+        if image_url and story_title:
+            provenance = verify_publisher_image(response.url, markup, story_title, image_url)
+            if not provenance.get("ok"):
+                logging.info("Publisher image provenance rejected for %s: %s", story_title, provenance.get("reason"))
+                image_url = ""
+            else:
+                image_url = provenance["image_url"]
 
         # Enforce real source dimensions; reject tiny thumbnails rather than enlarging them.
         if image_url:
@@ -1483,11 +1494,14 @@ def main():
             # Resolve all media from the exact cited publisher page. Publisher-page
             # video embeds may be used; search-result videos are never attached.
             media = fetch_article_media(item["url"], item["title"])
-            if item.get("image_url") and not inspect_image_url(item["image_url"]).get("ok"):
-                logging.info("RSS thumbnail below quality threshold; replacing from publisher metadata: %s", item["title"])
-                item["image_url"] = ""
-            if (not item.get("image_url") or image_url_is_generic(item.get("image_url"))) and media.get("image_url") and not image_url_is_generic(media.get("image_url")):
-                item["image_url"] = media["image_url"]
+            # Only use a featured image verified against the exact cited publisher page.
+            # RSS thumbnails are discovery metadata, not sufficient image provenance.
+            rss_image = item.get("image_url", "")
+            item["image_url"] = media.get("image_url", "")
+            if rss_image and not item["image_url"]:
+                logging.warning("RSS thumbnail rejected because no matching publisher-declared hero image was verified: %s", item["title"])
+            elif item["image_url"]:
+                logging.info("Verified publisher-declared featured image: %s", item["title"])
             if len(clean_text(item.get("description", "")).split()) < 120 and len(clean_text(media.get("article_text", "")).split()) >= 120:
                 item["description"] = media["article_text"]
                 logging.info("Recovered full source-page text for candidate: %s", item["title"])
