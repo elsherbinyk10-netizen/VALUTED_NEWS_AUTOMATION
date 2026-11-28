@@ -1262,5 +1262,261 @@
     "country": "Mexico",
     "city": "Monterrey",
     "discovery_only": true
+  },
+  {
+    "name": "Google News Rabat City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Rabat%22&hl=en-MA&gl=MA&ceid=MA:en",
+    "category": "World",
+    "country": "Morocco",
+    "city": "Rabat",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Dakar City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Dakar%22&hl=en-SN&gl=SN&ceid=SN:en",
+    "category": "World",
+    "country": "Senegal",
+    "city": "Dakar",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Abidjan City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Abidjan%22&hl=en-CI&gl=CI&ceid=CI:en",
+    "category": "World",
+    "country": "Côte d’Ivoire",
+    "city": "Abidjan",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Kampala City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Kampala%22&hl=en-UG&gl=UG&ceid=UG:en",
+    "category": "World",
+    "country": "Uganda",
+    "city": "Kampala",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Lusaka City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Lusaka%22&hl=en-ZM&gl=ZM&ceid=ZM:en",
+    "category": "World",
+    "country": "Zambia",
+    "city": "Lusaka",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Harare City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Harare%22&hl=en-ZW&gl=ZW&ceid=ZW:en",
+    "category": "World",
+    "country": "Zimbabwe",
+    "city": "Harare",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Maputo City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Maputo%22&hl=en-MZ&gl=MZ&ceid=MZ:en",
+    "category": "World",
+    "country": "Mozambique",
+    "city": "Maputo",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Luanda City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Luanda%22&hl=en-AO&gl=AO&ceid=AO:en",
+    "category": "World",
+    "country": "Angola",
+    "city": "Luanda",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Yaounde City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Yaounde%22&hl=en-CM&gl=CM&ceid=CM:en",
+    "category": "World",
+    "country": "Cameroon",
+    "city": "Yaounde",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Almaty City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Almaty%22&hl=en-KZ&gl=KZ&ceid=KZ:en",
+    "category": "World",
+    "country": "Kazakhstan",
+    "city": "Almaty",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Tashkent City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Tashkent%22&hl=en-UZ&gl=UZ&ceid=UZ:en",
+    "category": "World",
+    "country": "Uzbekistan",
+    "city": "Tashkent",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Bishkek City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Bishkek%22&hl=en-KG&gl=KG&ceid=KG:en",
+    "category": "World",
+    "country": "Kyrgyzstan",
+    "city": "Bishkek",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Ulaanbaatar City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Ulaanbaatar%22&hl=en-MN&gl=MN&ceid=MN:en",
+    "category": "World",
+    "country": "Mongolia",
+    "city": "Ulaanbaatar",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Yerevan City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Yerevan%22&hl=en-AM&gl=AM&ceid=AM:en",
+    "category": "World",
+    "country": "Armenia",
+    "city": "Yerevan",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Baku City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Baku%22&hl=en-AZ&gl=AZ&ceid=AZ:en",
+    "category": "World",
+    "country": "Azerbaijan",
+    "city": "Baku",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Tbilisi City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Tbilisi%22&hl=en-GE&gl=GE&ceid=GE:en",
+    "category": "World",
+    "country": "Georgia",
+    "city": "Tbilisi",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Belgrade City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Belgrade%22&hl=en-RS&gl=RS&ceid=RS:en",
+    "category": "World",
+    "country": "Serbia",
+    "city": "Belgrade",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Budapest City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Budapest%22&hl=en-HU&gl=HU&ceid=HU:en",
+    "category": "World",
+    "country": "Hungary",
+    "city": "Budapest",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Bucharest City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Bucharest%22&hl=en-RO&gl=RO&ceid=RO:en",
+    "category": "World",
+    "country": "Romania",
+    "city": "Bucharest",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Sofia City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Sofia%22&hl=en-BG&gl=BG&ceid=BG:en",
+    "category": "World",
+    "country": "Bulgaria",
+    "city": "Sofia",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Helsinki City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Helsinki%22&hl=en-FI&gl=FI&ceid=FI:en",
+    "category": "World",
+    "country": "Finland",
+    "city": "Helsinki",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Reykjavik City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Reykjavik%22&hl=en-IS&gl=IS&ceid=IS:en",
+    "category": "World",
+    "country": "Iceland",
+    "city": "Reykjavik",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Lisbon City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Lisbon%22&hl=en-PT&gl=PT&ceid=PT:en",
+    "category": "World",
+    "country": "Portugal",
+    "city": "Lisbon",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Porto City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Porto%22&hl=en-PT&gl=PT&ceid=PT:en",
+    "category": "World",
+    "country": "Portugal",
+    "city": "Porto",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Rotterdam City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Rotterdam%22&hl=en-NL&gl=NL&ceid=NL:en",
+    "category": "World",
+    "country": "Netherlands",
+    "city": "Rotterdam",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Tel Aviv City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Tel%20Aviv%22&hl=en-IL&gl=IL&ceid=IL:en",
+    "category": "World",
+    "country": "Israel",
+    "city": "Tel Aviv",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Ankara City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Ankara%22&hl=en-TR&gl=TR&ceid=TR:en",
+    "category": "World",
+    "country": "Turkey",
+    "city": "Ankara",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Izmir City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Izmir%22&hl=en-TR&gl=TR&ceid=TR:en",
+    "category": "World",
+    "country": "Turkey",
+    "city": "Izmir",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News San Diego City Desk",
+    "url": "https://news.google.com/rss/search?q=%22San%20Diego%22&hl=en-US&gl=US&ceid=US:en",
+    "category": "World",
+    "country": "United States",
+    "city": "San Diego",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Dallas City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Dallas%22&hl=en-US&gl=US&ceid=US:en",
+    "category": "World",
+    "country": "United States",
+    "city": "Dallas",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Philadelphia City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Philadelphia%22&hl=en-US&gl=US&ceid=US:en",
+    "category": "World",
+    "country": "United States",
+    "city": "Philadelphia",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Denver City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Denver%22&hl=en-US&gl=US&ceid=US:en",
+    "category": "World",
+    "country": "United States",
+    "city": "Denver",
+    "discovery_only": true
   }
 ]
