@@ -273,5 +273,269 @@
     "name": "Google News Ukraine Country Desk",
     "url": "https://news.google.com/rss?hl=en-UA&gl=UA&ceid=UA:en",
     "category": "World"
+  },
+  {
+    "name": "Google News Cairo City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Cairo%22&hl=en-EG&gl=EG&ceid=EG:en",
+    "category": "World",
+    "country": "Egypt",
+    "city": "Cairo",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Alexandria City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Alexandria%22&hl=en-EG&gl=EG&ceid=EG:en",
+    "category": "World",
+    "country": "Egypt",
+    "city": "Alexandria",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Riyadh City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Riyadh%22&hl=en-SA&gl=SA&ceid=SA:en",
+    "category": "World",
+    "country": "Saudi Arabia",
+    "city": "Riyadh",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Jeddah City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Jeddah%22&hl=en-SA&gl=SA&ceid=SA:en",
+    "category": "World",
+    "country": "Saudi Arabia",
+    "city": "Jeddah",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Dubai City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Dubai%22&hl=en-AE&gl=AE&ceid=AE:en",
+    "category": "World",
+    "country": "United Arab Emirates",
+    "city": "Dubai",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Abu Dhabi City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Abu%20Dhabi%22&hl=en-AE&gl=AE&ceid=AE:en",
+    "category": "World",
+    "country": "United Arab Emirates",
+    "city": "Abu Dhabi",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News London City Desk",
+    "url": "https://news.google.com/rss/search?q=%22London%22&hl=en-GB&gl=GB&ceid=GB:en",
+    "category": "World",
+    "country": "United Kingdom",
+    "city": "London",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Manchester City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Manchester%22&hl=en-GB&gl=GB&ceid=GB:en",
+    "category": "World",
+    "country": "United Kingdom",
+    "city": "Manchester",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News New York City Desk",
+    "url": "https://news.google.com/rss/search?q=%22New%20York%22&hl=en-US&gl=US&ceid=US:en",
+    "category": "World",
+    "country": "United States",
+    "city": "New York",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Los Angeles City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Los%20Angeles%22&hl=en-US&gl=US&ceid=US:en",
+    "category": "World",
+    "country": "United States",
+    "city": "Los Angeles",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Toronto City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Toronto%22&hl=en-CA&gl=CA&ceid=CA:en",
+    "category": "World",
+    "country": "Canada",
+    "city": "Toronto",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Sydney City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Sydney%22&hl=en-AU&gl=AU&ceid=AU:en",
+    "category": "World",
+    "country": "Australia",
+    "city": "Sydney",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Melbourne City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Melbourne%22&hl=en-AU&gl=AU&ceid=AU:en",
+    "category": "World",
+    "country": "Australia",
+    "city": "Melbourne",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Paris City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Paris%22&hl=en-FR&gl=FR&ceid=FR:en",
+    "category": "World",
+    "country": "France",
+    "city": "Paris",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Berlin City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Berlin%22&hl=en-DE&gl=DE&ceid=DE:en",
+    "category": "World",
+    "country": "Germany",
+    "city": "Berlin",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Madrid City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Madrid%22&hl=en-ES&gl=ES&ceid=ES:en",
+    "category": "World",
+    "country": "Spain",
+    "city": "Madrid",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Rome City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Rome%22&hl=en-IT&gl=IT&ceid=IT:en",
+    "category": "World",
+    "country": "Italy",
+    "city": "Rome",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Tokyo City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Tokyo%22&hl=en-JP&gl=JP&ceid=JP:en",
+    "category": "World",
+    "country": "Japan",
+    "city": "Tokyo",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Seoul City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Seoul%22&hl=en-KR&gl=KR&ceid=KR:en",
+    "category": "World",
+    "country": "South Korea",
+    "city": "Seoul",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Mumbai City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Mumbai%22&hl=en-IN&gl=IN&ceid=IN:en",
+    "category": "World",
+    "country": "India",
+    "city": "Mumbai",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Delhi City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Delhi%22&hl=en-IN&gl=IN&ceid=IN:en",
+    "category": "World",
+    "country": "India",
+    "city": "Delhi",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Islamabad City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Islamabad%22&hl=en-PK&gl=PK&ceid=PK:en",
+    "category": "World",
+    "country": "Pakistan",
+    "city": "Islamabad",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Istanbul City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Istanbul%22&hl=en-TR&gl=TR&ceid=TR:en",
+    "category": "World",
+    "country": "Türkiye",
+    "city": "Istanbul",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News São Paulo City Desk",
+    "url": "https://news.google.com/rss/search?q=%22S%C3%A3o%20Paulo%22&hl=en-BR&gl=BR&ceid=BR:en",
+    "category": "World",
+    "country": "Brazil",
+    "city": "São Paulo",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Mexico City City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Mexico%20City%22&hl=en-MX&gl=MX&ceid=MX:en",
+    "category": "World",
+    "country": "Mexico",
+    "city": "Mexico City",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Nairobi City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Nairobi%22&hl=en-KE&gl=KE&ceid=KE:en",
+    "category": "World",
+    "country": "Kenya",
+    "city": "Nairobi",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Lagos City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Lagos%22&hl=en-NG&gl=NG&ceid=NG:en",
+    "category": "World",
+    "country": "Nigeria",
+    "city": "Lagos",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Cape Town City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Cape%20Town%22&hl=en-ZA&gl=ZA&ceid=ZA:en",
+    "category": "World",
+    "country": "South Africa",
+    "city": "Cape Town",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Singapore City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Singapore%22&hl=en-SG&gl=SG&ceid=SG:en",
+    "category": "World",
+    "country": "Singapore",
+    "city": "Singapore",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Amsterdam City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Amsterdam%22&hl=en-NL&gl=NL&ceid=NL:en",
+    "category": "World",
+    "country": "Netherlands",
+    "city": "Amsterdam",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Brussels City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Brussels%22&hl=en-BE&gl=BE&ceid=BE:en",
+    "category": "World",
+    "country": "Belgium",
+    "city": "Brussels",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Taipei City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Taipei%22&hl=en-TW&gl=TW&ceid=TW:en",
+    "category": "World",
+    "country": "Taiwan",
+    "city": "Taipei",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Auckland City Desk",
+    "url": "https://news.google.com/rss/search?q=%22Auckland%22&hl=en-NZ&gl=NZ&ceid=NZ:en",
+    "category": "World",
+    "country": "New Zealand",
+    "city": "Auckland",
+    "discovery_only": true
   }
 ]
