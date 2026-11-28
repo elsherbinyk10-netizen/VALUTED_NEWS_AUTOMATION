@@ -1195,6 +1195,43 @@ def build_news_tags(title, category, publisher, max_tags=10):
     if category_text:
         tags.append(category_text)
 
+    # Geographic taxonomy: only add a country/city when the headline explicitly names it.
+    GEO_TAGS = [
+        (r"\\b(egypt|cairo|alexandria|giza|hurghada|luxor)\\b", "Egypt", ["Egypt News", "Africa News"]),
+        (r"\\b(united states|u\\.s\\.|america|washington|new york|los angeles|chicago|miami|san francisco)\\b", "United States", ["USA News", "North America News"]),
+        (r"\\b(united kingdom|britain|uk|london|manchester|birmingham|edinburgh|glasgow)\\b", "United Kingdom", ["UK News", "Europe News"]),
+        (r"\\b(canada|toronto|ottawa|montreal|vancouver)\\b", "Canada", ["Canada News", "North America News"]),
+        (r"\\b(australia|sydney|melbourne|brisbane|perth|canberra)\\b", "Australia", ["Australia News", "Oceania News"]),
+        (r"\\b(saudi arabia|riyadh|jeddah|mecca|medina)\\b", "Saudi Arabia", ["Saudi News", "Middle East News"]),
+        (r"\\b(united arab emirates|uae|dubai|abu dhabi|sharjah)\\b", "UAE", ["UAE News", "Middle East News"]),
+        (r"\\b(india|new delhi|mumbai|delhi|bengaluru|chennai|kolkata|gurugram)\\b", "India", ["India News", "Asia News"]),
+        (r"\\b(japan|tokyo|osaka|kyoto|yokohama)\\b", "Japan", ["Japan News", "Asia News"]),
+        (r"\\b(south korea|seoul|busan|incheon)\\b", "South Korea", ["South Korea News", "Asia News"]),
+        (r"\\b(china|beijing|shanghai|hong kong|shenzhen)\\b", "China", ["China News", "Asia News"]),
+        (r"\\b(pakistan|islamabad|karachi|lahore|peshawar)\\b", "Pakistan", ["Pakistan News", "Asia News"]),
+        (r"\\b(turkiye|turkey|istanbul|ankara|izmir)\\b", "Türkiye", ["Türkiye News", "Middle East News"]),
+        (r"\\b(france|paris|marseille|lyon|nice)\\b", "France", ["France News", "Europe News"]),
+        (r"\\b(germany|berlin|munich|hamburg|frankfurt)\\b", "Germany", ["Germany News", "Europe News"]),
+        (r"\\b(spain|madrid|barcelona|valencia|seville)\\b", "Spain", ["Spain News", "Europe News"]),
+        (r"\\b(italy|rome|milan|naples|turin)\\b", "Italy", ["Italy News", "Europe News"]),
+        (r"\\b(brazil|brasilia|sao paulo|rio de janeiro)\\b", "Brazil", ["Brazil News", "South America News"]),
+        (r"\\b(mexico|mexico city|guadalajara|monterrey)\\b", "Mexico", ["Mexico News", "North America News"]),
+        (r"\\b(nairobi|kenya)\\b", "Kenya", ["Kenya News", "Africa News"]),
+        (r"\\b(lagos|abuja|nigeria)\\b", "Nigeria", ["Nigeria News", "Africa News"]),
+        (r"\\b(cape town|johannesburg|south africa)\\b", "South Africa", ["South Africa News", "Africa News"]),
+        (r"\\b(brussels|belgium)\\b", "Belgium", ["Belgium News", "Europe News"]),
+        (r"\\b(taipei|taiwan)\\b", "Taiwan", ["Taiwan News", "Asia News"]),
+        (r"\\b(bethlehem|gaza city|gaza|palestine)\\b", "Palestine", ["Palestine News", "Middle East News"]),
+    ]
+    for pattern, country, extra_tags in GEO_TAGS:
+        if re.search(pattern, title_text, re.I):
+            tags.extend([country, *extra_tags])
+            city_match = re.search(r"\\b(cairo|alexandria|giza|hurghada|luxor|washington|new york|los angeles|chicago|miami|san francisco|london|manchester|birmingham|edinburgh|glasgow|toronto|ottawa|montreal|vancouver|sydney|melbourne|brisbane|perth|canberra|riyadh|jeddah|mecca|medina|dubai|abu dhabi|sharjah|new delhi|mumbai|delhi|bengaluru|chennai|kolkata|gurugram|tokyo|osaka|kyoto|yokohama|seoul|busan|incheon|beijing|shanghai|hong kong|shenzhen|islamabad|karachi|lahore|peshawar|istanbul|ankara|izmir|paris|marseille|lyon|nice|berlin|munich|hamburg|frankfurt|madrid|barcelona|valencia|seville|rome|milan|naples|turin|brasilia|sao paulo|rio de janeiro|mexico city|guadalajara|monterrey|nairobi|lagos|abuja|cape town|johannesburg|brussels|taipei|bethlehem|gaza city)\\b", title_text, re.I)
+            if city_match:
+                city = city_match.group(1).title()
+                tags.extend([city, f"{city} News", "City News"])
+            break
+
     if category_key == "entertainment":
         # Music feeds are explicitly scoped by their publisher. Do not infer music
         # from incidental words in a celebrity headline.
