@@ -179,7 +179,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-28T16:26:53.643283+00:00",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669225451757",
@@ -407,12 +407,17 @@
       "source": "NPR Arts and Entertainment",
       "status": "skipped_stale"
     },
+    "04c55d9ea098208477d6af189606d08b0d6b5cdac6d744c8a1044471cb22d61f": {
+      "seen_at": "2026-11-28T19:03:23.369135+00:00",
+      "source": "Billboard Pro Music Business",
+      "status": "skipped_stale"
+    },
     "04d6e4f4006f92dafec2e4622e8256f362ee43be71ddf9c936c0a65290858526": {
       "created_at": "2026-11-21T23:11:19.093182+00:00",
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-28T16:26:53.643283+00:00",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669522559213",
@@ -2361,8 +2366,8 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "Variety Music",
-      "restore_attempted_at": "2026-11-27T17:44:09.949533+00:00",
-      "restore_status": "blocked_insufficient_recoverable_source_text",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
+      "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669609361645",
       "source_url": "https://variety.com/2026/music/news/ariana-grande-petal-music-video-backlash-black-mirror-1236958153",
@@ -3498,6 +3503,11 @@
       "source": "The Guardian Technology",
       "status": "skipped_stale"
     },
+    "27cc7a60730ed0253676301deee31c344a4de73b74c4a5f82308f48b9135d19e": {
+      "seen_at": "2026-11-28T19:03:23.369135+00:00",
+      "source": "Rolling Stone Music News",
+      "status": "skipped_stale"
+    },
     "27cd0863ae50b19e34a577d4492f271966915d4868c96fad46409e2aac40d830": {
       "seen_at": "2026-11-02T21:07:26.153658+00:00",
       "source": "The Guardian Technology",
@@ -4437,7 +4447,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC Business",
-      "restore_attempted_at": "2026-11-27T17:44:09.949533+00:00",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
       "restore_status": "blocked_insufficient_recoverable_source_text",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669595992301",
@@ -4628,7 +4638,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "Rolling Stone Music News",
-      "restore_attempted_at": "2026-11-27T16:37:15.518957+00:00",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
       "restore_status": "blocked_insufficient_recoverable_source_text",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669637607661",
@@ -5286,8 +5296,8 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "Rolling Stone Music News",
-      "restore_attempted_at": "2026-11-27T17:44:09.949533+00:00",
-      "restore_status": "blocked_insufficient_recoverable_source_text",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
+      "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669609394413",
       "source_url": "https://www.rollingstone.com/music/music-news/ariana-grande-petal-video-reaction-black-mirror-1235664830",
@@ -5484,7 +5494,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC Science and Environment",
-      "restore_attempted_at": "2026-11-27T17:44:09.949533+00:00",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669596025069",
@@ -6731,7 +6741,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-28T16:26:53.643283+00:00",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669220045037",
@@ -7706,7 +7716,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC Business",
-      "restore_attempted_at": "2026-11-27T17:44:09.949533+00:00",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
       "restore_status": "blocked_insufficient_recoverable_source_text",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669595926765",
@@ -8323,7 +8333,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-28T16:26:53.643283+00:00",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669254123757",
@@ -8865,8 +8875,8 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC Technology",
-      "restore_attempted_at": "2026-11-27T17:44:09.949533+00:00",
-      "restore_status": "blocked_insufficient_recoverable_source_text",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
+      "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669563617517",
       "source_url": "https://www.bbc.co.uk/news/articles/cv98xpg5dg5zo?at_medium=RSS&at_campaign=rss",
@@ -9034,6 +9044,19 @@
       "seen_at": "2026-11-02T17:21:20.934989+00:00",
       "source": "Google News Entertainment",
       "status": "skipped_stale"
+    },
+    "6811ba22810e73a48586a3196a1ea41d908d2cc24fbf6ee0b082be8bd1934faa": {
+      "created_at": "2026-11-28T19:03:23.369135+00:00",
+      "has_embedded_video": true,
+      "has_publisher_artwork": true,
+      "publisher": "BBC Technology",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
+      "restore_status": "blocked_insufficient_recoverable_source_text",
+      "risk_flag": false,
+      "shopify_article_id": "gid://shopify/Article/669658284269",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+      "status": "published",
+      "title": "Pensions and benefits services still down after 'cyber incident'"
     },
     "681dcee3dafd58819402168d0591bb3d49665d805bc2429cba455824d1b9143e": {
       "seen_at": "2026-10-15T12:51:01.714381+00:00",
@@ -10233,6 +10256,11 @@
       "source": "The Guardian Business",
       "status": "skipped_stale"
     },
+    "74846481be2f28afade1728d6d3154c7591a07ef581bdfcc12143a19e5869821": {
+      "seen_at": "2026-11-28T19:03:23.369135+00:00",
+      "source": "The Guardian Technology",
+      "status": "skipped_stale"
+    },
     "7491f5c45d84e077375d3fe7da2c49415dde777efedcc83c7db34ab9327e23bf": {
       "seen_at": "2026-11-26T16:49:31.079642+00:00",
       "source": "The Guardian World",
@@ -10407,7 +10435,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC Technology",
-      "restore_attempted_at": "2026-11-27T17:44:09.949533+00:00",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
       "restore_status": "blocked_insufficient_recoverable_source_text",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669609328877",
@@ -10434,6 +10462,19 @@
       "seen_at": "2026-10-25T06:45:22.038349+00:00",
       "source": "Google News Science",
       "status": "skipped_stale"
+    },
+    "7642d2da0cab337b31a980c358bfcdb554ab1d063fe841e84f911b9bba53ab51": {
+      "created_at": "2026-11-28T19:03:23.369135+00:00",
+      "has_embedded_video": true,
+      "has_publisher_artwork": true,
+      "publisher": "BBC World",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
+      "restore_status": "blocked_insufficient_recoverable_source_text",
+      "risk_flag": false,
+      "shopify_article_id": "gid://shopify/Article/669658317037",
+      "source_url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "status": "published",
+      "title": "Argentina's bid to stop Falklands oil drilling rejected"
     },
     "76510556b6b86f3e4c291696085ec654908e089f6a13bed2f7ab40dad848e0d9": {
       "seen_at": "2026-11-07T07:01:38.843423+00:00",
@@ -10556,7 +10597,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC Business",
-      "restore_attempted_at": "2026-11-27T16:37:15.518957+00:00",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
       "restore_status": "blocked_insufficient_recoverable_source_text",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669637542125",
@@ -10675,6 +10716,11 @@
     "793d10c8c62444febae3d1fd7cf9d59a0d835289c226ed7387e2ae84caadc47f": {
       "seen_at": "2026-11-21T14:35:47.501261+00:00",
       "source": "The Guardian Technology",
+      "status": "skipped_stale"
+    },
+    "795c7e877b7dc8e485ace3f4b8a537583001615f4cbf637486ac4a1f6020e84f": {
+      "seen_at": "2026-11-28T19:03:23.369135+00:00",
+      "source": "BBC Science and Environment",
       "status": "skipped_stale"
     },
     "795dedefcd9e4e2e01dc68c8adea1a335b24e06533dd8f097594419f1337e2e0": {
@@ -12179,7 +12225,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC Business",
-      "restore_attempted_at": "2026-11-27T16:37:15.518957+00:00",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669598679277",
@@ -12306,7 +12352,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC Entertainment and Arts",
-      "restore_attempted_at": "2026-11-27T16:37:15.518957+00:00",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
       "restore_status": "blocked_insufficient_recoverable_source_text",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669598777581",
@@ -14301,7 +14347,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-28T16:26:53.643283+00:00",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669220077805",
@@ -14382,7 +14428,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC World",
-      "restore_attempted_at": "2026-11-27T17:44:09.949533+00:00",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
       "restore_status": "blocked_insufficient_recoverable_source_text",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669609296109",
@@ -14818,6 +14864,11 @@
     "a54b3f4c2535c443dbb8c45a2085f4f2a6e4d3bab8b4e77931668c5687c9879f": {
       "seen_at": "2026-10-30T12:59:19.385395+00:00",
       "source": "Google News Science",
+      "status": "skipped_stale"
+    },
+    "a5556aea40d460a3727319a5c12f0a82b2343d6cc3f78b68669388e45210d8fd": {
+      "seen_at": "2026-11-28T19:03:23.369135+00:00",
+      "source": "BBC Science and Environment",
       "status": "skipped_stale"
     },
     "a559bb7ed1a71489dd4f8988c0fadeca30a14fee63a02d596f4dccc482962dcf": {
@@ -15567,6 +15618,11 @@
       "status": "published",
       "title": "Flight disruption and thousands without electricity after Storm Boelo"
     },
+    "ae1170a006ae83d9ea28176e425dfabbd9c787c0d99e4b63ef024a98c8c5b823": {
+      "seen_at": "2026-11-28T19:03:23.369135+00:00",
+      "source": "NASA News",
+      "status": "skipped_stale"
+    },
     "ae194e3a04b45f5f048597f787ae48ca739c4edfd2f719a59a4af03020cd2a82": {
       "seen_at": "2026-10-20T06:46:53.923558+00:00",
       "source": "Google News World",
@@ -15694,7 +15750,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC Science and Environment",
-      "restore_attempted_at": "2026-11-27T17:44:09.949533+00:00",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669595959533",
@@ -15940,7 +15996,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC Business",
-      "restore_attempted_at": "2026-11-27T16:37:15.518957+00:00",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669598744813",
@@ -16319,8 +16375,8 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC World",
-      "restore_attempted_at": "2026-11-27T16:37:15.518957+00:00",
-      "restore_status": "blocked_insufficient_recoverable_source_text",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
+      "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669598646509",
       "source_url": "https://www.bbc.co.uk/news/articles/cwg7l5ve251ko?at_medium=RSS&at_campaign=rss",
@@ -16926,12 +16982,17 @@
       "source": "Variety Music",
       "status": "skipped_stale"
     },
+    "bc2fdf52c72d3534c31396c4310c38dadb08e1c3fe027ae5e1cae9b82f50cdf4": {
+      "seen_at": "2026-11-28T19:03:23.369135+00:00",
+      "source": "The Guardian Technology",
+      "status": "skipped_stale"
+    },
     "bc3b15000578c7a5d778ce81a5fff438e4a43d43a4c239a06e3b3c2e8c128754": {
       "created_at": "2026-11-24T12:10:00.485297+00:00",
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "Variety Music",
-      "restore_attempted_at": "2026-11-27T17:44:09.949533+00:00",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669565812973",
@@ -17648,7 +17709,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC World",
-      "restore_attempted_at": "2026-11-27T17:44:09.949533+00:00",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669561520365",
@@ -17975,6 +18036,11 @@
     "c5dd5cc2c50bb0213d8b25da2f9b288ad2da3ba58fb674f6fe871412f747cf2d": {
       "seen_at": "2026-11-08T08:32:43.086208+00:00",
       "source": "The Guardian Technology",
+      "status": "skipped_stale"
+    },
+    "c5e1d62c5803183c4874f08e927b45f4a944917b8b9a4314a9c6a4baf126ac99": {
+      "seen_at": "2026-11-28T19:03:23.369135+00:00",
+      "source": "BBC World",
       "status": "skipped_stale"
     },
     "c5e964702c258c04f94bce6a506a4283a57c49409ae745351dcc468b4f174788": {
@@ -18438,7 +18504,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC World",
-      "restore_attempted_at": "2026-11-27T16:37:15.518957+00:00",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669550379245",
@@ -19446,6 +19512,11 @@
       "source": "BBC Science and Environment",
       "status": "skipped_stale"
     },
+    "d69a88649a9e22bd375ec57eb2a2d30b406080064b4960c061f243e26e405929": {
+      "seen_at": "2026-11-28T19:03:23.369135+00:00",
+      "source": "The Guardian World",
+      "status": "skipped_stale"
+    },
     "d6a54f02b35ec8f2c107be257e8430076c9ee9f902354ced3c279b5c6f9d109f": {
       "seen_at": "2026-10-31T12:52:32.223221+00:00",
       "source": "Google News Business",
@@ -19999,7 +20070,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "Variety Music",
-      "restore_attempted_at": "2026-11-27T17:44:09.949533+00:00",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669564502253",
@@ -20845,8 +20916,8 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC World",
-      "restore_attempted_at": "2026-11-27T17:44:09.949533+00:00",
-      "restore_status": "blocked_insufficient_recoverable_source_text",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
+      "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669529145581",
       "source_url": "https://www.bbc.co.uk/news/articles/cqwy06zrd26lo?at_medium=RSS&at_campaign=rss",
@@ -21639,6 +21710,11 @@
       "source": "The Guardian Technology",
       "status": "skipped_stale"
     },
+    "ed5da8b90db0cf931c9c63c6c3ffeea51256eb7cc1177f27443867347c52c0fe": {
+      "seen_at": "2026-11-28T19:03:23.369135+00:00",
+      "source": "NASA News",
+      "status": "skipped_stale"
+    },
     "ed816b952e05192ca949a378cd1910daf804604acf6b663210b92a5a4fd023af": {
       "seen_at": "2026-10-18T06:43:24.869573+00:00",
       "source": "Google News Business",
@@ -22147,7 +22223,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "Rolling Stone Music News",
-      "restore_attempted_at": "2026-11-27T16:37:15.518957+00:00",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
       "restore_status": "blocked_insufficient_recoverable_source_text",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669637574893",
@@ -22467,7 +22543,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-28T16:26:53.643283+00:00",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669527736557",
@@ -22735,7 +22811,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-28T16:26:53.643283+00:00",
+      "restore_attempted_at": "2026-11-28T19:05:14.838456+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669302980845",
