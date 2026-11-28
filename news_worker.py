@@ -1090,12 +1090,15 @@ def create_shopify_article(blog_id, title, summary, body, source_url, publisher,
 TREND_STOP_WORDS = {
     "the", "and", "with", "for", "from", "that", "this", "after", "over",
     "under", "into", "about", "says", "said", "report", "reports", "live",
-    "latest", "update", "updates", "world", "news", "today"
+    "latest", "update", "updates", "world", "news", "today",
+    "في", "من", "على", "إلى", "عن", "هذا", "هذه", "ذلك", "التي", "الذي",
+    "مع", "بعد", "قبل", "بين", "أكثر", "جديد", "جديدة", "اليوم", "عاجل",
+    "أخبار", "خبر", "تقرير", "قال", "وقالت", "حول", "كيف", "لماذا"
 }
 
 def _trend_tokens(value):
     return {
-        token for token in re.findall(r"[a-z0-9]+", clean_text(value).lower())
+        token for token in re.findall(r"[^\\W_]+", clean_text(value).lower(), flags=re.UNICODE)
         if len(token) > 2 and token not in TREND_STOP_WORDS
     }
 
