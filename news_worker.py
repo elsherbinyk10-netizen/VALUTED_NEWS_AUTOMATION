@@ -1333,7 +1333,7 @@ def fetch_google_trends_signals():
                     signals.append({"text": query, "geo": geo, "source": "google_trends"})
         except Exception as error:
             logging.info("Google Trends RSS unavailable for %s: %s", geo, error)
-    logging.info("Loaded %d public Google Trends search signals across 29 markets", len(signals))
+    logging.info("Loaded %d public Google Trends search signals across 30 markets", len(signals))
     return signals
 
 def rank_trending_news(items, now=None, trend_signals=None):
