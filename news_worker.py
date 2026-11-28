@@ -1098,7 +1098,7 @@ TREND_STOP_WORDS = {
 
 def _trend_tokens(value):
     return {
-        token for token in re.findall(r"[^\\W_]+", clean_text(value).lower(), flags=re.UNICODE)
+        token for token in re.findall(r"[^\W_]+", clean_text(value).lower(), flags=re.UNICODE)
         if len(token) > 2 and token not in TREND_STOP_WORDS
     }
 
