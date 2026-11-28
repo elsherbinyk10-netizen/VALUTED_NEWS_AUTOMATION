@@ -564,5 +564,23 @@
     "country": "New Zealand",
     "city": "Auckland",
     "discovery_only": true
+  },
+  {
+    "name": "Google News Egypt Arabic Top Stories",
+    "url": "https://news.google.com/rss?hl=ar&gl=EG&ceid=EG:ar",
+    "category": "World",
+    "country": "Egypt"
+  },
+  {
+    "name": "Google News Saudi Arabia Arabic Top Stories",
+    "url": "https://news.google.com/rss?hl=ar&gl=SA&ceid=SA:ar",
+    "category": "World",
+    "country": "Saudi Arabia"
+  },
+  {
+    "name": "Google News UAE Arabic Top Stories",
+    "url": "https://news.google.com/rss?hl=ar&gl=AE&ceid=AE:ar",
+    "category": "World",
+    "country": "United Arab Emirates"
   }
 ]
