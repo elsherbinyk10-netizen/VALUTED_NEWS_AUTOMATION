@@ -97,17 +97,20 @@
   {
     "name": "Google News UK Top Stories",
     "url": "https://news.google.com/rss?hl=en-GB&gl=GB&ceid=GB:en",
-    "category": "World"
+    "category": "World",
+    "country": "United Kingdom"
   },
   {
     "name": "Google News India Top Stories",
     "url": "https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en",
-    "category": "World"
+    "category": "World",
+    "country": "India"
   },
   {
     "name": "Google News Egypt Top Stories",
     "url": "https://news.google.com/rss?hl=en-EG&gl=EG&ceid=EG:en",
-    "category": "World"
+    "category": "World",
+    "country": "Egypt"
   },
   {
     "name": "Google News Politics",
@@ -157,122 +160,146 @@
   {
     "name": "Google News Canada Country Desk",
     "url": "https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
-    "category": "World"
+    "category": "World",
+    "country": "Canada"
   },
   {
     "name": "Google News Australia Country Desk",
     "url": "https://news.google.com/rss?hl=en-AU&gl=AU&ceid=AU:en",
-    "category": "World"
+    "category": "World",
+    "country": "Australia"
   },
   {
     "name": "Google News France Country Desk",
     "url": "https://news.google.com/rss?hl=en-FR&gl=FR&ceid=FR:en",
-    "category": "World"
+    "category": "World",
+    "country": "France"
   },
   {
     "name": "Google News Germany Country Desk",
     "url": "https://news.google.com/rss?hl=en-DE&gl=DE&ceid=DE:en",
-    "category": "World"
+    "category": "World",
+    "country": "Germany"
   },
   {
     "name": "Google News Spain Country Desk",
     "url": "https://news.google.com/rss?hl=en-ES&gl=ES&ceid=ES:en",
-    "category": "World"
+    "category": "World",
+    "country": "Spain"
   },
   {
     "name": "Google News Italy Country Desk",
     "url": "https://news.google.com/rss?hl=en-IT&gl=IT&ceid=IT:en",
-    "category": "World"
+    "category": "World",
+    "country": "Italy"
   },
   {
     "name": "Google News Japan Country Desk",
     "url": "https://news.google.com/rss?hl=en-JP&gl=JP&ceid=JP:en",
-    "category": "World"
+    "category": "World",
+    "country": "Japan"
   },
   {
     "name": "Google News South Korea Country Desk",
     "url": "https://news.google.com/rss?hl=en-KR&gl=KR&ceid=KR:en",
-    "category": "World"
+    "category": "World",
+    "country": "South Korea"
   },
   {
     "name": "Google News China Country Desk",
     "url": "https://news.google.com/rss?hl=en-CN&gl=CN&ceid=CN:en",
-    "category": "World"
+    "category": "World",
+    "country": "China"
   },
   {
     "name": "Google News Pakistan Country Desk",
     "url": "https://news.google.com/rss?hl=en-PK&gl=PK&ceid=PK:en",
-    "category": "World"
+    "category": "World",
+    "country": "Pakistan"
   },
   {
     "name": "Google News Saudi Arabia Country Desk",
     "url": "https://news.google.com/rss?hl=en-SA&gl=SA&ceid=SA:en",
-    "category": "World"
+    "category": "World",
+    "country": "Saudi Arabia"
   },
   {
     "name": "Google News UAE Country Desk",
     "url": "https://news.google.com/rss?hl=en-AE&gl=AE&ceid=AE:en",
-    "category": "World"
+    "category": "World",
+    "country": "United Arab Emirates"
   },
   {
     "name": "Google News Türkiye Country Desk",
     "url": "https://news.google.com/rss?hl=en-TR&gl=TR&ceid=TR:en",
-    "category": "World"
+    "category": "World",
+    "country": "Türkiye"
   },
   {
     "name": "Google News Brazil Country Desk",
     "url": "https://news.google.com/rss?hl=en-BR&gl=BR&ceid=BR:en",
-    "category": "World"
+    "category": "World",
+    "country": "Brazil"
   },
   {
     "name": "Google News Mexico Country Desk",
     "url": "https://news.google.com/rss?hl=en-MX&gl=MX&ceid=MX:en",
-    "category": "World"
+    "category": "World",
+    "country": "Mexico"
   },
   {
     "name": "Google News South Africa Country Desk",
     "url": "https://news.google.com/rss?hl=en-ZA&gl=ZA&ceid=ZA:en",
-    "category": "World"
+    "category": "World",
+    "country": "South Africa"
   },
   {
     "name": "Google News Nigeria Country Desk",
     "url": "https://news.google.com/rss?hl=en-NG&gl=NG&ceid=NG:en",
-    "category": "World"
+    "category": "World",
+    "country": "Nigeria"
   },
   {
     "name": "Google News Kenya Country Desk",
     "url": "https://news.google.com/rss?hl=en-KE&gl=KE&ceid=KE:en",
-    "category": "World"
+    "category": "World",
+    "country": "Kenya"
   },
   {
     "name": "Google News New Zealand Country Desk",
     "url": "https://news.google.com/rss?hl=en-NZ&gl=NZ&ceid=NZ:en",
-    "category": "World"
+    "category": "World",
+    "country": "New Zealand"
   },
   {
     "name": "Google News Singapore Country Desk",
     "url": "https://news.google.com/rss?hl=en-SG&gl=SG&ceid=SG:en",
-    "category": "World"
+    "category": "World",
+    "country": "Singapore"
   },
   {
     "name": "Google News Ireland Country Desk",
     "url": "https://news.google.com/rss?hl=en-IE&gl=IE&ceid=IE:en",
-    "category": "World"
+    "category": "World",
+    "country": "Ireland"
   },
   {
     "name": "Google News Netherlands Country Desk",
     "url": "https://news.google.com/rss?hl=en-NL&gl=NL&ceid=NL:en",
-    "category": "World"
+    "category": "World",
+    "country": "Netherlands"
   },
   {
     "name": "Google News Sweden Country Desk",
     "url": "https://news.google.com/rss?hl=en-SE&gl=SE&ceid=SE:en",
-    "category": "World"
+    "category": "World",
+    "country": "Sweden"
   },
   {
     "name": "Google News Ukraine Country Desk",
     "url": "https://news.google.com/rss?hl=en-UA&gl=UA&ceid=UA:en",
-    "category": "World"
+    "category": "World",
+    "country": "Ukraine"
   },
   {
     "name": "Google News Cairo City Desk",
