@@ -59,6 +59,23 @@ def is_trusted_publisher_url(url):
     return any(host == domain or host.endswith("." + domain) for domain in TRUSTED_PUBLISHER_DOMAINS)
 
 
+def resolve_discovery_source_url(url):
+    """Resolve Google News discovery links to direct, allowlisted publisher articles only."""
+    try:
+        response = requests.get(
+            url,
+            headers={"User-Agent": "VALUTED-NEWS-RSS-Bot/1.0", "Accept": "text/html,application/xhtml+xml"},
+            timeout=(4, 10), allow_redirects=True, stream=True,
+        )
+        try:
+            final_url = canonical_url(response.url)
+            return final_url if response.ok and is_trusted_publisher_url(final_url) else ""
+        finally:
+            response.close()
+    except requests.RequestException:
+        return ""
+
+
 def story_key(url, title):
     return hashlib.sha256((canonical_url(url) or clean_text(title).lower()).encode("utf-8")).hexdigest()
 
@@ -1009,7 +1026,7 @@ def should_auto_publish(item, auto_publish):
     return not auto_publish_block_reasons(item, auto_publish)
 
 
-def create_shopify_article(blog_id, title, summary, body, source_url, publisher, category, publish, image_url='', publish_date=None):
+def create_shopify_article(blog_id, title, summary, body, source_url, publisher, category, publish, image_url='', publish_date=None, geo_tags=None):
     mutation = """
     mutation CreateNewsArticle($article: ArticleCreateInput!) {
       articleCreate(article: $article) {
@@ -1044,7 +1061,7 @@ def create_shopify_article(blog_id, title, summary, body, source_url, publisher,
             {"namespace": "global", "key": "title_tag", "type": "single_line_text_field", "value": seo_title},
             {"namespace": "global", "key": "description_tag", "type": "single_line_text_field", "value": seo_description},
         ],
-        "tags": build_news_tags(title, category, publisher),
+        "tags": build_news_tags(title, category, publisher, geo_tags=geo_tags),
         "author": {"name": "Valuted News Desk"},
         "isPublished": bool(publish),
         "image": {"url": image_url, "altText": title[:250]} if image_url else None
@@ -1183,7 +1200,7 @@ def classify_story_category(title, description="", feed_category="World"):
     return leaders[0]
 
 
-def build_news_tags(title, category, publisher, max_tags=10):
+def build_news_tags(title, category, publisher, max_tags=10, geo_tags=None):
     """Build a small, consistent topic taxonomy; do not turn arbitrary headline words into tags."""
     title_text = clean_text(title)
     category_text = clean_text(category)
@@ -1194,6 +1211,12 @@ def build_news_tags(title, category, publisher, max_tags=10):
     tags = ["Valuted News"]
     if category_text:
         tags.append(category_text)
+    # Feed context is trusted only after a Google News result resolves to an
+    # approved direct publisher URL. It supplies city/country tags when the
+    # headline itself omits the place name.
+    for geo_tag in geo_tags or []:
+        if clean_text(geo_tag):
+            tags.append(clean_text(geo_tag))
 
     # Geographic taxonomy: only add a country/city when the headline explicitly names it.
     GEO_TAGS = [
@@ -1375,12 +1398,8 @@ def main():
 
     for config in feeds:
         name, url, category = config["name"], config["url"], config["category"]
-        # Aggregator feeds are not publishable sources and their entries are
-        # intentionally discarded below. Skip the network request entirely;
-        # trend discovery is handled independently by fetch_google_trends_signals().
-        if "google news" in name.lower():
-            logging.info("Skipping discovery-only aggregator feed: %s", name)
-            continue
+        # Google News feeds are discovery-only. Each result must redirect to a direct,
+        # approved publisher article before it can enter the editorial pipeline.
         try:
             response = requests.get(
                 url,
@@ -1400,9 +1419,24 @@ def main():
                 source_url = canonical_url(entry.get("link", ""))
                 if not title or not source_url:
                     continue
+                is_discovery = ("google news" in name.lower()) or bool(config.get("discovery_only"))
+                if is_discovery:
+                    resolved_url = resolve_discovery_source_url(source_url)
+                    if not resolved_url:
+                        logging.info("Discovery result did not resolve to an approved direct publisher; skipping: %s", source_url)
+                        continue
+                    source_url = resolved_url
                 if not is_trusted_publisher_url(source_url):
                     logging.info("Skipping non-approved publisher URL from %s: %s", name, source_url)
                     continue
+                source_host = (urlparse(source_url).hostname or "").lower().removeprefix("www.")
+                publisher_name = source_host or name
+                geo_tags = []
+                if config.get("country"):
+                    geo_tags.extend([clean_text(config["country"]), clean_text(config["country"]) + " News"])
+                if config.get("city"):
+                    city_name = clean_text(config["city"])
+                    geo_tags.extend([city_name, city_name + " News", "City News"])
                 # The state file is the first guard; Shopify itself is the source of truth
                 # after manual runs, old failed commits, or previously created draft duplicates.
                 if normalized_story_title(title) in existing_titles or source_url in existing_sources:
@@ -1421,8 +1455,8 @@ def main():
                 category = classify_story_category(title, description, category)
                 risk = bool(HIGH_RISK.search(title + " " + description))
                 candidates.append({
-                    "key": key, "title": title, "url": source_url, "publisher": name,
-                    "category": category, "description": description,
+                    "key": key, "title": title, "url": source_url, "publisher": publisher_name,
+                    "category": category, "description": description, "geo_tags": geo_tags,
                     # Aggregator RSS thumbnails often repeat one generic image across unrelated stories.
                     # Resolve publisher metadata in the backfill workflow instead of trusting these thumbnails.
                     "image_url": "" if "google news" in name.lower() else extract_image(entry),
@@ -1494,7 +1528,7 @@ def main():
             article = create_shopify_article(
                 blog_id, editorial["title"], editorial["summary"], editorial["body"],
                 item["url"], item["publisher"], item["category"], True,
-                item.get("image_url", "")
+                item.get("image_url", ""), geo_tags=item.get("geo_tags", [])
             )
             if not article:
                 raise RuntimeError("Shopify returned no article and no userErrors.")
