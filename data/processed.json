@@ -179,7 +179,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-28T20:23:40.456625+00:00",
+      "restore_attempted_at": "2026-11-28T20:47:45.255641+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669225451757",
@@ -417,7 +417,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-28T20:23:40.456625+00:00",
+      "restore_attempted_at": "2026-11-28T20:47:45.255641+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669522559213",
@@ -880,7 +880,7 @@
       "status": "skipped_stale"
     },
     "09deb80babd71ae30da77bbfc8e3563c90b0f339fc48dee3810fbcf5511379c6": {
-      "seen_at": "2026-11-28T20:02:47.865922+00:00",
+      "seen_at": "2026-11-28T20:39:30.611020+00:00",
       "source": "The Guardian Environment",
       "status": "skipped_stale"
     },
@@ -2495,6 +2495,11 @@
     "1bf3de5d437f5ff562d8930f24197adfc6acb9f4a078975ee96c72d4dbb9cde4": {
       "seen_at": "2026-11-09T20:37:09.874400+00:00",
       "source": "The Guardian Technology",
+      "status": "skipped_stale"
+    },
+    "1c0565d52f665d4bd3955c95f5254a9522ab8680d959aa10a9adc917cbcfb9e8": {
+      "seen_at": "2026-11-28T20:39:30.611020+00:00",
+      "source": "BBC World",
       "status": "skipped_stale"
     },
     "1c0a28c71f388243671549df1885b7258039db2850c92a1356625b02e12cebb9": {
@@ -6746,7 +6751,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-28T20:23:40.456625+00:00",
+      "restore_attempted_at": "2026-11-28T20:47:45.255641+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669220045037",
@@ -8338,7 +8343,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-28T20:23:40.456625+00:00",
+      "restore_attempted_at": "2026-11-28T20:47:45.255641+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669254123757",
@@ -14352,7 +14357,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-28T20:23:40.456625+00:00",
+      "restore_attempted_at": "2026-11-28T20:47:45.255641+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669220077805",
@@ -22561,7 +22566,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-28T20:23:40.456625+00:00",
+      "restore_attempted_at": "2026-11-28T20:47:45.255641+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669527736557",
@@ -22829,7 +22834,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-28T20:23:40.456625+00:00",
+      "restore_attempted_at": "2026-11-28T20:47:45.255641+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669302980845",
