@@ -29,7 +29,7 @@ permissions:
 
 concurrency:
   group: valuted-news-rss
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   collect:
@@ -135,7 +135,7 @@ jobs:
         shell: bash
         run: |
           set -o pipefail
-          python news_worker.py 2>&1 | tee "$RUNNER_TEMP/news-worker.log"
+          timeout --signal=TERM --kill-after=30s 8m python news_worker.py 2>&1 | tee "$RUNNER_TEMP/news-worker.log"
 
       - name: Restore historical articles from verified RSS and publisher media
         env:
