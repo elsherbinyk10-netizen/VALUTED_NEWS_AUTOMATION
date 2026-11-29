@@ -1425,7 +1425,13 @@ def main():
             if parsed.bozo and not parsed.entries:
                 logging.warning("Feed unavailable: %s (%s)", name, parsed.bozo_exception)
                 continue
-            for entry in parsed.entries[:40]:
+            # There are 189 Google News discovery feeds, including 150 city desks.
+            # Inspect the newest 12 entries per discovery feed to avoid spending the
+            # entire scheduled run resolving thousands of stale aggregator redirects.
+            # Direct allowlisted publisher feeds retain the wider 40-entry window.
+            is_discovery_feed = ("google news" in name.lower()) or bool(config.get("discovery_only"))
+            entry_limit = 12 if is_discovery_feed else 40
+            for entry in parsed.entries[:entry_limit]:
                 # Google News aggregator feeds are discovery signals only, never the
                 # attributed source for a published story. Publish only direct URLs from
                 # the explicitly approved publisher set below.
@@ -1433,7 +1439,7 @@ def main():
                 source_url = canonical_url(entry.get("link", ""))
                 if not title or not source_url:
                     continue
-                is_discovery = ("google news" in name.lower()) or bool(config.get("discovery_only"))
+                is_discovery = is_discovery_feed
                 if is_discovery:
                     resolved_url = resolve_discovery_source_url(source_url)
                     if not resolved_url:
