@@ -179,7 +179,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-29T12:39:17.109375+00:00",
+      "restore_attempted_at": "2026-11-29T15:41:07.603342+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669225451757",
@@ -417,7 +417,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-29T12:39:17.109375+00:00",
+      "restore_attempted_at": "2026-11-29T15:41:07.603342+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669522559213",
@@ -2133,7 +2133,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC Business",
-      "restore_attempted_at": "2026-11-28T15:29:01.314081+00:00",
+      "restore_attempted_at": "2026-11-29T15:41:07.603342+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669549592813",
@@ -2870,6 +2870,11 @@
       "source_url": "https://www.bbc.co.uk/news/articles/ck8dz1me439no?at_medium=RSS&at_campaign=rss",
       "status": "draft",
       "title": "UK economy grew 0.1% in August ahead of Healey's first Budget"
+    },
+    "1f82edb73d2d7fb0b1bf44f2715689eed6ead141d1dde08b91f880a3afb888f6": {
+      "seen_at": "2026-11-29T15:28:52.904184+00:00",
+      "source": "The Guardian Sport",
+      "status": "skipped_stale"
     },
     "1f9547d1f07b0cccb7052a4d8a7bbd7f623b133f28015210b26be1f655a6fa43": {
       "seen_at": "2026-10-25T12:44:03.153981+00:00",
@@ -6809,7 +6814,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-29T12:39:17.109375+00:00",
+      "restore_attempted_at": "2026-11-29T15:41:07.603342+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669220045037",
@@ -7731,8 +7736,8 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC World",
-      "restore_attempted_at": "2026-11-28T15:29:01.314081+00:00",
-      "restore_status": "blocked_insufficient_recoverable_source_text",
+      "restore_attempted_at": "2026-11-29T15:41:07.603342+00:00",
+      "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669656645869",
       "source_url": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss",
@@ -8270,6 +8275,11 @@
       "source": "The Guardian Business",
       "status": "skipped_stale"
     },
+    "5ebdf7f6465550fbfd182c13506b1d25679ef52a15a44c89fb2a8c31789720bd": {
+      "seen_at": "2026-11-29T15:28:52.904184+00:00",
+      "source": "BBC World",
+      "status": "skipped_stale"
+    },
     "5ed776cdf9c2e9690d7dd7044f34917ee624dc208588344b70550e527a8d9d24": {
       "seen_at": "2026-11-23T17:11:45.448488+00:00",
       "source": "The Guardian Business",
@@ -8421,7 +8431,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-29T12:39:17.109375+00:00",
+      "restore_attempted_at": "2026-11-29T15:41:07.603342+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669254123757",
@@ -9626,7 +9636,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC World",
-      "restore_attempted_at": "2026-11-28T15:29:01.314081+00:00",
+      "restore_attempted_at": "2026-11-29T15:41:07.603342+00:00",
       "restore_status": "blocked_insufficient_recoverable_source_text",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669598384365",
@@ -11322,6 +11332,11 @@
       "source": "BBC Entertainment and Arts",
       "status": "skipped_stale"
     },
+    "7e6740d947b0596def9ae2be5f0bf9b339ba8cc2db07450750204e46c03c8ec4": {
+      "seen_at": "2026-11-29T15:28:52.904184+00:00",
+      "source": "BBC Technology",
+      "status": "skipped_stale"
+    },
     "7e71121f6fe4212c369e568dd6990b80a29d946f5bb79d6f5baaca059930d043": {
       "seen_at": "2026-11-08T07:04:06.879708+00:00",
       "source": "Billboard Pro Music Business",
@@ -11388,7 +11403,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "Rolling Stone Music News",
-      "restore_attempted_at": "2026-11-28T15:29:01.314081+00:00",
+      "restore_attempted_at": "2026-11-29T15:41:07.603342+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669598286061",
@@ -14508,7 +14523,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-29T12:39:17.109375+00:00",
+      "restore_attempted_at": "2026-11-29T15:41:07.603342+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669220077805",
@@ -14553,6 +14568,19 @@
       "seen_at": "2026-11-02T19:21:49.233918+00:00",
       "source": "BBC World",
       "status": "skipped_stale"
+    },
+    "9fed1dea1be17427d177625999f9ddffbefde06b26c8d5e2eef7ed53d5f2d368": {
+      "created_at": "2026-11-29T15:28:52.904184+00:00",
+      "has_embedded_video": true,
+      "has_publisher_artwork": true,
+      "publisher": "bbc.co.uk",
+      "restore_attempted_at": "2026-11-29T15:41:07.603342+00:00",
+      "restore_status": "blocked_insufficient_recoverable_source_text",
+      "risk_flag": false,
+      "shopify_article_id": "gid://shopify/Article/669662609645",
+      "source_url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "status": "published",
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say"
     },
     "9ff61a3915cfa949f7880a84e5dabf4b3894726dc90766a97887045ec54f0a8e": {
       "seen_at": "2026-11-02T13:11:57.143285+00:00",
@@ -17034,6 +17062,11 @@
       "source": "Google News Science",
       "status": "skipped_stale"
     },
+    "bb0be17c4eefba01243166efa49996a77433ef80c5718645aab684ee39814449": {
+      "seen_at": "2026-11-29T15:28:52.904184+00:00",
+      "source": "BBC Technology",
+      "status": "skipped_stale"
+    },
     "bb1afe9c7b46b8c3b2ea6903fc5aebfd5576cbaa9bb637d41efb25841539b6c1": {
       "seen_at": "2026-10-11T19:53:31.030806+00:00",
       "source": "NASA News",
@@ -17242,6 +17275,11 @@
       "source": "Rolling Stone Music News",
       "status": "skipped_stale"
     },
+    "bcce95d0a6925ae858ccd4171559d84cf9854b214de9a7d903e9708deccf9b3a": {
+      "seen_at": "2026-11-29T15:28:52.904184+00:00",
+      "source": "BBC Entertainment and Arts",
+      "status": "skipped_stale"
+    },
     "bcd05d3afd4ba089915306155956190821dbdc7396b46cbd86c68a82bcdda3de": {
       "created_at": "2026-11-01T12:54:22.780534+00:00",
       "has_embedded_video": true,
@@ -17430,7 +17468,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC World",
-      "restore_attempted_at": "2026-11-28T15:29:01.314081+00:00",
+      "restore_attempted_at": "2026-11-29T15:41:07.603342+00:00",
       "restore_status": "blocked_insufficient_recoverable_source_text",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669598318829",
@@ -19826,6 +19864,11 @@
     "d7809c711bfd960664b00b86132b3d2b13374cb017ad4874e0919622f6cc8fb9": {
       "seen_at": "2026-11-04T19:00:14.056214+00:00",
       "source": "BBC Science and Environment",
+      "status": "skipped_stale"
+    },
+    "d78f8d306811d4ce8ea82e79c561d403e63e856af37adab208eafd7d6bbdfb8e": {
+      "seen_at": "2026-11-29T15:28:52.904184+00:00",
+      "source": "BBC World",
       "status": "skipped_stale"
     },
     "d79df436939aac352f84f3b02f173cae28889e6d21f1268d061d05f1cda92395": {
@@ -22302,7 +22345,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC Science and Environment",
-      "restore_attempted_at": "2026-11-28T15:29:01.314081+00:00",
+      "restore_attempted_at": "2026-11-29T15:41:07.603342+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669598253293",
@@ -22787,7 +22830,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-29T12:39:17.109375+00:00",
+      "restore_attempted_at": "2026-11-29T15:41:07.603342+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669527736557",
@@ -23055,7 +23098,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-29T12:39:17.109375+00:00",
+      "restore_attempted_at": "2026-11-29T15:41:07.603342+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669302980845",
@@ -23543,7 +23586,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC World",
-      "restore_attempted_at": "2026-11-28T15:29:01.314081+00:00",
+      "restore_attempted_at": "2026-11-29T15:41:07.603342+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669598351597",
