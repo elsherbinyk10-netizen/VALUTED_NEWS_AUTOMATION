@@ -179,7 +179,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-29T15:41:07.603342+00:00",
+      "restore_attempted_at": "2026-11-29T17:05:28.441267+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669225451757",
@@ -417,7 +417,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-29T15:41:07.603342+00:00",
+      "restore_attempted_at": "2026-11-29T17:05:28.441267+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669522559213",
@@ -3462,6 +3462,11 @@
       "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2t4VUFnc0xvMjY1OVFuXzVPYTNHMXJIeEh4aGNiNldfakhZaE9ERExramVUQ21xSi14cjRkNjhUN2hNN2RKckx1WWxNeWp6eFYzdFlid1Y5SHE1Y2R5ZWVoaDBUZkVSalNwMkowaFlUMThMNWZjMGhpMDY2eVpCX2Z3MnZtTFBDLTloOHVfZGVJc0JJLVJHdnF2dEJyNjdmX0xhTjBaV2NRNm92SWIwUDJiQW5mUDhmOEJ6UVZn?oc=5",
       "status": "published",
       "title": "Child sex abuse charges against actor Timothy Busfield dismissed by judge - The Guardian"
+    },
+    "26a075da4a473a5e13293f4a0cc07c0a5e88de7c3d2381bda15cf693662325a6": {
+      "seen_at": "2026-11-29T16:32:20.095023+00:00",
+      "source": "The Guardian Sport",
+      "status": "skipped_stale"
     },
     "26c6561f57040b4464afc7bfe625e190f3f76b3a2036f1c7da3d5b83d42cdf6b": {
       "seen_at": "2026-11-01T07:00:28.338527+00:00",
@@ -6814,7 +6819,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-29T15:41:07.603342+00:00",
+      "restore_attempted_at": "2026-11-29T17:05:28.441267+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669220045037",
@@ -8431,7 +8436,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-29T15:41:07.603342+00:00",
+      "restore_attempted_at": "2026-11-29T17:05:28.441267+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669254123757",
@@ -12401,6 +12406,11 @@
       "source": "Google News Science",
       "status": "skipped_stale"
     },
+    "88dc7b8aa77cdca93c7df17d122a823a734ef466ad8a184ee69ed011ac3b5dd1": {
+      "seen_at": "2026-11-29T16:32:20.095023+00:00",
+      "source": "The Guardian Sport",
+      "status": "skipped_stale"
+    },
     "88dea223e1519921129c0d1426fd2a53929f9f5e4fbc2f38d4a3554ed6ee860f": {
       "seen_at": "2026-10-30T18:52:04.797166+00:00",
       "source": "Google News World",
@@ -14523,7 +14533,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-29T15:41:07.603342+00:00",
+      "restore_attempted_at": "2026-11-29T17:05:28.441267+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669220077805",
@@ -21846,6 +21856,19 @@
       "status": "published",
       "title": "Inflation and government borrowing highest for a year ahead of next week's Budget"
     },
+    "ebccb6e8f23e042eeffafcb9c924a65633835d66966230e26d61d66f07b5c4d3": {
+      "created_at": "2026-11-29T16:32:20.095023+00:00",
+      "has_embedded_video": true,
+      "has_publisher_artwork": true,
+      "publisher": "rollingstone.com",
+      "restore_attempted_at": "2026-11-29T17:05:28.441267+00:00",
+      "restore_status": "blocked_insufficient_recoverable_source_text",
+      "risk_flag": false,
+      "shopify_article_id": "gid://shopify/Article/669662871789",
+      "source_url": "https://www.rollingstone.com/music/music-news/flashback-mike-love-rages-at-the-1988-rock-hall-ceremony-197737",
+      "status": "published",
+      "title": "Mike Love\u2019s Rock & Roll Hall of Fame Speech Is Every Bit as Wild as You Remember"
+    },
     "ebd5ed8eaec52f796dfca9083cd527919c8c7f2ff364e6957603bea2c8739ece": {
       "seen_at": "2026-10-23T06:47:46.010783+00:00",
       "source": "NASA News",
@@ -22830,7 +22853,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-29T15:41:07.603342+00:00",
+      "restore_attempted_at": "2026-11-29T17:05:28.441267+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669527736557",
@@ -23098,7 +23121,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-29T15:41:07.603342+00:00",
+      "restore_attempted_at": "2026-11-29T17:05:28.441267+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669302980845",
