@@ -1518,5 +1518,65 @@
     "country": "United States",
     "city": "Denver",
     "discovery_only": true
+  },
+  {
+    "name": "Google News Search — AI and artificial intelligence",
+    "url": "https://news.google.com/rss/search?q=AI%20OR%20artificial%20intelligence%20OR%20ChatGPT%20OR%20generative%20AI&hl=en-US&gl=US&ceid=US%3Aen",
+    "category": "Technology",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Search — Jobs and employment",
+    "url": "https://news.google.com/rss/search?q=jobs%20OR%20hiring%20OR%20unemployment%20OR%20careers&hl=en-US&gl=US&ceid=US%3Aen",
+    "category": "Business",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Search — Personal finance and cost of living",
+    "url": "https://news.google.com/rss/search?q=inflation%20OR%20cost%20of%20living%20OR%20mortgage%20rates%20OR%20personal%20finance&hl=en-US&gl=US&ceid=US%3Aen",
+    "category": "Business",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Search — Education and student news",
+    "url": "https://news.google.com/rss/search?q=education%20OR%20universities%20OR%20exams%20OR%20student%20finance&hl=en-US&gl=US&ceid=US%3Aen",
+    "category": "Education",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Search — Health research and public health",
+    "url": "https://news.google.com/rss/search?q=health%20research%20OR%20public%20health%20OR%20medical%20breakthrough&hl=en-US&gl=US&ceid=US%3Aen",
+    "category": "Health",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Search — Football and global sports",
+    "url": "https://news.google.com/rss/search?q=football%20OR%20soccer%20OR%20Champions%20League%20OR%20World%20Cup&hl=en-US&gl=US&ceid=US%3Aen",
+    "category": "Sports",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Search — Entertainment and celebrity news",
+    "url": "https://news.google.com/rss/search?q=film%20OR%20television%20OR%20celebrity%20OR%20streaming&hl=en-US&gl=US&ceid=US%3Aen",
+    "category": "Entertainment",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Search — Travel and tourism",
+    "url": "https://news.google.com/rss/search?q=travel%20OR%20tourism%20OR%20airline%20OR%20hotel%20industry&hl=en-US&gl=US&ceid=US%3Aen",
+    "category": "Travel",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Search — Cybersecurity and online safety",
+    "url": "https://news.google.com/rss/search?q=cybersecurity%20OR%20data%20breach%20OR%20online%20safety%20OR%20scam&hl=en-US&gl=US&ceid=US%3Aen",
+    "category": "Technology",
+    "discovery_only": true
+  },
+  {
+    "name": "Google News Search — Climate and extreme weather",
+    "url": "https://news.google.com/rss/search?q=extreme%20weather%20OR%20climate%20OR%20floods%20OR%20heatwave&hl=en-US&gl=US&ceid=US%3Aen",
+    "category": "Science",
+    "discovery_only": true
   }
 ]
