@@ -1,4 +1,5 @@
 import argparse
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import hashlib
 import html
 import json
@@ -1410,18 +1411,40 @@ def main():
     candidate_keys = set()
     trend_signals = fetch_google_trends_signals()
 
+    # Fetch the large feed set concurrently. Sequential 12-second network timeouts
+    # across 189 discovery feeds could exceed the collector's 12-minute step limit
+    # before a single article was evaluated. Per-feed failures remain non-fatal.
+    def fetch_feed(config):
+        feed_url = config["url"]
+        try:
+            response = requests.get(
+                feed_url,
+                headers={"User-Agent": "VALUTED-NEWS-RSS-Bot/1.0", "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml"},
+                timeout=(3, 8),
+            )
+            response.raise_for_status()
+            return feed_url, response.content, None
+        except Exception as error:
+            return feed_url, None, str(error)
+
+    feed_payloads = {}
+    with ThreadPoolExecutor(max_workers=20) as executor:
+        futures = [executor.submit(fetch_feed, config) for config in feeds]
+        for future in as_completed(futures):
+            feed_url, payload, error = future.result()
+            feed_payloads[feed_url] = (payload, error)
+    logging.info("RSS feed fetch complete: %d/%d feeds returned data", sum(1 for payload, _ in feed_payloads.values() if payload), len(feeds))
+
     for config in feeds:
         name, url, category = config["name"], config["url"], config["category"]
         # Google News feeds are discovery-only. Each result must redirect to a direct,
         # approved publisher article before it can enter the editorial pipeline.
         try:
-            response = requests.get(
-                url,
-                headers={"User-Agent": "VALUTED-NEWS-RSS-Bot/1.0", "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml"},
-                timeout=(4, 12),
-            )
-            response.raise_for_status()
-            parsed = feedparser.parse(response.content)
+            payload, feed_error = feed_payloads.get(url, (None, "Feed fetch result missing"))
+            if payload is None:
+                logging.warning("Feed unavailable: %s (%s)", name, feed_error)
+                continue
+            parsed = feedparser.parse(payload)
             if parsed.bozo and not parsed.entries:
                 logging.warning("Feed unavailable: %s (%s)", name, parsed.bozo_exception)
                 continue
