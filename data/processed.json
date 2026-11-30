@@ -179,7 +179,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T19:10:56.243649+00:00",
+      "restore_attempted_at": "2026-11-30T20:38:31.853857+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669225451757",
@@ -422,7 +422,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T19:10:56.243649+00:00",
+      "restore_attempted_at": "2026-11-30T20:38:31.853857+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669522559213",
@@ -5422,6 +5422,11 @@
       "status": "published",
       "title": "Mike Love, Beach Boys Co-Founder Who Kept Band Alive for 65 Years, Dead at 85"
     },
+    "3b302c6c3cdb0b8105f354447f250b71712cdb3c99caaab26ed7d34a77200158": {
+      "seen_at": "2026-11-30T20:31:36.503600+00:00",
+      "source": "The Guardian Culture",
+      "status": "skipped_stale"
+    },
     "3b36d17aa5f97a0985b06911dde573950f6f9ae6dc7e4fce0ce851b5561ada39": {
       "seen_at": "2026-10-13T06:37:39.746554+00:00",
       "source": "BBC World",
@@ -6927,7 +6932,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T19:10:56.243649+00:00",
+      "restore_attempted_at": "2026-11-30T20:38:31.853857+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669220045037",
@@ -8562,7 +8567,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T19:10:56.243649+00:00",
+      "restore_attempted_at": "2026-11-30T20:38:31.853857+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669254123757",
@@ -10546,6 +10551,11 @@
     "746dedb7a91b558c75c08e5b779716ba1a4e4aa33e992169c547f5075501402f": {
       "seen_at": "2026-11-02T17:41:57.122272+00:00",
       "source": "The Guardian Business",
+      "status": "skipped_stale"
+    },
+    "747174c3457a2bba99e71fd26be3a86cfa70ae31f02e4965f07feadeb38928f8": {
+      "seen_at": "2026-11-30T20:31:36.503600+00:00",
+      "source": "The Guardian Technology",
       "status": "skipped_stale"
     },
     "74846481be2f28afade1728d6d3154c7591a07ef581bdfcc12143a19e5869821": {
@@ -14735,7 +14745,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T19:10:56.243649+00:00",
+      "restore_attempted_at": "2026-11-30T20:38:31.853857+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669220077805",
@@ -23176,7 +23186,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T19:10:56.243649+00:00",
+      "restore_attempted_at": "2026-11-30T20:38:31.853857+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669527736557",
@@ -23444,7 +23454,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T19:10:56.243649+00:00",
+      "restore_attempted_at": "2026-11-30T20:38:31.853857+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669302980845",
