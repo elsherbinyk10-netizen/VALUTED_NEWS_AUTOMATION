@@ -96,7 +96,7 @@ def main():
     feed_index = load_rss_index()
     existing_titles, existing_sources, related_articles = worker.load_existing_shopify_story_index(blog_id)
     limit = max(1, min(25, int(worker.env("ARCHIVE_RESTORE_PER_RUN", "15"))))
-    restored = skipped = failed = 0
+    restored = skipped = failed = attempted = 0
     now = datetime.now(timezone.utc)
 
     candidates = sorted(
@@ -108,7 +108,10 @@ def main():
                  len(candidates), limit)
 
     for key, record in candidates:
-        if restored >= limit:
+        # Bound work by attempted records, not only successful restores. Otherwise
+        # an archive with many unavailable videos/images can monopolize the
+        # serialized News workflow while searching for 15 successes.
+        if attempted >= limit:
             break
         title = worker.clean_text(record.get("title") or "")
         source_url = worker.canonical_url(record.get("source_url") or "")
@@ -124,6 +127,7 @@ def main():
             except (TypeError, ValueError, OverflowError):
                 pass
 
+        attempted += 1
         if not title or not source_url or record.get("risk_flag"):
             record["restore_status"] = "blocked_missing_metadata_or_high_risk"
             record["restore_attempted_at"] = now.isoformat()
@@ -220,8 +224,8 @@ def main():
         and value.get("restore_status") != "already_present_in_shopify"
     )
     logging.info(
-        "ARCHIVE RESTORE REPORT: restored=%d skipped=%d failed=%d remaining=%d total_historical_published=%d",
-        restored, skipped, failed, remaining,
+        "ARCHIVE RESTORE REPORT: attempted=%d restored=%d skipped=%d failed=%d remaining=%d total_historical_published=%d",
+        attempted, restored, skipped, failed, remaining,
         sum(1 for value in records.values() if value.get("status") == "published"),
     )
 
