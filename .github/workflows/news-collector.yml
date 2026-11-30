@@ -29,7 +29,9 @@ permissions:
 
 concurrency:
   group: valuted-news-rss
-  cancel-in-progress: true
+  # Never cancel a live publishing run because a later scheduled/push run arrived.
+  # Serialize runs and let each finish its Shopify read-after-write checks.
+  cancel-in-progress: false
 
 jobs:
   collect:
