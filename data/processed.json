@@ -179,7 +179,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T00:16:14.649554+00:00",
+      "restore_attempted_at": "2026-11-30T01:53:11.306233+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669225451757",
@@ -417,7 +417,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T00:16:14.649554+00:00",
+      "restore_attempted_at": "2026-11-30T01:53:11.306233+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669522559213",
@@ -6221,6 +6221,11 @@
       "source": "BBC Entertainment and Arts",
       "status": "skipped_stale"
     },
+    "44e78189ce642859b09702795e7e88460172a942013d3fa95c26e5f3e4d82bba": {
+      "seen_at": "2026-11-30T01:39:42.751771+00:00",
+      "source": "BBC Entertainment and Arts",
+      "status": "skipped_stale"
+    },
     "44ea3fcc1bb44f441d479687b9d00b2b4bf92853532c745d72a5febf45a59621": {
       "seen_at": "2026-10-18T12:41:54.057892+00:00",
       "source": "Google News Science",
@@ -6615,6 +6620,11 @@
       "source": "NPR Arts and Entertainment",
       "status": "skipped_stale"
     },
+    "4a5a0790d467e2db341d0fd76a815ac86ad46e40702fd8da84f254ac3274bd64": {
+      "seen_at": "2026-11-30T01:39:42.751771+00:00",
+      "source": "The Guardian World",
+      "status": "skipped_stale"
+    },
     "4a797523648a623069d2ae45df971261f1ee56b99547c459b53aa559c3a14f38": {
       "seen_at": "2026-11-11T14:14:28.111405+00:00",
       "source": "BBC Science and Environment",
@@ -6854,7 +6864,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T00:16:14.649554+00:00",
+      "restore_attempted_at": "2026-11-30T01:53:11.306233+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669220045037",
@@ -8471,7 +8481,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T00:16:14.649554+00:00",
+      "restore_attempted_at": "2026-11-30T01:53:11.306233+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669254123757",
@@ -11722,6 +11732,11 @@
       "status": "published",
       "title": "King tells Commonwealth leaders that Britain\u2019s role in slave trade was \u2018shameful\u2019 but stops short of apology \u2013 UK politi"
     },
+    "81bdc688fa45cf42d5de6a3e802bdfb0a4ce1d69a8d454297828fb6fdf0ebe81": {
+      "seen_at": "2026-11-30T01:39:42.751771+00:00",
+      "source": "BBC Entertainment and Arts",
+      "status": "skipped_stale"
+    },
     "81dbce41592d2f3e52f97a4ee850c443bb603bc24cdb29bb7b4ea3a5a00fbae6": {
       "seen_at": "2026-10-28T06:58:10.773401+00:00",
       "source": "Google News Science",
@@ -14061,6 +14076,11 @@
       "source": "The Guardian World",
       "status": "skipped_stale"
     },
+    "99657a87a6cb0bd5c4fd759c35ee9aaa71c374c2b3bd8a5467558e4b5098dc10": {
+      "seen_at": "2026-11-30T01:39:42.751771+00:00",
+      "source": "BBC Entertainment and Arts",
+      "status": "skipped_stale"
+    },
     "998752617b0ff3153110ca81ee3db7cad2fa2c5fdcf23a479d9e0782894fd115": {
       "seen_at": "2026-11-27T01:41:48.315620+00:00",
       "source": "The Guardian Culture",
@@ -14583,7 +14603,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T00:16:14.649554+00:00",
+      "restore_attempted_at": "2026-11-30T01:53:11.306233+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669220077805",
@@ -14929,6 +14949,11 @@
     "a30098110f40530c819651496f11232dad749e4f49cab62c937046826dcd45e8": {
       "seen_at": "2026-10-23T12:47:40.686991+00:00",
       "source": "Google News Science",
+      "status": "skipped_stale"
+    },
+    "a34c4236bcf75c85cc82e0ed533d20a659729880a6cbe4fdd962a3cb5a0f1db8": {
+      "seen_at": "2026-11-30T01:39:42.751771+00:00",
+      "source": "The Guardian World",
       "status": "skipped_stale"
     },
     "a37e2c70026ca5cdb98c235ba22d07e201dafc31d121ec85a7b128079d5b6b17": {
@@ -22928,7 +22953,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T00:16:14.649554+00:00",
+      "restore_attempted_at": "2026-11-30T01:53:11.306233+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669527736557",
@@ -23196,7 +23221,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T00:16:14.649554+00:00",
+      "restore_attempted_at": "2026-11-30T01:53:11.306233+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669302980845",
