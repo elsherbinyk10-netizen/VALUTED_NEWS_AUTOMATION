@@ -1336,19 +1336,27 @@ def build_news_seo(title, summary, category):
     return seo_title, description
 
 def fetch_google_trends_signals():
-    """Collect public Google Trends RSS topics for major search markets; failures are non-fatal."""
-    signals = []
-    for geo in ("US", "GB", "IN", "CA", "AU", "EG", "SA", "AE", "FR", "DE", "ES", "IT", "JP", "KR", "CN", "PK", "TR", "BR", "MX", "ZA", "NG", "KE", "NZ", "SG", "IE", "NL", "SE", "UA", "BE", "TW"):
+    """Collect public Google Trends RSS topics concurrently with bounded network timeouts."""
+    geos = ("US", "GB", "IN", "CA", "AU", "EG", "SA", "AE", "FR", "DE", "ES", "IT", "JP", "KR", "CN", "PK", "TR", "BR", "MX", "ZA", "NG", "KE", "NZ", "SG", "IE", "NL", "SE", "UA", "BE", "TW")
+
+    def fetch_geo(geo):
         url = f"https://trends.google.com/trending/rss?geo={geo}"
         try:
-            parsed = feedparser.parse(url)
-            for entry in parsed.entries[:30]:
-                query = clean_text(entry.get("title", ""))
-                if query:
-                    signals.append({"text": query, "geo": geo, "source": "google_trends"})
+            response = requests.get(url, headers={"User-Agent": "VALUTED-NEWS-RSS-Bot/1.0"}, timeout=(3, 6))
+            response.raise_for_status()
+            parsed = feedparser.parse(response.content)
+            return geo, [clean_text(entry.get("title", "")) for entry in parsed.entries[:30]]
         except Exception as error:
             logging.info("Google Trends RSS unavailable for %s: %s", geo, error)
-    logging.info("Loaded %d public Google Trends search signals across 30 markets", len(signals))
+            return geo, []
+
+    signals = []
+    with ThreadPoolExecutor(max_workers=15) as executor:
+        futures = [executor.submit(fetch_geo, geo) for geo in geos]
+        for future in as_completed(futures):
+            geo, queries = future.result()
+            signals.extend({"text": query, "geo": geo, "source": "google_trends"} for query in queries if query)
+    logging.info("Loaded %d public Google Trends search signals across %d markets", len(signals), len(geos))
     return signals
 
 def rank_trending_news(items, now=None, trend_signals=None):
