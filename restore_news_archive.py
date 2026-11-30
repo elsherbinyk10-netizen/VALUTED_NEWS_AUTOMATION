@@ -9,6 +9,7 @@ import json
 import logging
 import os
 import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
@@ -25,9 +26,32 @@ def load_rss_index():
     """Index current RSS excerpts by canonical publisher URL; never scrape full article text."""
     feeds = json.loads(FEEDS_FILE.read_text(encoding="utf-8"))
     index = {}
-    for feed in feeds:
+
+    def fetch_feed(feed):
         try:
-            parsed = worker.feedparser.parse(feed["url"])
+            response = worker.requests.get(
+                feed["url"],
+                headers={"User-Agent": "VALUTED-News-Archive-Restore/1.0", "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml"},
+                timeout=(3, 8),
+            )
+            response.raise_for_status()
+            return feed, response.content, None
+        except Exception as error:
+            return feed, None, error
+
+    # The archive index uses the same large feed catalogue as the live collector.
+    # Fetch concurrently with bounded timeouts so one dead feed cannot hold the
+    # entire historical restore (and the serialized News publisher queue) open.
+    with ThreadPoolExecutor(max_workers=20) as executor:
+        futures = [executor.submit(fetch_feed, feed) for feed in feeds]
+        fetched = [future.result() for future in as_completed(futures)]
+
+    for feed, payload, error in fetched:
+        if payload is None:
+            logging.warning("Unable to read archive source feed %s: %s", feed.get("name"), error)
+            continue
+        try:
+            parsed = worker.feedparser.parse(payload)
             for entry in parsed.entries:
                 url = worker.canonical_url(entry.get("link") or "")
                 if not url:
@@ -41,7 +65,8 @@ def load_rss_index():
                         "published": entry.get("published") or entry.get("updated") or "",
                     }
         except Exception:
-            logging.exception("Unable to read archive source feed: %s", feed.get("name"))
+            logging.exception("Unable to parse archive source feed: %s", feed.get("name"))
+    logging.info("Archive RSS index loaded %d publisher URLs from %d feeds", len(index), len(feeds))
     return index
 
 
