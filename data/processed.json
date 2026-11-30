@@ -179,7 +179,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T18:01:01.144780+00:00",
+      "restore_attempted_at": "2026-11-30T19:10:56.243649+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669225451757",
@@ -422,7 +422,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T18:01:01.144780+00:00",
+      "restore_attempted_at": "2026-11-30T19:10:56.243649+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669522559213",
@@ -3825,6 +3825,11 @@
       "source": "Variety Music",
       "status": "skipped_stale"
     },
+    "29cdd7c68fdbdf41c318081acdcca3644705be1131d1470722d3a9f7b64e01ca": {
+      "seen_at": "2026-11-30T19:03:33.232826+00:00",
+      "source": "The Guardian Technology",
+      "status": "skipped_stale"
+    },
     "29f2b2d83a49bfb7f98c537eb683414761d1241b8403b59a1ebf1b633dbab500": {
       "created_at": "2026-11-27T01:41:48.315620+00:00",
       "has_embedded_video": true,
@@ -6922,7 +6927,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T18:01:01.144780+00:00",
+      "restore_attempted_at": "2026-11-30T19:10:56.243649+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669220045037",
@@ -8557,7 +8562,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T18:01:01.144780+00:00",
+      "restore_attempted_at": "2026-11-30T19:10:56.243649+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669254123757",
@@ -8793,6 +8798,19 @@
       "seen_at": "2026-11-03T07:14:01.426928+00:00",
       "source": "Billboard Pro Music Business",
       "status": "skipped_stale"
+    },
+    "62d6b6481f96823c34b01015f00fcbea18d830a70819432654c73042c8b2e7f7": {
+      "created_at": "2026-11-30T19:03:33.232826+00:00",
+      "has_embedded_video": true,
+      "has_publisher_artwork": true,
+      "publisher": "bbc.co.uk",
+      "restore_attempted_at": "2026-11-30T19:10:56.243649+00:00",
+      "restore_status": "blocked_insufficient_recoverable_source_text",
+      "risk_flag": false,
+      "shopify_article_id": "gid://shopify/Article/669697835245",
+      "source_url": "https://www.bbc.co.uk/news/articles/cxzd9rvg8g68o?at_medium=RSS&at_campaign=rss",
+      "status": "published",
+      "title": "Observer editor-in-chief defends Huw Edwards interview after backlash"
     },
     "62f63d270bdd0ebb3f09869706434061207a966d5ae1fcd07772e8667a1575ca": {
       "seen_at": "2026-11-05T07:23:49.954377+00:00",
@@ -14532,6 +14550,11 @@
       "source": "Google News Top Stories",
       "status": "skipped_stale"
     },
+    "9d4e9c562e57fd09364948a7b9a0b0e3b946f26c467ca8904bb39e60d69182ae": {
+      "seen_at": "2026-11-30T19:03:33.232826+00:00",
+      "source": "The Guardian Technology",
+      "status": "skipped_stale"
+    },
     "9d5d87a4a4770378b68b3b55dc6cbb4b10c66e60e777c7d76daa73de0f446b9a": {
       "created_at": "2026-11-10T08:41:00.571507+00:00",
       "has_embedded_video": true,
@@ -14712,7 +14735,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T18:01:01.144780+00:00",
+      "restore_attempted_at": "2026-11-30T19:10:56.243649+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669220077805",
@@ -16396,6 +16419,11 @@
       "source_url": "https://www.bbc.co.uk/news/articles/cwp9g3rlp8jlo?at_medium=RSS&at_campaign=rss",
       "status": "published",
       "title": "Joshua Wong, face of Hong Kong's pro-democracy protests, jailed for 10 years"
+    },
+    "b1a9fc48b4a84613591dc92777d52bae9cac6e8a7bf6b6a65dd8d08081b2c9e1": {
+      "seen_at": "2026-11-30T19:03:33.232826+00:00",
+      "source": "The Guardian Culture",
+      "status": "skipped_stale"
     },
     "b1c1acb563f872a26281ea59f268f4ec86241b68d432fa9ca1f16de929f1ae2f": {
       "seen_at": "2026-10-31T06:55:30.871191+00:00",
@@ -20321,6 +20349,19 @@
       "source": "Google News Top Stories",
       "status": "skipped_stale"
     },
+    "d976d38e96cf26bc9742360897b3d728e84f714dcc5d0b68c60dadcabc958473": {
+      "created_at": "2026-11-30T19:03:33.232826+00:00",
+      "has_embedded_video": true,
+      "has_publisher_artwork": true,
+      "publisher": "bbc.co.uk",
+      "restore_attempted_at": "2026-11-30T19:10:56.243649+00:00",
+      "restore_status": "blocked_insufficient_recoverable_source_text",
+      "risk_flag": false,
+      "shopify_article_id": "gid://shopify/Article/669697802477",
+      "source_url": "https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o?at_medium=RSS&at_campaign=rss",
+      "status": "published",
+      "title": "PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film"
+    },
     "d97b7c1ddadf18ee49ddf06b35ce07f61291ee22703390c2bc8592146ea10d25": {
       "seen_at": "2026-10-25T12:44:03.153981+00:00",
       "source": "Billboard Pro Music Business",
@@ -23135,7 +23176,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T18:01:01.144780+00:00",
+      "restore_attempted_at": "2026-11-30T19:10:56.243649+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669527736557",
@@ -23403,7 +23444,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T18:01:01.144780+00:00",
+      "restore_attempted_at": "2026-11-30T19:10:56.243649+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669302980845",
