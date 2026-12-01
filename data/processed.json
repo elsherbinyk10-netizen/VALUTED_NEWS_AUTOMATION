@@ -179,7 +179,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T20:38:31.853857+00:00",
+      "restore_attempted_at": "2026-12-01T13:36:54.887650+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669225451757",
@@ -422,7 +422,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T20:38:31.853857+00:00",
+      "restore_attempted_at": "2026-12-01T13:36:54.887650+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669522559213",
@@ -2577,6 +2577,11 @@
       "source": "The Guardian Technology",
       "status": "skipped_stale"
     },
+    "1c04026f88c5f6d0f3867dd0236601447678c72c540143eb0ef802102ef81d44": {
+      "seen_at": "2026-12-01T13:31:06.938438+00:00",
+      "source": "Variety Music",
+      "status": "skipped_stale"
+    },
     "1c0565d52f665d4bd3955c95f5254a9522ab8680d959aa10a9adc917cbcfb9e8": {
       "seen_at": "2026-11-28T20:39:30.611020+00:00",
       "source": "BBC World",
@@ -2586,6 +2591,17 @@
       "seen_at": "2026-10-13T06:37:39.746554+00:00",
       "source": "BBC Business",
       "status": "skipped_stale"
+    },
+    "1c11426afc00ac3a008181e89c26e1f8fdaac7bfcad019243f47d086118b5ee1": {
+      "created_at": "2026-12-01T13:31:06.938438+00:00",
+      "has_embedded_video": true,
+      "has_publisher_artwork": true,
+      "publisher": "bbc.co.uk",
+      "risk_flag": false,
+      "shopify_article_id": "gid://shopify/Article/669719265517",
+      "source_url": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
+      "status": "published",
+      "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso"
     },
     "1c1e78e43ed50b2c4c3106311517098f3936fc6c5af58124bcb521e38ae04295": {
       "seen_at": "2026-10-19T06:52:17.936982+00:00",
@@ -2699,6 +2715,11 @@
       "source": "The Guardian Business",
       "status": "skipped_stale"
     },
+    "1d108f24e145143e222a174d78a4a5b18d9dda7bc9de8e3fb394b0e9b787765e": {
+      "seen_at": "2026-12-01T13:31:06.938438+00:00",
+      "source": "Variety Music",
+      "status": "skipped_stale"
+    },
     "1d1a3ce47e5cd1f9e20423fa1490dc03103faa28a51a0c2faf6b96a02a03f477": {
       "seen_at": "2026-10-17T12:41:47.879859+00:00",
       "source": "Google News World",
@@ -2732,6 +2753,11 @@
     "1d75e299bcd2d377f95368714d61cb686efbdfb56c954cf9fff4da74576e34cd": {
       "seen_at": "2026-10-12T06:38:38.333441+00:00",
       "source": "BBC Business",
+      "status": "skipped_stale"
+    },
+    "1d89d11d9499d8260df34e46db9dc93810ad33e0bcc8d14a91c091e6468e01e1": {
+      "seen_at": "2026-12-01T13:31:06.938438+00:00",
+      "source": "The Guardian World",
       "status": "skipped_stale"
     },
     "1d8b53886469f68d00ff805f0e71174e460a7a913be8ca1613745569d6bb5663": {
@@ -2971,6 +2997,11 @@
       "source": "Google News Science",
       "status": "skipped_stale"
     },
+    "205e57d24e23ea852e19005122c7c341a4a8a36f6e58002fc5db06f4dc79cf74": {
+      "seen_at": "2026-12-01T13:31:06.938438+00:00",
+      "source": "The Guardian Business",
+      "status": "skipped_stale"
+    },
     "2064d808e1e7e059218c5c916266bd59f7cab585d6a616a8cc66f814f5bf52f1": {
       "seen_at": "2026-10-20T11:53:48.143603+00:00",
       "source": "BBC Business",
@@ -3065,6 +3096,11 @@
     "2127c4a64cb620616fc1812874f14b97bb87bfb396458843c4f303f2137faebe": {
       "seen_at": "2026-10-19T06:52:17.936982+00:00",
       "source": "Google News Science",
+      "status": "skipped_stale"
+    },
+    "212f28fcddbd249c8e3008095da9d4e6319a4d13e9333aa218b95b136424f73c": {
+      "seen_at": "2026-12-01T13:31:06.938438+00:00",
+      "source": "NPR Arts and Entertainment",
       "status": "skipped_stale"
     },
     "21425b0b25120d38ce9817180664a780214c8faa1af4633af3c8266e7b498605": {
@@ -3399,6 +3435,11 @@
     "254864cee79163e7201bc957cee26b8b5d0a848cb6e0cb78b05cd9d30a15f0fc": {
       "seen_at": "2026-10-22T12:48:45.756621+00:00",
       "source": "Google News Technology",
+      "status": "skipped_stale"
+    },
+    "25532da7d28302f55cd69baf806ce15b06e694f2819f7ce589c78c1157305ef2": {
+      "seen_at": "2026-12-01T13:31:06.938438+00:00",
+      "source": "The Guardian Environment",
       "status": "skipped_stale"
     },
     "2554deac31f8536bae3567f88cd6fc39f3b4dcac7f6b674ebe1d8e5da77ef115": {
@@ -4030,6 +4071,11 @@
       "source": "BBC Entertainment and Arts",
       "status": "skipped_stale"
     },
+    "2b5883c752452fe9e7e6c14082d34dfeceda2b565ee17795dfd34ec4145d3703": {
+      "seen_at": "2026-12-01T13:31:06.938438+00:00",
+      "source": "Variety Music",
+      "status": "skipped_stale"
+    },
     "2b595cd49e8ab6e68cb7829aeb4c036ae9c138184df2fcac6d6609e7f0b45013": {
       "seen_at": "2026-10-26T14:51:31.038592+00:00",
       "source": "BBC Entertainment and Arts",
@@ -4585,7 +4631,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC Business",
-      "restore_attempted_at": "2026-11-30T00:16:14.649554+00:00",
+      "restore_attempted_at": "2026-12-01T13:36:54.887650+00:00",
       "restore_status": "blocked_insufficient_recoverable_source_text",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669595992301",
@@ -4631,6 +4677,11 @@
     "32d8556c864135da4f66198b897c2e99e6f322b6af57944f5f8b8e6f59577d93": {
       "seen_at": "2026-10-25T12:44:03.153981+00:00",
       "source": "Google News World",
+      "status": "skipped_stale"
+    },
+    "330b86b2828fcf81a22c791bc95098016641cdb8b51ed2e2c0dc89358c6701bb": {
+      "seen_at": "2026-12-01T13:31:06.938438+00:00",
+      "source": "NPR Business",
       "status": "skipped_stale"
     },
     "3322fa9d980c2769fe7b5a226888199ff2c0cf30aa2d91d2906458cf04d9a623": {
@@ -5176,6 +5227,11 @@
     "389442110319c55db4d08c378174efdf43cf4dd9b7134c85e7595e46fe2ad4ea": {
       "seen_at": "2026-10-17T04:04:22.722721+00:00",
       "source": "BBC Science and Environment",
+      "status": "skipped_stale"
+    },
+    "3897b6292c1ee9adf0056c234e16d3300ac56fe2e2d6c25c946138b5effec0b1": {
+      "seen_at": "2026-12-01T13:31:06.938438+00:00",
+      "source": "BBC Business",
       "status": "skipped_stale"
     },
     "38bf8b07009714971c93f3c229ea0252a00ceca0b07a98f8cabbf614fc669c82": {
@@ -6135,6 +6191,17 @@
       "source": "The Guardian Environment",
       "status": "skipped_stale"
     },
+    "430606413d5f2a5dffc7a5da22973e68d5bc0154f4a389f97c857f7a5dd6e023": {
+      "created_at": "2026-12-01T13:31:06.938438+00:00",
+      "has_embedded_video": true,
+      "has_publisher_artwork": true,
+      "publisher": "bbc.co.uk",
+      "risk_flag": false,
+      "shopify_article_id": "gid://shopify/Article/669719298285",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "status": "published",
+      "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit"
+    },
     "431dfd13fb41f5646ca86abaecf2efc11c520e7e95a31b2c53bc8178cc4d293a": {
       "seen_at": "2026-11-03T10:22:46.950392+00:00",
       "source": "Google News Science",
@@ -6846,6 +6913,11 @@
       "source": "BBC Business",
       "status": "skipped_stale"
     },
+    "4c5ef83906c7f1b76ed7637c696d4ea608e1aba8d8e936dc816413dd1e531264": {
+      "seen_at": "2026-12-01T13:31:06.938438+00:00",
+      "source": "NPR Arts and Entertainment",
+      "status": "skipped_stale"
+    },
     "4c611bb93b9187ed3b53d0fd10924451bd1662effdc148d38be0125aaa2c2556": {
       "seen_at": "2026-10-19T06:52:17.936982+00:00",
       "source": "Google News Entertainment",
@@ -6932,7 +7004,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T20:38:31.853857+00:00",
+      "restore_attempted_at": "2026-12-01T13:36:54.887650+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669220045037",
@@ -7080,6 +7152,11 @@
     "4e88db410190916fea38e450bbe3c465fc50a95e34a8bdcc115a5fc429cc43c8": {
       "seen_at": "2026-11-25T15:42:48.491093+00:00",
       "source": "NPR Arts and Entertainment",
+      "status": "skipped_stale"
+    },
+    "4eb533d5e5267c01b79c40963d0e733861e8618d4febb2f624c3a5680b98bbc5": {
+      "seen_at": "2026-12-01T13:31:06.938438+00:00",
+      "source": "BBC Business",
       "status": "skipped_stale"
     },
     "4eb9f61f1c78bd6a79fe5531b74e34304027e0d6e6d2c45c8605a2bbe36f8b51": {
@@ -7922,8 +7999,8 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC Business",
-      "restore_attempted_at": "2026-11-30T00:16:14.649554+00:00",
-      "restore_status": "blocked_insufficient_recoverable_source_text",
+      "restore_attempted_at": "2026-12-01T13:36:54.887650+00:00",
+      "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669595926765",
       "source_url": "https://www.bbc.co.uk/news/articles/c3rrgqj2zx5yo?at_medium=RSS&at_campaign=rss",
@@ -8187,6 +8264,11 @@
       "source": "The Guardian Technology",
       "status": "skipped_stale"
     },
+    "5cabad6a8b842b7f20dada9ada9c4c86dde3dd597c243c2830d6ead65ff2769b": {
+      "seen_at": "2026-12-01T13:31:06.938438+00:00",
+      "source": "The Guardian World",
+      "status": "skipped_stale"
+    },
     "5cde2cf9e6b4bc567047d5883372b80893d4977ae301f83837f33d6df3b061d5": {
       "seen_at": "2026-11-02T17:41:57.122272+00:00",
       "source": "The Guardian Culture",
@@ -8326,6 +8408,11 @@
     "5dba810d80e47a5ca9546645ebd57ad18d62af34ee299a79102d5b885e00881a": {
       "seen_at": "2026-11-02T17:41:57.122272+00:00",
       "source": "The Guardian Culture",
+      "status": "skipped_stale"
+    },
+    "5dbdf30e0c098658ff375e53e766a50a597d7fe1a75b75775d174f2967a7f31a": {
+      "seen_at": "2026-12-01T13:31:06.938438+00:00",
+      "source": "BBC Business",
       "status": "skipped_stale"
     },
     "5dc963d648581e6f4e351c39801efb804289e624d004eaec3858d3f87a30e7ea": {
@@ -8567,7 +8654,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T20:38:31.853857+00:00",
+      "restore_attempted_at": "2026-12-01T13:36:54.887650+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669254123757",
@@ -9127,7 +9214,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC Technology",
-      "restore_attempted_at": "2026-11-30T00:16:14.649554+00:00",
+      "restore_attempted_at": "2026-12-01T13:36:54.887650+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669563617517",
@@ -9778,6 +9865,11 @@
     "6cb7644571f4340fd2d61a295ca975b48427a87eafbf5a205da856d601af5f92": {
       "seen_at": "2026-11-14T13:27:15.188339+00:00",
       "source": "NPR Business",
+      "status": "skipped_stale"
+    },
+    "6cc4961c45865af33dee16db9876f862a2bd24fbb76c09246bf8e54636fc0bfd": {
+      "seen_at": "2026-12-01T13:31:06.938438+00:00",
+      "source": "BBC Science and Environment",
       "status": "skipped_stale"
     },
     "6cd45e2d2b78eb32e04a91d60f05204a5df2d3d7581778df327e6c16104016b2": {
@@ -11685,6 +11777,11 @@
       "source": "BBC Science and Environment",
       "status": "skipped_stale"
     },
+    "7fe5a12658c19c7c0c6fe2da7223e1ae9f7aad7dedd003375937ebcae4ae2382": {
+      "seen_at": "2026-12-01T13:31:06.938438+00:00",
+      "source": "The Guardian Technology",
+      "status": "skipped_stale"
+    },
     "7ff7d4f7546961ea09571028698512fc9c7c060f44629296913763f4683485a8": {
       "seen_at": "2026-11-11T14:14:28.111405+00:00",
       "source": "The Guardian Culture",
@@ -13572,6 +13669,17 @@
       "source": "Google News Business",
       "status": "skipped_stale"
     },
+    "927a5bdb4c9cdc35c54f4b0d76bb506a7ddf6861b3d2d87c7f588f0853cfb989": {
+      "created_at": "2026-12-01T13:31:06.938438+00:00",
+      "has_embedded_video": true,
+      "has_publisher_artwork": true,
+      "publisher": "bbc.co.uk",
+      "risk_flag": false,
+      "shopify_article_id": "gid://shopify/Article/669719331053",
+      "source_url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+      "status": "published",
+      "title": "Will Kim Jong Un's visit to China set up Trump meeting?"
+    },
     "92917d16ee744358d02b361f464134606fccfac0ad76b87f567159602c344fc7": {
       "seen_at": "2026-11-02T17:41:57.122272+00:00",
       "source": "The Guardian Technology",
@@ -13749,6 +13857,17 @@
       "seen_at": "2026-10-21T12:33:58.920704+00:00",
       "source": "BBC World",
       "status": "skipped_stale"
+    },
+    "9491479373814c2c8e37b83f5f035c45ef8ce4d18a1c4e258ec94ed0a5b22aef": {
+      "created_at": "2026-12-01T13:31:06.938438+00:00",
+      "has_embedded_video": true,
+      "has_publisher_artwork": true,
+      "publisher": "bbc.co.uk",
+      "risk_flag": false,
+      "shopify_article_id": "gid://shopify/Article/669719199981",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "status": "published",
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress"
     },
     "94a0b2323abb61dccc50a3cdf8f5bcac569d48d35744768c969658ed8ae80d53": {
       "seen_at": "2026-11-22T14:29:58.270998+00:00",
@@ -14745,7 +14864,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T20:38:31.853857+00:00",
+      "restore_attempted_at": "2026-12-01T13:36:54.887650+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669220077805",
@@ -16847,6 +16966,11 @@
       "source": "Google News Health",
       "status": "skipped_stale"
     },
+    "b617e3c8c76e6b5d7ce9408b0a9c297d53a6972683783eef13879ffc95fa7fbf": {
+      "seen_at": "2026-12-01T13:31:06.938438+00:00",
+      "source": "Variety Music",
+      "status": "skipped_stale"
+    },
     "b61c837a3ac8b3815af00b187d826986e3f59f57c59c0e1557430db72fd92053": {
       "seen_at": "2026-11-21T23:11:19.093182+00:00",
       "source": "NPR Business",
@@ -17466,7 +17590,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "Variety Music",
-      "restore_attempted_at": "2026-11-30T00:16:14.649554+00:00",
+      "restore_attempted_at": "2026-12-01T13:36:54.887650+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669565812973",
@@ -18140,6 +18264,16 @@
       "source": "BBC Entertainment and Arts",
       "status": "skipped_stale"
     },
+    "c25df519a7eb980158cb7db06db527b05ed2b6b5cf671ed6e2897f6460e28e49": {
+      "seen_at": "2026-12-01T13:31:06.938438+00:00",
+      "source": "BBC Business",
+      "status": "skipped_stale"
+    },
+    "c25f408b3bd0c240aca72cb2db15671d81696b65386d3ace163b6d97a31990ce": {
+      "seen_at": "2026-12-01T13:31:06.938438+00:00",
+      "source": "The Guardian Environment",
+      "status": "skipped_stale"
+    },
     "c2672bafa47d34cad76f3ca0143a7b561a1265a7dbb38b710f2ad658176a875f": {
       "seen_at": "2026-11-15T23:33:46.756764+00:00",
       "source": "BBC Technology",
@@ -18198,7 +18332,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC World",
-      "restore_attempted_at": "2026-11-30T00:16:14.649554+00:00",
+      "restore_attempted_at": "2026-12-01T13:36:54.887650+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669561520365",
@@ -18859,6 +18993,11 @@
       "source": "BBC Business",
       "status": "skipped_stale"
     },
+    "c9102bce3d8c2e6d34a2cbce15deba88760fbd1bb5baeb375821bc795274e9c7": {
+      "seen_at": "2026-12-01T13:31:06.938438+00:00",
+      "source": "NASA News",
+      "status": "skipped_stale"
+    },
     "c921e5a3357873ad79dd37c735a21b7db910e8767badb4b6ed967ed7f30be0b0": {
       "seen_at": "2026-11-02T17:41:57.122272+00:00",
       "source": "The Guardian Technology",
@@ -18921,6 +19060,17 @@
       "seen_at": "2026-10-17T04:37:20.456657+00:00",
       "source": "Google News World",
       "status": "skipped_stale"
+    },
+    "c9c39e180ab7c80a3b21392cbfdb8b34da2f30fd918a9f0fa99d435bf0ec1d77": {
+      "created_at": "2026-12-01T13:31:06.938438+00:00",
+      "has_embedded_video": true,
+      "has_publisher_artwork": true,
+      "publisher": "bbc.co.uk",
+      "risk_flag": false,
+      "shopify_article_id": "gid://shopify/Article/669719167213",
+      "source_url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+      "status": "published",
+      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy"
     },
     "c9ccb0f0cf7633e09f9b280a824f9c13daf8dbec2dbc5c15da1acfe7d1a18b6d": {
       "seen_at": "2026-10-28T06:58:10.773401+00:00",
@@ -19018,7 +19168,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC World",
-      "restore_attempted_at": "2026-11-30T00:16:14.649554+00:00",
+      "restore_attempted_at": "2026-12-01T13:36:54.887650+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669550379245",
@@ -20660,7 +20810,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "Variety Music",
-      "restore_attempted_at": "2026-11-30T00:16:14.649554+00:00",
+      "restore_attempted_at": "2026-12-01T13:36:54.887650+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669564502253",
@@ -21516,7 +21666,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC World",
-      "restore_attempted_at": "2026-11-30T00:16:14.649554+00:00",
+      "restore_attempted_at": "2026-12-01T13:36:54.887650+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669529145581",
@@ -22841,6 +22991,11 @@
       "source": "BBC Technology",
       "status": "skipped_stale"
     },
+    "f27f48e770fa58700b206c1ec561e8795c27fd320e03cb1152a9f97a94b91daa": {
+      "seen_at": "2026-12-01T13:31:06.938438+00:00",
+      "source": "NPR Arts and Entertainment",
+      "status": "skipped_stale"
+    },
     "f293b9c74ff509fad25fb0950652a56500fd249482c899a5155752f6f0094d09": {
       "seen_at": "2026-10-18T06:43:24.869573+00:00",
       "source": "Google News Science",
@@ -23186,7 +23341,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T20:38:31.853857+00:00",
+      "restore_attempted_at": "2026-12-01T13:36:54.887650+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669527736557",
@@ -23454,7 +23609,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T20:38:31.853857+00:00",
+      "restore_attempted_at": "2026-12-01T13:36:54.887650+00:00",
       "restore_status": "already_present_in_shopify",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/669302980845",
