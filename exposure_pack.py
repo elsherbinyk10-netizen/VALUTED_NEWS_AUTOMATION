@@ -39,6 +39,23 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=10)
     args = ap.parse_args()
+    blog_handle = env("SHOPIFY_BLOG_HANDLE", "news")
+    blog_lookup = shopify_graphql(
+        """query ExposureBlogLookup {
+          blogs(first: 100) { nodes { id title handle } }
+        }"""
+    )
+    matching_blogs = [
+        blog for blog in (blog_lookup.get("blogs") or {}).get("nodes", [])
+        if blog.get("handle") == blog_handle
+    ]
+    if len(matching_blogs) != 1:
+        raise RuntimeError(
+            f"Expected exactly one Shopify blog with handle {blog_handle!r}; "
+            f"found {len(matching_blogs)}."
+        )
+    blog_id = matching_blogs[0]["id"]
+
     query = """query Exposure($id: ID!, $n: Int!) {
       blog(id: $id) { articles(first: $n, reverse: true) {
         nodes { title handle summary body isPublished tags image { url }
@@ -47,7 +64,7 @@ def main():
       } }
     }"""
     data = shopify_graphql(query, {
-        "id": env("SHOPIFY_BLOG_ID"),
+        "id": blog_id,
         "n": max(1, min(args.limit, 10))
     })
     packs = []
