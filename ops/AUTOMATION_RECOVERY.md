@@ -3,14 +3,19 @@
 ## Purpose
 This repository is the source of truth for the VALUTED NEWS publisher. Shopify theme edits, theme duplication, theme publishing, navigation edits, and changes to other Shopify stores do not control this GitHub Actions automation.
 
-## Locked destination
-See `ops/automation-lock.json`. Production publishing must target:
-- Store: `5xd8ae-md.myshopify.com`
-- Public domain: `valutednews.com`
-- Blog: `VALUTED NEWS`
-- Blog GID: `gid://shopify/Blog/107387158765`
+## Destination and migration-ready configuration
+See `ops/automation-lock.json`. The current production store is `5xd8ae-md.myshopify.com`, selected through the GitHub Actions repository variable `SHOPIFY_STORE_DOMAIN`. The public domain is currently `valutednews.com`.
 
-The workflow performs a preflight against the live Shopify shop and blog before it runs the collector. A mismatch must stop the run; do not weaken or remove this check.
+The workflow discovers the target blog by `SHOPIFY_BLOG_TITLE` (default `VALUTED NEWS`) and optional `SHOPIFY_BLOG_HANDLE`; it no longer requires a hard-coded blog GID. Before publishing, it verifies that the Shopify credentials authenticate to the configured store and that exactly one matching blog exists. A mismatch or ambiguous blog must stop the run.
+
+## Future Shopify store migration (no Python edits)
+1. Pause the scheduled workflow before switching stores.
+2. In this repository's Settings → Secrets and variables → Actions, set the repository variable `SHOPIFY_STORE_DOMAIN` to the new store's exact `name.myshopify.com` domain.
+3. Replace repository secrets `SHOPIFY_CLIENT_ID` and `SHOPIFY_CLIENT_SECRET` with the new store's Shopify app credentials. Legacy `SHOPIFY_API_KEY` / `SHOPIFY_API_SECRET` are supported only as fallback.
+4. Set `SHOPIFY_BLOG_TITLE` to the destination blog's exact title (default `VALUTED NEWS`). If more than one blog shares that title, set `SHOPIFY_BLOG_HANDLE` too.
+5. Run `workflow_dispatch` once. Resume the schedule only after the store and unique blog preflight succeeds and a controlled publishing verification is confirmed.
+
+Changing a theme does not require any of these steps. The new store's domain and app credentials are still required: client ID and secret alone do not identify a Shopify destination.
 
 ## Backup contents
 - Workflow source: `.github/workflows/news-collector.yml`
@@ -23,7 +28,7 @@ The workflow performs a preflight against the live Shopify shop and blog before 
 These files are version-controlled in Git. Restore a deleted or damaged file from Git history rather than rebuilding it manually.
 
 ## Credentials are deliberately not backed up here
-Keep Shopify credentials only in GitHub repository Actions secrets. Required secrets: `SHOPIFY_STORE_DOMAIN`, `SHOPIFY_API_KEY`, `SHOPIFY_API_SECRET`. Required Actions variables are listed in `ops/automation-lock.json` and the repository README. Never commit tokens, API secrets, or private keys.
+Keep Shopify credentials only in GitHub repository Actions secrets. Required secrets: `SHOPIFY_CLIENT_ID`, `SHOPIFY_CLIENT_SECRET` (legacy API key/secret names remain a fallback). Required variable: `SHOPIFY_STORE_DOMAIN`; blog title/handle are Actions variables. Required Actions variables are listed in `ops/automation-lock.json` and the repository README. Never commit tokens, API secrets, or private keys.
 
 ## Recovery after a theme/store change
 1. If only a theme was changed, do not change this repository or its Shopify secrets. The publisher is theme-independent.
