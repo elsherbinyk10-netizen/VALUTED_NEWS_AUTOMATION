@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "site": "VALUTED NEWS",
+  "public_domain": "valutednews.com",
+  "shopify_store_domain": "5xd8ae-md.myshopify.com",
+  "shopify_blog": {
+    "title": "VALUTED NEWS",
+    "gid": "gid://shopify/Blog/107387158765"
+  },
+  "workflow": ".github/workflows/news-collector.yml",
+  "schedule_utc": ["17 6,12,18 * * *", "47 7,13,19 * * *"],
+  "schedule_timezone": "Africa/Cairo",
+  "max_articles_per_run": 5,
+  "max_age_hours_default": 36,
+  "required_secrets": ["SHOPIFY_STORE_DOMAIN", "SHOPIFY_API_KEY", "SHOPIFY_API_SECRET"],
+  "required_variables": ["SHOPIFY_API_VERSION=2026-10", "SHOPIFY_BLOG_ID=gid://shopify/Blog/107387158765", "AUTO_PUBLISH=true", "MAX_ARTICLES_PER_RUN=5", "ARCHIVE_RESTORE_PER_RUN=15", "OPENAI_MODEL=gpt-4.1-mini"],
+  "state_files": ["data/processed.json", "data/video_backfill.json"],
+  "theme_independent": true,
+  "safety": "Never change the target store/blog without an explicit migration and a successful identity preflight. Never copy credentials into this file."
+}
