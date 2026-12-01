@@ -39,7 +39,7 @@ jobs:
     timeout-minutes: 45
 
     env:
-      SHOPIFY_STORE_DOMAIN: ${{ vars.SHOPIFY_STORE_DOMAIN || secrets.SHOPIFY_STORE_DOMAIN || '5xd8ae-md.myshopify.com' }}
+      SHOPIFY_STORE_DOMAIN: 5xd8ae-md.myshopify.com
       SHOPIFY_BLOG_TITLE: ${{ vars.SHOPIFY_BLOG_TITLE || 'VALUTED NEWS' }}
       SHOPIFY_BLOG_HANDLE: ${{ vars.SHOPIFY_BLOG_HANDLE || 'news' }}
       SHOPIFY_API_VERSION: "2026-10"
