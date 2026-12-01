@@ -43,7 +43,8 @@ def main():
     blog_lookup = shopify_graphql(
         """query ExposureBlogLookup {
           blogs(first: 100) { nodes { id title handle } }
-        }"""
+        }""",
+        {},
     )
     matching_blogs = [
         blog for blog in (blog_lookup.get("blogs") or {}).get("nodes", [])
