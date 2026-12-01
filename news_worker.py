@@ -1518,7 +1518,11 @@ def main():
 
     # Prioritize fresh stories corroborated by independent publishers.
     candidates = rank_trending_news(candidates, now, trend_signals)
-    candidates = candidates[:max_items * 10]
+    # Keep a wider ranked reserve so strict publisher-source, full-text, risk, image,
+    # and playable-video gates do not exhaust a run on the first batch of candidates.
+    # The publisher still stops immediately after max_items verified stories; the
+    # larger pool only supplies more fallback choices and never relaxes quality gates.
+    candidates = candidates[:max_items * 12]
     logging.info("Found %d candidates to quality-check; publication cap=%d; dry_run=%s; auto_publish=%s", len(candidates), max_items, args.dry_run, auto_publish)
 
     failures = 0
