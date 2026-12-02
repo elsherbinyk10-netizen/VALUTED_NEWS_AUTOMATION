@@ -13,7 +13,7 @@ class VideoEmbedTests(unittest.TestCase):
         now = datetime(2026, 12, 2, 12, 0, tzinfo=timezone.utc)
         articles = [
             {"publishedAt": "2026-12-02T01:00:00Z"},
-            {"publishedAt": "2026-12-01T22:30:00Z"},
+            {"publishedAt": "2026-12-01T23:30:00Z"},
             {"publishedAt": "2026-12-01T20:00:00Z"},
             {"publishedAt": None},
         ]
