@@ -712,6 +712,11 @@
       "source": "BBC World",
       "status": "skipped_stale"
     },
+    "0795b15115a1dade0c96b0da783cb65a8729e34d83b00e088d90636f20805c83": {
+      "seen_at": "2026-12-02T05:02:21.867095+00:00",
+      "source": "The Guardian Environment",
+      "status": "skipped_stale"
+    },
     "07bebbba60276f2606b23b2e26c1ac9a0780fe69c511d5921808b47ce44f0ecd": {
       "seen_at": "2026-10-19T06:52:17.936982+00:00",
       "source": "Google News World",
@@ -979,6 +984,17 @@
       "source_url": "https://www.rollingstone.com/music/music-news/tate-mcrae-billboard-hot-100-number-two-olivia-rodrigo-1235645932",
       "status": "published",
       "title": "Tate McRae Beats Taylor Swift, Olivia Rodrigo in Billboard Hot 100 Race for \u2026 Number Two"
+    },
+    "0a4b900d9397bff61ef3f0b7fd86dc2a84fff92182d598ca0083c097c851d5de": {
+      "created_at": "2026-12-02T05:02:21.867095+00:00",
+      "has_embedded_video": true,
+      "has_publisher_artwork": true,
+      "publisher": "bbc.co.uk",
+      "risk_flag": false,
+      "shopify_article_id": "gid://shopify/Article/669731520749",
+      "source_url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
+      "status": "published",
+      "title": "Tributes paid to 'titan of British cinema' Sir Michael Caine"
     },
     "0a72272c8d43a3ceda33ea18736a896ee393ced4a8538098b5ebf8fd46e32b0f": {
       "seen_at": "2026-11-24T11:57:16.977087+00:00",
@@ -1364,7 +1380,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "Variety Music",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T05:11:13.148700+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754918261015",
@@ -2479,7 +2495,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC Technology",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T05:11:13.148700+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754918883607",
@@ -3300,7 +3316,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC Technology",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T05:11:13.148700+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754943426839",
@@ -4096,7 +4112,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "Rolling Stone Music News",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T05:11:13.148700+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754924355863",
@@ -4434,7 +4450,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T05:11:13.148700+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754924388631",
@@ -4890,7 +4906,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC Science and Environment",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T05:11:13.148700+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754918588695",
@@ -5437,7 +5453,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "Variety Music",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T05:11:13.148700+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754939429143",
@@ -5710,6 +5726,17 @@
       "seen_at": "2026-10-24T12:44:36.694392+00:00",
       "source": "Google News Technology",
       "status": "skipped_stale"
+    },
+    "3e405e1fa12376f45d73d72c03e72d39fa0a56d8b856453805e75c7be5cc11fa": {
+      "created_at": "2026-12-02T05:02:21.867095+00:00",
+      "has_embedded_video": true,
+      "has_publisher_artwork": true,
+      "publisher": "bbc.co.uk",
+      "risk_flag": false,
+      "shopify_article_id": "gid://shopify/Article/669731487981",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "status": "published",
+      "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal"
     },
     "3e4ae7fa4ed20d6b0af53d3baabe3c6a2e0e3b5993cb5b44536fc1e49d30e1ad": {
       "seen_at": "2026-11-04T07:21:09.092237+00:00",
@@ -6648,6 +6675,11 @@
     "487693b7b93a8466702b64341578e47fb6bb1d536acb4a4b25e85972ef3accb4": {
       "seen_at": "2026-11-22T14:29:58.270998+00:00",
       "source": "NPR Arts and Entertainment",
+      "status": "skipped_stale"
+    },
+    "4887c5edd170ffc25e68c9d962015ac9fe3b29e375e5f3b0b02529f5ff230b74": {
+      "seen_at": "2026-12-02T05:02:21.867095+00:00",
+      "source": "The Guardian Culture",
       "status": "skipped_stale"
     },
     "4890d4f9638ab71db643be083b005fcee82fba6bb15e6fdd12fca5cf6ec92374": {
@@ -8623,7 +8655,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC Business",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T05:11:13.148700+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754919014679",
@@ -10796,7 +10828,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC World",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T05:11:13.148700+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754918719767",
@@ -11500,7 +11532,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC Business",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T05:11:13.148700+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754917933335",
@@ -13211,7 +13243,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC Entertainment and Arts",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T05:11:13.148700+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754939461911",
@@ -14609,6 +14641,17 @@
       "source": "The Guardian Environment",
       "status": "skipped_stale"
     },
+    "9b5d5fb7f823d2ad03963816bcfa369e634bf73bdf20ad650b5d26408f5f03f8": {
+      "created_at": "2026-12-02T05:02:21.867095+00:00",
+      "has_embedded_video": true,
+      "has_publisher_artwork": true,
+      "publisher": "bbc.co.uk",
+      "risk_flag": false,
+      "shopify_article_id": "gid://shopify/Article/669731553517",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo?at_medium=RSS&at_campaign=rss",
+      "status": "published",
+      "title": "Sir Michael Caine: Extraordinary life of an icon of British cinema"
+    },
     "9b5d89f1a32d8edcd853698d4bbe68f34b8917081f87803ab7da42164cdbc985": {
       "seen_at": "2026-10-30T12:59:19.385395+00:00",
       "source": "Google News Science",
@@ -15172,6 +15215,11 @@
     "a1794eefe13088e146ee0a9346721f51772307b086ae6cfbf96d6316b622ac04": {
       "seen_at": "2026-11-01T18:48:11.579033+00:00",
       "source": "BBC World",
+      "status": "skipped_stale"
+    },
+    "a17c2fe3e57f93bf5f5673e366db271cdf14c063ded394b81d08907467c1b97e": {
+      "seen_at": "2026-12-02T05:02:21.867095+00:00",
+      "source": "BBC Business",
       "status": "skipped_stale"
     },
     "a17ebdc0cffc8f70ba181cf2156804e477ecbac4fe7ea518a86ea38f0a734576": {
@@ -16132,6 +16180,11 @@
       "status": "published",
       "title": "'Fascinating' rare beetle found in Wales again after 60 years"
     },
+    "ac24a07e07e3385607f4062b36209e4a090112951351e44aa3623ae53ef7fd11": {
+      "seen_at": "2026-12-02T05:02:21.867095+00:00",
+      "source": "The Guardian World",
+      "status": "skipped_stale"
+    },
     "ac31dedf5fc16d82c1628de333b658372ea3bed402a0acc2f9dcb13997514796": {
       "seen_at": "2026-11-03T03:55:58.146882+00:00",
       "source": "Google News World",
@@ -16235,6 +16288,17 @@
       "seen_at": "2026-10-11T19:53:31.030806+00:00",
       "source": "BBC Business",
       "status": "skipped_stale"
+    },
+    "ad347817a1433584deb9f79ea6651b5ae75c085fe8789496160eae7ea673327e": {
+      "created_at": "2026-12-02T05:02:21.867095+00:00",
+      "has_embedded_video": true,
+      "has_publisher_artwork": true,
+      "publisher": "bbc.co.uk",
+      "risk_flag": false,
+      "shopify_article_id": "gid://shopify/Article/669731586285",
+      "source_url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "status": "published",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy"
     },
     "ad3cc32be5b3256f52c0b94bdd0999fb645435a2ab6a3b4d1a5a5452594eb086": {
       "seen_at": "2026-11-08T07:04:06.879708+00:00",
@@ -17895,6 +17959,11 @@
       "source": "The Guardian World",
       "status": "skipped_stale"
     },
+    "bdc18cf4bb158701cb5cc43cc07761268ed26f4e8644682dc9274f4868ad3f8e": {
+      "seen_at": "2026-12-02T05:02:21.867095+00:00",
+      "source": "BBC Business",
+      "status": "skipped_stale"
+    },
     "bdd83401d77b6e3f91005e39329be9d4279961f96c05f6d66294a5a5171ce246": {
       "seen_at": "2026-10-24T12:44:36.694392+00:00",
       "source": "Billboard Pro Music Business",
@@ -18166,7 +18235,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC World",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T05:11:13.148700+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754939494679",
@@ -19419,7 +19488,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC Business",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T05:11:13.148700+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754924421399",
@@ -20401,6 +20470,11 @@
       "status": "published",
       "title": "Residents leave devastated Russian-occupied Oleshky as evacuation corridor opens"
     },
+    "d7481ac37a4fae00bd15d2e0a60976409a77a49508cc3447bb504442b423d5ad": {
+      "seen_at": "2026-12-02T05:02:21.867095+00:00",
+      "source": "The Guardian Business",
+      "status": "skipped_stale"
+    },
     "d754e289a206b1e0b874c0b4acb8e39fcd93489ef1873bb1d2b551737c7c4d10": {
       "created_at": "2026-10-18T06:43:24.869573+00:00",
       "has_embedded_video": false,
@@ -20688,7 +20762,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC Business",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T05:11:13.148700+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754918293783",
@@ -21450,6 +21524,11 @@
       "source": "NPR Arts and Entertainment",
       "status": "skipped_stale"
     },
+    "e1c851980f9d4079151bf01c1d72f3cf92b2efc73aebf6d505c9ea91169a05dc": {
+      "seen_at": "2026-12-02T05:02:21.867095+00:00",
+      "source": "NASA News",
+      "status": "skipped_stale"
+    },
     "e1cda2012ca53a3907b758be8aaebded224d6e777a72522034ea6f899b25cfec": {
       "seen_at": "2026-11-03T07:14:01.426928+00:00",
       "source": "The Guardian Technology",
@@ -21562,7 +21641,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC Technology",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T05:11:13.148700+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754919047447",
@@ -21856,6 +21935,11 @@
     "e57fb579949bca90755ee05d9af2325129b99adbfd99089f1bc690f68b4e82a7": {
       "seen_at": "2026-11-19T15:40:40.175868+00:00",
       "source": "The Guardian World",
+      "status": "skipped_stale"
+    },
+    "e58df1b07f695968d9c057140dfa93369ee8cc328883ad799d0c3457329519fc": {
+      "seen_at": "2026-12-02T05:02:21.867095+00:00",
+      "source": "The Guardian Culture",
       "status": "skipped_stale"
     },
     "e5976f38079c1f10eb3e2184b3af72b6b10988da8310aa06e5fa4a139e82127c": {
