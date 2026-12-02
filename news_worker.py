@@ -1533,7 +1533,10 @@ def main():
                     continue
                 candidate_keys.add(key)
                 published = entry_datetime(entry)
-                if published and published < cutoff:
+                if not published:
+                    logging.info("Skipping story without a verifiable publisher publication timestamp: %s", title)
+                    continue
+                if published < cutoff:
                     if not args.dry_run:
                         seen[key] = {"status": "skipped_stale", "source": name, "seen_at": now.isoformat()}
                     continue
