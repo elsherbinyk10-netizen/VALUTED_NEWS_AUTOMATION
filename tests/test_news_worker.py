@@ -163,6 +163,8 @@ class VideoEmbedTests(unittest.TestCase):
             "description": "This is a sufficiently detailed source summary with relevant facts, verified context, chronology, named details, and supporting information. " * 30,
             "video_html": '<iframe src="https://www.youtube-nocookie.com/embed/AbCdEf12345"></iframe>',
             "risk": False,
+            "google_trends_matches": 1,
+            "corroborating_sources": 1,
         }
         with patch.object(worker, "video_embed_is_available", return_value=True), patch.object(worker, "inspect_image_url", return_value={"ok": True}):
             self.assertTrue(worker.should_auto_publish(item, True))
@@ -175,6 +177,25 @@ class VideoEmbedTests(unittest.TestCase):
             item["risk"] = False
             item["description"] = "Too short"
             self.assertFalse(worker.should_auto_publish(item, True))
+
+    def test_auto_publish_blocks_story_without_trend_signal_or_corroboration(self):
+        item = {
+            "title": "A science discovery announced by NASA",
+            "url": "https://example.com/story",
+            "image_url": "https://images.example.com/story.jpg",
+            "description": "This is a sufficiently detailed source summary with relevant facts, verified context, chronology, named details, and supporting information. " * 30,
+            "video_html": '<iframe src="https://www.youtube-nocookie.com/embed/AbCdEf12345"></iframe>',
+            "risk": False,
+            "google_trends_matches": 0,
+            "corroborating_sources": 2,
+        }
+        with patch.object(worker, "video_embed_is_available", return_value=True), patch.object(worker, "inspect_image_url", return_value={"ok": True}):
+            reasons = worker.auto_publish_block_reasons(item, True)
+            self.assertTrue(any("Google Trends" in reason for reason in reasons))
+            item["google_trends_matches"] = 1
+            item["corroborating_sources"] = 0
+            reasons = worker.auto_publish_block_reasons(item, True)
+            self.assertTrue(any("independent publisher corroboration" in reason for reason in reasons))
 
     def test_auto_publish_blocks_article_without_verified_video(self):
         item = {
