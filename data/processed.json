@@ -1143,7 +1143,7 @@
       "has_embedded_video": false,
       "has_publisher_artwork": true,
       "publisher": "Variety Music",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T02:21:46.750572+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754864783639",
@@ -2099,6 +2099,11 @@
       "source": "Google News Science",
       "status": "skipped_stale"
     },
+    "171888ebee3fcfe7de78dadb7c48ee7089fa9b481147384d25eca2e7abd0e43f": {
+      "seen_at": "2026-12-02T02:14:06.489492+00:00",
+      "source": "BBC Business",
+      "status": "skipped_stale"
+    },
     "172511e4d8212d97b340681975e5139c1856a99bb9adac17931f7c5e4fccfcdf": {
       "seen_at": "2026-10-30T12:59:19.385395+00:00",
       "source": "BBC World",
@@ -2140,7 +2145,7 @@
       "has_embedded_video": false,
       "has_publisher_artwork": true,
       "publisher": "NASA News",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T02:21:46.750572+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754864587031",
@@ -2613,7 +2618,7 @@
       "has_embedded_video": false,
       "has_publisher_artwork": true,
       "publisher": "BBC Business",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T02:21:46.750572+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754916983063",
@@ -2876,7 +2881,7 @@
       "has_embedded_video": false,
       "has_publisher_artwork": true,
       "publisher": "Rolling Stone Music News",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T02:21:46.750572+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754864685335",
@@ -3231,7 +3236,7 @@
       "has_embedded_video": false,
       "has_publisher_artwork": true,
       "publisher": "Google News Top Stories",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T02:21:46.750572+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754864390423",
@@ -3514,6 +3519,11 @@
       "status": "draft",
       "title": "You Can See Everything documentary stuns with huge box office debut"
     },
+    "25f8be0ba0cfd40785507647ae1355805cb9c3c9fcda3ba6cd58ac41d150c673": {
+      "seen_at": "2026-12-02T02:14:06.489492+00:00",
+      "source": "The Guardian Environment",
+      "status": "skipped_stale"
+    },
     "26185b3dffd2e9c3a271e913941ec2b1c9caa3e08d12a4183b3b30ff99cd7f69": {
       "seen_at": "2026-11-08T07:04:06.879708+00:00",
       "source": "The Guardian Culture",
@@ -3564,7 +3574,7 @@
       "has_embedded_video": false,
       "has_publisher_artwork": true,
       "publisher": "Google News Top Stories",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T02:21:46.750572+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754864455959",
@@ -4583,7 +4593,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC Business",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T02:21:46.750572+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754913673495",
@@ -7555,6 +7565,11 @@
       "source": "The Guardian Technology",
       "status": "skipped_stale"
     },
+    "537335e67cea00bebdd8a4a47f91735da53cc5d9dcc5848bb2d9d9e2c8ecf63e": {
+      "seen_at": "2026-12-02T02:14:06.489492+00:00",
+      "source": "The Guardian World",
+      "status": "skipped_stale"
+    },
     "5379a7850f7824400438407a1e165b3ffd70fe8b6b045227de2abd65503a73ef": {
       "seen_at": "2026-10-21T12:49:02.005600+00:00",
       "source": "Google News World",
@@ -8231,6 +8246,11 @@
       "source": "NPR Arts and Entertainment",
       "status": "skipped_stale"
     },
+    "5c32b6e94fa6821f4e48db06be99d0935e2aaa0c19d4e506aca270dcb6b59bb2": {
+      "seen_at": "2026-12-02T02:14:06.489492+00:00",
+      "source": "BBC Business",
+      "status": "skipped_stale"
+    },
     "5c3380370cf61ae7bb7a4cbe85131ee4a01ae507b013f8331237fe09ea05de5c": {
       "created_at": "2026-10-29T18:56:14.651709+00:00",
       "has_embedded_video": true,
@@ -8491,6 +8511,11 @@
     "5e95281cff0e2d8d8b16018db7bbcbc8fbc1fc98472a3193f5795064a6f0cc45": {
       "seen_at": "2026-11-10T07:13:55.903933+00:00",
       "source": "The Guardian Environment",
+      "status": "skipped_stale"
+    },
+    "5ebc02a21436e2a251e1ac8ea9fe07fe00cdd56054e6e6738de0ee1a27c46e42": {
+      "seen_at": "2026-12-02T02:14:06.489492+00:00",
+      "source": "The Guardian World",
       "status": "skipped_stale"
     },
     "5ebce6e0e150aa02f651486b62814170da9cd499badb4938c8490173e1a28d21": {
@@ -8815,7 +8840,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC Entertainment and Arts",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T02:21:46.750572+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754917638423",
@@ -9435,6 +9460,11 @@
     "6844c5c2c67eb8fb2779dd3f3238b6c63b56c92c7d2eca28fc9879baa060358c": {
       "seen_at": "2026-11-03T17:07:40.495903+00:00",
       "source": "The Guardian Sport",
+      "status": "skipped_stale"
+    },
+    "68479e523af1e5c079b396b0ec790ba8f7a5b5705116314acfcb4efa2b92f719": {
+      "seen_at": "2026-12-02T02:14:06.489492+00:00",
+      "source": "The Guardian World",
       "status": "skipped_stale"
     },
     "685a252cf0fdce00542e1626c74fa17fad5ea21e2eb12c7ad458849031469b9c": {
@@ -10297,7 +10327,7 @@
       "has_embedded_video": false,
       "has_publisher_artwork": true,
       "publisher": "BBC Business",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T02:21:46.750572+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754914066711",
@@ -11038,6 +11068,17 @@
       "seen_at": "2026-10-31T12:52:32.223221+00:00",
       "source": "Google News Science",
       "status": "skipped_stale"
+    },
+    "786897585bfe76932101d5ea2c930b291ab593309dfb31ed7d92ffc72f24bf6a": {
+      "created_at": "2026-12-02T02:14:06.489492+00:00",
+      "has_embedded_video": true,
+      "has_publisher_artwork": true,
+      "publisher": "bbc.co.uk",
+      "risk_flag": false,
+      "shopify_article_id": "gid://shopify/Article/669729259757",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
+      "status": "published",
+      "title": "Channel 4 drops Huw Edwards documentary after backlash"
     },
     "787733c1e61a9fd41a8fbe4910696c74d8728b8d3d14ef72528fdb4d196a253c": {
       "seen_at": "2026-11-20T23:58:21.164284+00:00",
@@ -11820,6 +11861,11 @@
     "804c1256c31a831ff13c2719dea65cfc7a1ce3451903630df43bcba736ff369e": {
       "seen_at": "2026-10-28T06:58:10.773401+00:00",
       "source": "Google News World",
+      "status": "skipped_stale"
+    },
+    "8056e0427551b05022086bd6beebfde42985b7a1c54a2ce996eba86e2ad912c9": {
+      "seen_at": "2026-12-02T02:14:06.489492+00:00",
+      "source": "NPR Arts and Entertainment",
       "status": "skipped_stale"
     },
     "8059c3997ebc2869d8178ae6016900b326bae2d20983c52edd1351d60cec0e31": {
@@ -12748,6 +12794,11 @@
       "source": "Google News Science",
       "status": "skipped_stale"
     },
+    "893f5773cc180517b38f33708aed017b9a6165ac806eb12584590ca303f68aa5": {
+      "seen_at": "2026-12-02T02:14:06.489492+00:00",
+      "source": "BBC Business",
+      "status": "skipped_stale"
+    },
     "89463a15fdb11f74eee28b8a0b64a1a5f2631db14053fdc13d92293950a883ae": {
       "seen_at": "2026-11-20T15:22:57.268874+00:00",
       "source": "The Guardian World",
@@ -12890,6 +12941,17 @@
       "source_url": "https://variety.com/2026/music/columns/jennifer-lopez-new-single-proof-of-love-song-1236932416",
       "status": "published",
       "title": "Jennifer Lopez to Release New Single \u2018Proof of Love\u2019: \u2018It\u2019s a Happy Dance Song\u2019 That Also Addresses \u2018Pain and Grief When"
+    },
+    "8ac3b16bb14fcfbf27d4527e25dd0577a76c52c6b925586be650dd7285677e40": {
+      "created_at": "2026-12-02T02:14:06.489492+00:00",
+      "has_embedded_video": true,
+      "has_publisher_artwork": true,
+      "publisher": "bbc.co.uk",
+      "risk_flag": false,
+      "shopify_article_id": "gid://shopify/Article/669729161453",
+      "source_url": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+      "status": "published",
+      "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away"
     },
     "8ac73862c79e893409d4c4f78423389a0c59a2e78c3a1a31b82b1af088b7ae3e": {
       "seen_at": "2026-10-26T14:51:31.038592+00:00",
@@ -13848,6 +13910,11 @@
       "source": "The Guardian Environment",
       "status": "skipped_stale"
     },
+    "94545b77a9326b868e216580f86f94a1a2c94de3f5c5827caab28d234813cdcc": {
+      "seen_at": "2026-12-02T02:14:06.489492+00:00",
+      "source": "The Guardian Culture",
+      "status": "skipped_stale"
+    },
     "947eeaf0750c1a62bab45eb0aabceed1d287b705f1c929955e049c3e0c067bef": {
       "seen_at": "2026-11-03T07:14:01.426928+00:00",
       "source": "BBC World",
@@ -13923,6 +13990,11 @@
     "95289fb63a8c7ad1589ed5bbc38a9b2103ca45f1ba536ab472ded5eee56a35e9": {
       "seen_at": "2026-11-18T20:18:28.174049+00:00",
       "source": "The Guardian Environment",
+      "status": "skipped_stale"
+    },
+    "952fc62acbbd812e941e42dde0b26170e80f2e070112f57ac3eaae2c6bbe0953": {
+      "seen_at": "2026-12-02T02:14:06.489492+00:00",
+      "source": "NASA News",
       "status": "skipped_stale"
     },
     "953a21482a7a6994f98a67e6c94b69a3f65d794dcf07ec0f7eb0ade9dec0621c": {
@@ -14189,6 +14261,11 @@
       "source": "Google News World",
       "status": "skipped_stale"
     },
+    "981ce62de5b8b7e4a6c6351c4db1a68ecbe0ea5c5a314d13bd372ba90a494cca": {
+      "seen_at": "2026-12-02T02:14:06.489492+00:00",
+      "source": "BBC Science and Environment",
+      "status": "skipped_stale"
+    },
     "982ae5e3dc8f6b1e96c95ec1238a0e03dbc01d1fd98012836c6394ec0cae9df3": {
       "seen_at": "2026-11-12T00:38:06.876272+00:00",
       "source": "The Guardian Technology",
@@ -14374,6 +14451,17 @@
       "source_url": "https://www.rollingstone.com/music/music-news/chappell-roan-performance-pinkpantheress-lola-young-1235647178",
       "status": "published",
       "title": "Chappell Roan Concludes Benefit Shows With Surprise Duets Featuring PinkPantheress, Lola Young"
+    },
+    "99d0c4deec6712d6cfd3877118df290a4cb167ae3080a61661e09fd5ae750181": {
+      "created_at": "2026-12-02T02:14:06.489492+00:00",
+      "has_embedded_video": true,
+      "has_publisher_artwork": true,
+      "publisher": "bbc.co.uk",
+      "risk_flag": false,
+      "shopify_article_id": "gid://shopify/Article/669729194221",
+      "source_url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+      "status": "published",
+      "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks"
     },
     "99d45539a20f43210c95810e50bf77dde13990399a3f7872b30d0cb4311b8daf": {
       "seen_at": "2026-11-02T13:11:57.143285+00:00",
@@ -15722,7 +15810,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC World",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T02:21:46.750572+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754914033943",
@@ -16186,6 +16274,17 @@
       "status": "published",
       "title": "Flight disruption and thousands without electricity after Storm Boelo"
     },
+    "adf3e56cedcfaea5aec79e3e63311dacf62d025a85e1705487978d15749ac04c": {
+      "created_at": "2026-12-02T02:14:06.489492+00:00",
+      "has_embedded_video": true,
+      "has_publisher_artwork": true,
+      "publisher": "science.nasa.gov",
+      "risk_flag": false,
+      "shopify_article_id": "gid://shopify/Article/669729226989",
+      "source_url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa",
+      "status": "published",
+      "title": "What\u2019s Up: December 2026 Skywatching Tips from NASA"
+    },
     "ae1170a006ae83d9ea28176e425dfabbd9c787c0d99e4b63ef024a98c8c5b823": {
       "seen_at": "2026-11-28T19:13:38.076613+00:00",
       "source": "NASA News",
@@ -16607,7 +16706,7 @@
       "has_embedded_video": false,
       "has_publisher_artwork": true,
       "publisher": "BBC Business",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T02:21:46.750572+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754913640727",
@@ -16631,6 +16730,11 @@
     "b26cadd589f47e4664691e145be16f675f1dfd75b46bb1a2281a114421c54af8": {
       "seen_at": "2026-11-20T15:22:57.268874+00:00",
       "source": "NPR Arts and Entertainment",
+      "status": "skipped_stale"
+    },
+    "b26f0ba0035deca2cdd73558a07decbce5c561ef5eb87b8ee982bf870e7755d6": {
+      "seen_at": "2026-12-02T02:14:06.489492+00:00",
+      "source": "The Guardian Environment",
       "status": "skipped_stale"
     },
     "b27b05f75e597f31bb12d1d2e364c21b82c2dce7baab834d08163c069bf86da5": {
@@ -16711,6 +16815,11 @@
     "b333b64182dc1a2eb61bfa4e7182be5c6461fca2518a4311c62ee2d18a969e3a": {
       "seen_at": "2026-10-25T06:45:22.038349+00:00",
       "source": "Google News Science",
+      "status": "skipped_stale"
+    },
+    "b34a3319dd875a0cf0e1061536144345cbcbb24e2f3686f53cfc56426838c7cb": {
+      "seen_at": "2026-12-02T02:14:06.489492+00:00",
+      "source": "BBC World",
       "status": "skipped_stale"
     },
     "b3641cc248fecafa5cce34de66fc685367bfe5525979268aa04b8509a6d2723c": {
@@ -17720,7 +17829,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC Business",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T02:21:46.750572+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754913935639",
@@ -19080,6 +19189,11 @@
     "c9d42a4110a51a3a26a54f8113ab7e7cf401a50fd62801da52e7180fe1a409cf": {
       "seen_at": "2026-11-29T12:29:25.609389+00:00",
       "source": "NPR Business",
+      "status": "skipped_stale"
+    },
+    "c9e46262a57a855f6dc78bf5c1239db66c0e92b9e2dcbe80ffe28874a7000b00": {
+      "seen_at": "2026-12-02T02:14:06.489492+00:00",
+      "source": "NPR Arts and Entertainment",
       "status": "skipped_stale"
     },
     "c9e618f014134d2b010449722ad12633a2d124a21a54f5f152fa5bc068b47898": {
@@ -20622,6 +20736,11 @@
       "source": "Rolling Stone Music News",
       "status": "skipped_stale"
     },
+    "da553240aa8c0c0bd52dfd096c148fb7abc1b4a50642031b99df36139789369f": {
+      "seen_at": "2026-12-02T02:14:06.489492+00:00",
+      "source": "NASA News",
+      "status": "skipped_stale"
+    },
     "da5746e04c646f7219920be19e88e21382b548019c49768a17c8bb39e7178222": {
       "created_at": "2026-10-19T11:09:19.891971+00:00",
       "has_embedded_video": false,
@@ -21420,7 +21539,7 @@
       "has_embedded_video": false,
       "has_publisher_artwork": true,
       "publisher": "BBC Science and Environment",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T02:21:46.750572+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754913706263",
@@ -21904,6 +22023,11 @@
       "source": "BBC Business",
       "status": "skipped_stale"
     },
+    "e743f4bbdb295591920daba1da0be544dc5b8a182c5d6c58baa6c2fb095caec3": {
+      "seen_at": "2026-12-02T02:14:06.489492+00:00",
+      "source": "The Guardian Business",
+      "status": "skipped_stale"
+    },
     "e754224b043f5de8867de21626a14cd5a564f94a656b9723a435088995525a8c": {
       "seen_at": "2026-11-13T00:43:19.280387+00:00",
       "source": "The Guardian Technology",
@@ -21934,7 +22058,7 @@
       "has_embedded_video": true,
       "has_publisher_artwork": true,
       "publisher": "BBC World",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T02:21:46.750572+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754917015831",
@@ -22706,7 +22830,7 @@
       "has_embedded_video": false,
       "has_publisher_artwork": true,
       "publisher": "BBC World",
-      "restore_attempted_at": "2026-11-30T17:37:11.604328+00:00",
+      "restore_attempted_at": "2026-12-02T02:21:46.750572+00:00",
       "restore_status": "blocked_original_rss_excerpt_unavailable",
       "risk_flag": false,
       "shopify_article_id": "gid://shopify/Article/754916950295",
