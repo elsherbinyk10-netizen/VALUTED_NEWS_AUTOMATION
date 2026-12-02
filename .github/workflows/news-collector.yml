@@ -147,12 +147,8 @@ jobs:
           set -o pipefail
           timeout --signal=TERM --kill-after=30s 12m python news_worker.py 2>&1 | tee "$RUNNER_TEMP/news-worker.log"
 
-      - name: Restore historical articles from verified RSS and publisher media
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-        env:
-          ARCHIVE_RESTORE_PER_RUN: '15'
-        run: python restore_news_archive.py
-
+      # Historical archive restoration is intentionally excluded from the
+      # trending-news publisher: it can create non-trending legacy articles.
       - name: Add relevant videos to published articles
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         env:
