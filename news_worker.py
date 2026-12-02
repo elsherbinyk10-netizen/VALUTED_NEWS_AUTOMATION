@@ -1005,6 +1005,12 @@ def auto_publish_block_reasons(item, auto_publish):
     image_url = item.get("image_url", "")
     if not auto_publish:
         reasons.append("AUTO_PUBLISH disabled")
+    # A fresh timestamp and a high rank are not enough: require an actual
+    # Google Trends topic match plus independent publisher corroboration.
+    if int(item.get("google_trends_matches", 0) or 0) < 1:
+        reasons.append("no direct match to a current Google Trends topic")
+    if int(item.get("corroborating_sources", 0) or 0) < 1:
+        reasons.append("no independent publisher corroboration for this trending story")
     if item.get("risk"):
         reasons.append("high-risk topic requires editorial review")
     # A source-attributed brief may be shorter than a full article, but must contain
