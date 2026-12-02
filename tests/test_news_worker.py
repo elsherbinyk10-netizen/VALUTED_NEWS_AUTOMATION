@@ -5,10 +5,21 @@ from datetime import datetime, timezone
 from unittest.mock import patch, Mock
 
 import feedparser
+from datetime import datetime, timezone
 import news_worker as worker
 
 
 class VideoEmbedTests(unittest.TestCase):
+    def test_count_published_news_today_uses_cairo_calendar_date(self):
+        now = datetime(2026, 12, 2, 12, 0, tzinfo=timezone.utc)
+        articles = [
+            {"publishedAt": "2026-12-02T01:00:00Z"},
+            {"publishedAt": "2026-12-01T21:30:00Z"},
+            {"publishedAt": "2026-12-01T20:00:00Z"},
+            {"publishedAt": None},
+        ]
+        self.assertEqual(worker.count_published_news_today(articles, now), 2)
+
     def test_youtube_watch_url_is_privacy_enhanced_and_lazy(self):
         html = worker.extract_video_embed({
             "content": [{"value": "Watch https://www.youtube.com/watch?v=AbCdEf12345"}]
