@@ -137,20 +137,24 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_article_quality.py' -v
 
       - name: Repair reversible text corruption and duplicate source footers in existing articles
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: python audit_repair_articles.py
 
       - name: Run RSS collector
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         shell: bash
         run: |
           set -o pipefail
           timeout --signal=TERM --kill-after=30s 12m python news_worker.py 2>&1 | tee "$RUNNER_TEMP/news-worker.log"
 
       - name: Restore historical articles from verified RSS and publisher media
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         env:
           ARCHIVE_RESTORE_PER_RUN: '15'
         run: python restore_news_archive.py
 
       - name: Add relevant videos to published articles
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         env:
           VIDEO_BACKFILL_LIMIT: ${{ vars.VIDEO_BACKFILL_LIMIT || '250' }}
         run: |
@@ -162,6 +166,7 @@ jobs:
           exit 1
 
       - name: Backfill missing, generic, and low-resolution featured images
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         env:
           MEDIA_BACKFILL_LIMIT: ${{ vars.MEDIA_BACKFILL_LIMIT || '100' }}
         run: |
@@ -173,6 +178,7 @@ jobs:
           exit 1
 
       - name: Audit and repair missing, broken, placeholder, reused, or low-resolution article images
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         env:
           MEDIA_BACKFILL_LIMIT: ${{ vars.MEDIA_BACKFILL_LIMIT || '100' }}
         run: |
@@ -236,7 +242,7 @@ jobs:
           exit 1
 
       - name: Fail visibly when the collector publishes zero articles
-        if: always()
+        if: always() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
         shell: bash
         run: |
           set -euo pipefail
