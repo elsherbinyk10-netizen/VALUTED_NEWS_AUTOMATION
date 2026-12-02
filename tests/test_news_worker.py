@@ -204,6 +204,8 @@ class VideoEmbedTests(unittest.TestCase):
             "image_url": "https://images.example.com/story.jpg",
             "description": "This is a sufficiently detailed source summary with relevant facts, verified context, chronology, named details, and supporting information. " * 30,
             "risk": False,
+            "google_trends_matches": 1,
+            "corroborating_sources": 1,
         }
         with patch.object(worker, "inspect_image_url", return_value={"ok": True}):
             self.assertFalse(worker.should_auto_publish(item, True))
