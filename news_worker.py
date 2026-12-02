@@ -7,6 +7,7 @@ import logging
 import os
 import re
 from datetime import datetime, timezone, timedelta
+from zoneinfo import ZoneInfo
 from pathlib import Path
 from urllib.parse import urlparse, urlunparse, parse_qsl, urlencode
 
@@ -23,6 +24,8 @@ from dateutil import parser as dateparser
 ROOT = Path(__file__).resolve().parent
 FEEDS_FILE = ROOT / "feeds.json"
 STATE_FILE = ROOT / "data" / "processed.json"
+DAILY_NEWS_PUBLISH_LIMIT = 5
+CAIRO = ZoneInfo("Africa/Cairo")
 TRACKING_PARAMS = {"utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "fbclid", "gclid"}
 HIGH_RISK = re.compile(
     r"\b(election|war|attack|killed|death|terror|outbreak|epidemic|pandemic|recall|lawsuit|fraud|bankrupt|crash|emergency|earthquake|hurricane|president|prime minister|minister|shooting|hostage|missing child)\b",
@@ -790,7 +793,7 @@ def load_existing_shopify_story_index(blog_id):
       blog(id: $id) {
         handle
         articles(first: 250, after: $after, reverse: true) {
-          nodes { title handle body isPublished }
+          nodes { title handle body isPublished publishedAt }
           pageInfo { hasNextPage endCursor }
         }
       }
@@ -825,7 +828,7 @@ def load_existing_shopify_story_index(blog_id):
             handle = clean_text(article.get("handle", ""))
             if article.get("isPublished", True) and title and handle:
                 related_articles.append({
-                    "title": title, "body": body,
+                    "title": title, "body": body, "publishedAt": article.get("publishedAt"),
                     "url": f"https://{public_store_domain}/blogs/{blog_handle}/{handle}",
                 })
         page_info = connection.get("pageInfo") or {}
@@ -839,6 +842,25 @@ def load_existing_shopify_story_index(blog_id):
         len(titles), len(sources), len(related_articles),
     )
     return titles, sources, related_articles
+
+
+def count_published_news_today(articles, now=None):
+    """Count Shopify-confirmed published News articles for the Africa/Cairo day."""
+    now = now or datetime.now(timezone.utc)
+    cairo_date = now.astimezone(CAIRO).date()
+    count = 0
+    for article in articles or []:
+        if not article.get("publishedAt"):
+            continue
+        try:
+            published = datetime.fromisoformat(str(article["publishedAt"]).replace("Z", "+00:00"))
+            if published.tzinfo is None:
+                published = published.replace(tzinfo=timezone.utc)
+            if published.astimezone(CAIRO).date() == cairo_date:
+                count += 1
+        except (TypeError, ValueError, OverflowError):
+            continue
+    return count
 
 def make_editorial(title, publisher, category, description, video_html=""):
     """Create a professionally structured, source-attributed review draft."""
@@ -1421,6 +1443,13 @@ def main():
         "1", "true", "yes", "on"
     }
     existing_titles, existing_sources, existing_articles = load_existing_shopify_story_index(blog_id) if not args.dry_run else (set(), set(), [])
+    published_today = count_published_news_today(existing_articles, now)
+    daily_remaining = max(0, DAILY_NEWS_PUBLISH_LIMIT - published_today)
+    if daily_remaining == 0:
+        logging.info("Daily hard cap reached: %d/%d verified published News articles for Cairo %s; no further publishing today.", published_today, DAILY_NEWS_PUBLISH_LIMIT, now.astimezone(CAIRO).date())
+        return
+    max_items = min(max_items, daily_remaining)
+    logging.info("Daily News publishing cap: %d/%d already published for Cairo %s; this run may publish at most %d more.", published_today, DAILY_NEWS_PUBLISH_LIMIT, now.astimezone(CAIRO).date(), max_items)
     candidates = []
     candidate_keys = set()
     trend_signals = fetch_google_trends_signals()
