@@ -1,0 +1,22 @@
+name: Shopify Migration Safety Tests
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "migration/**"
+      - ".github/workflows/shopify-migration.yml"
+      - ".github/workflows/migration-ci.yml"
+jobs:
+  migration-tests:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Compile migration engine
+        run: python -m py_compile migration/shopify_migrate.py
+      - name: Run migration safety tests
+        run: python -m unittest discover -s migration/tests -v
