@@ -13855,6 +13855,11 @@
       "source": "BBC Technology",
       "status": "skipped_stale"
     },
+    "8f29d373edd0ab4108ea8575886d8fa1c4f5d75b0c6e4586dcd6e74ecc612104": {
+      "seen_at": "2026-12-05T16:37:51.007201+00:00",
+      "source": "The Guardian Technology",
+      "status": "skipped_stale"
+    },
     "8f2b046c3d1a5146b1554863669c0fd0de7ba881bdc30991a8baa97ca7e7c454": {
       "seen_at": "2026-10-29T06:59:32.446399+00:00",
       "source": "NPR Business",
@@ -21843,6 +21848,11 @@
     },
     "dd553d64fe4034a03179eb3733d4b49d1746f14a1f91e6e05933a27f6b62a23c": {
       "seen_at": "2026-11-02T17:41:57.122272+00:00",
+      "source": "The Guardian Environment",
+      "status": "skipped_stale"
+    },
+    "dd617f3b2e2cfb62378d0074592c2990bc461519b9422dafb05b7578b0714af0": {
+      "seen_at": "2026-12-05T16:37:51.007201+00:00",
       "source": "The Guardian Environment",
       "status": "skipped_stale"
     },
