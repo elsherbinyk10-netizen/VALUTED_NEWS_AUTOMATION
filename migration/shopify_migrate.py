@@ -141,7 +141,6 @@ def restore_archive(api, archive, profile, apply=False):
         inp["publishDate"]=article.get("publishedAt")
         inp["author"]={"name":(article.get("author") or {}).get("name") or "VALUTED NETWORK GROUP"}
         inp["blogId"]=blog_ids[blog_handle]
-        inp["blogId"]=blog_ids[blog_handle]
         if image and image.get("url"): inp["image"]={"url":image["url"],"altText":image.get("altText") or ""}
         result=api.gql("mutation($article:ArticleCreateInput!){articleCreate(article:$article){article{id handle} userErrors{field message}}}",{"article":inp})
         payload=result["articleCreate"]
@@ -156,6 +155,32 @@ def restore_archive(api, archive, profile, apply=False):
         if payload["userErrors"]: raise MigrationError("Page create failed for "+page["handle"]+": "+json.dumps(payload["userErrors"]))
         created.append({"type":"page","handle":page["handle"],"id":payload["page"]["id"]})
     return {"dry_run":False,"created":created,"skipped_existing":len(plan)-len(created)}
+
+def verify_destination(api, archive, profile):
+    if archive.get("format") != "valuted-shopify-migration-v1" or archive.get("profile", {}).get("name") != profile["name"]:
+        raise MigrationError("Archive profile mismatch; refusing cross-store verification.")
+    target = api.shop()
+    if target.get("myshopifyDomain") == archive.get("source", {}).get("myshopifyDomain"):
+        raise MigrationError("Source and destination are the same Shopify store.")
+    blog_query = "query($first:Int!,$after:String){blogs(first:$first,after:$after){nodes{id handle} pageInfo{hasNextPage endCursor}}}"
+    blogs = pages_all(api, "blogs", blog_query)
+    blog_handles = {b["handle"] for b in blogs}
+    article_query = "query($first:Int!,$after:String){articles(first:$first,after:$after){nodes{handle blog{handle}} pageInfo{hasNextPage endCursor}}}"
+    articles = {(a["blog"]["handle"], a["handle"]) for a in pages_all(api, "articles", article_query)}
+    page_query = "query($first:Int!,$after:String){pages(first:$first,after:$after){nodes{handle} pageInfo{hasNextPage endCursor}}}"
+    page_handles = existing_handles(api, "pages", page_query)
+    expected_blogs = {b["handle"] for b in archive["blogs"]}
+    expected_articles = {(a.get("blog", {}).get("handle"), a["handle"]) for a in archive["articles"]}
+    expected_pages = {p["handle"] for p in archive["pages"]}
+    missing = {
+        "blogs": sorted(expected_blogs - blog_handles),
+        "articles": sorted([f"{blog}/{handle}" for blog, handle in expected_articles - articles]),
+        "pages": sorted(expected_pages - page_handles),
+    }
+    ok = not any(missing.values())
+    return {"status": "verified" if ok else "incomplete", "target": target.get("myshopifyDomain"),
+            "expected": {"blogs": len(expected_blogs), "articles": len(expected_articles), "pages": len(expected_pages)},
+            "missing": missing}
 
 def main():
     p=argparse.ArgumentParser()
@@ -175,9 +200,11 @@ def main():
         print(json.dumps(restore_archive(api,archive,profile,args.apply),ensure_ascii=False,indent=2))
     else:
         archive=json.loads(Path(args.archive).read_text(encoding="utf-8"))
-        if archive.get("format")!="valuted-shopify-migration-v1" or archive.get("profile",{}).get("name")!=profile["name"]:
-            raise MigrationError("Archive profile mismatch; refusing cross-store verification.")
-        print(json.dumps({"status":"archive-valid","profile":profile["name"],"source":archive["source"].get("myshopifyDomain"),"blogs":len(archive["blogs"]),"articles":len(archive["articles"]),"pages":len(archive["pages"]),"sha256":hashlib.sha256(Path(args.archive).read_bytes()).hexdigest()},ensure_ascii=False))
+        api=Shopify(os.getenv("DEST_SHOPIFY_STORE_DOMAIN"),os.getenv("DEST_SHOPIFY_CLIENT_ID"),os.getenv("DEST_SHOPIFY_CLIENT_SECRET"))
+        report=verify_destination(api,archive,profile)
+        report["archive_sha256"]=hashlib.sha256(Path(args.archive).read_bytes()).hexdigest()
+        print(json.dumps(report,ensure_ascii=False,indent=2))
+        if report["status"] != "verified": sys.exit(2)
 if __name__=="__main__":
     try: main()
     except Exception as exc:
