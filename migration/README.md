@@ -48,3 +48,14 @@ For Beauty, use the separate `BEAUTY_SHOPIFY_STORE_DOMAIN`, `BEAUTY_SHOPIFY_CLIE
 **Not yet included:** products, customers, orders, inventory, app installations, domains, navigation menus, theme files/settings, scripts, or private media binaries. Public Shopify CDN image URLs are preserved as references; the original store must remain available until the destination is checked. Theme migration must be reviewed separately and must not publish a theme automatically.
 
 After restore, compare counts, inspect representative pages/articles and verify canonicals, redirects and sitemap output before switching any scheduled publisher. Keep the source store and schedules unchanged until that sign-off.
+
+
+## GitHub Actions runbook
+1. Add the source and destination credentials as the repository secrets listed above. Beauty uses its separate `BEAUTY_*` secret names.
+2. Run **Actions → Shopify Migration → Run workflow** with operation `backup` and the correct brand profile. Downloaded backup is retained as a workflow artifact for 90 days; note that run's ID.
+3. Run the workflow again with operation `restore`, the same profile, and `backup_run_id` set to the backup run ID. Leave `apply=false` first to review the dry-run plan.
+4. After reviewing the plan, rerun with `apply=true` to create missing blogs/articles/pages on the destination. Existing handles are skipped.
+5. Run with operation `verify` and the same `backup_run_id`. It compares source archive handles against the destination and reports missing blogs, articles, and pages.
+6. Keep the source store and its scheduled publishers intact until verification and a separate SEO/theme/media/automation checklist is complete.
+
+The workflow never changes GitHub secrets, scheduled publishing jobs, store domains, or production automation routing automatically. After successful reconciliation, update the destination store credentials in the existing repository secrets yourself; keep the old source credentials and backup until the next normal publishing run is confirmed.
