@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Portable Shopify content migration with store locks, dry-run restore and read-back verification.
 
-Supported records: blogs, blog articles, online-store pages, and their SEO/image references.
+Supported records: blogs, blog articles, online-store pages, and public image references.
 This tool deliberately does not migrate customers, orders, payments, products, inventory,
 apps, domains, theme publication state, or secrets. Theme files/settings require a separate
 reviewed theme migration because app/theme scripts must not be copied blindly.
@@ -12,9 +12,9 @@ from pathlib import Path
 
 API_VERSION = os.getenv("SHOPIFY_API_VERSION", "2026-10")
 PROFILES = {
-    "news": {"name": "VALUTED NEWS", "public_domain": "valutednews.com", "myshopify_domain": "5xd8ae-md.myshopify.com", "blog_handles": ["valuted-news"]},
+    "news": {"name": "VALUTED NEWS", "public_domain": "valutednews.com", "myshopify_domain": "5xd8ae-md.myshopify.com", "blog_handles": ["news", "hidden-egypt-stories"]},
     "solepick": {"name": "SolePick Recipes", "public_domain": "solepick.site", "myshopify_domain": "0mxbjk-cz.myshopify.com", "blog_handles": ["recipes"]},
-    "beauty": {"name": "VALUTED BEAUTY", "public_domain": "valutedbeauty.online", "myshopify_domain": None, "blog_handles": ["free-beauty-academy", "beauty-trends"]},
+    "beauty": {"name": "VALUTED BEAUTY", "public_domain": "valutedbeauty.online", "myshopify_domain": "zdnann-ir.myshopify.com", "blog_handles": ["free-beauty-academy", "beauty-trends"]},
 }
 
 class MigrationError(RuntimeError): pass
@@ -70,30 +70,30 @@ def export_store(api, profile):
     actual_domain = (shop.get("primaryDomain") or {}).get("host", "").lower()
     if actual_domain and actual_domain not in (profile["public_domain"], "www." + profile["public_domain"]):
         raise MigrationError(f"Store lock failed: expected {profile['public_domain']}, got {actual_domain}.")
-    blogs = pages_all(api, "blogs", "query($first:Int!,$after:String){blogs(first:$first,after:$after){nodes{id title handle commentPolicy feed{id} } pageInfo{hasNextPage endCursor}}}")
+    blogs = pages_all(api, "blogs", "query($first:Int!,$after:String){blogs(first:$first,after:$after){nodes{id title handle commentPolicy} pageInfo{hasNextPage endCursor}}}")
     allowed = set(profile["blog_handles"])
     selected = [b for b in blogs if b["handle"] in allowed]
     if not selected:
         # News may use a custom handle; fail closed rather than exporting another store's blog.
         raise MigrationError("No profile-approved blog handle found. Review the profile mapping before migration.")
-    article_query = """query($first:Int!,$after:String,$filter:String!){articles(first:$first,after:$after,query:$filter){nodes{id title handle body summary tags publishedAt isPublished image{url altText} author{name} blog{handle} seo{title description}} pageInfo{hasNextPage endCursor}}}"""
+    article_query = """query($first:Int!,$after:String,$filter:String!){articles(first:$first,after:$after,query:$filter){nodes{id title handle body summary tags publishedAt isPublished image{url altText} author{name} blog{handle}} pageInfo{hasNextPage endCursor}}}"""
     articles = []
     for blog in selected:
         articles += pages_all(api, "articles", article_query, {"filter": "blog_id:" + blog["id"].split("/")[-1]})
-    page_query = """query($first:Int!,$after:String){pages(first:$first,after:$after){nodes{id title handle body publishedAt isPublished templateSuffix seo{title description}} pageInfo{hasNextPage endCursor}}}"""
+    page_query = """query($first:Int!,$after:String){pages(first:$first,after:$after){nodes{id title handle body publishedAt isPublished templateSuffix} pageInfo{hasNextPage endCursor}}}"""
     pages = pages_all(api, "pages", page_query)
     return {
         "format":"valuted-shopify-migration-v1", "profile":profile, "source":shop,
         "created_at":dt.datetime.now(dt.timezone.utc).isoformat(),
         "blogs":[{k:b.get(k) for k in ("title","handle","commentPolicy")} for b in selected],
-        "articles":[{k:a.get(k) for k in ("title","handle","body","summary","tags","publishedAt","isPublished","image","author","blog","seo")} for a in articles],
-        "pages":[{k:p.get(k) for k in ("title","handle","body","publishedAt","isPublished","templateSuffix","seo")} for p in pages],
+        "articles":[{k:a.get(k) for k in ("title","handle","body","summary","tags","publishedAt","isPublished","image","author","blog")} for a in articles],
+        "pages":[{k:p.get(k) for k in ("title","handle","body","publishedAt","isPublished","templateSuffix")} for p in pages],
     }
 
 def existing_handles(api, field, query):
     return {x["handle"] for x in pages_all(api, field, query)}
 
-def restore_archive(api, archive, apply=False):
+def restore_archive(api, archive, profile, apply=False):
     if archive.get("format") != "valuted-shopify-migration-v1":
         raise MigrationError("Unsupported or invalid migration archive.")
     target = api.shop()
@@ -141,7 +141,7 @@ def restore_archive(api, archive, apply=False):
         created.append({"type":"article","handle":handle,"id":payload["article"]["id"]})
     for page in archive["pages"]:
         if page["handle"] in current_pages: continue
-        inp={k:page.get(k) for k in ("title","handle","body","publishedAt","isPublished","templateSuffix","seo")}
+        inp={k:page.get(k) for k in ("title","handle","body","isPublished","templateSuffix")}\n        inp["publishDate"]=page.get("publishedAt")
         result=api.gql("mutation($page:PageCreateInput!){pageCreate(page:$page){page{id handle} userErrors{field message}}}",{"page":inp})
         payload=result["pageCreate"]
         if payload["userErrors"]: raise MigrationError("Page create failed for "+page["handle"]+": "+json.dumps(payload["userErrors"]))
@@ -163,7 +163,7 @@ def main():
     elif args.operation=="restore":
         archive=json.loads(Path(args.archive).read_text(encoding="utf-8"))
         api=Shopify(os.getenv("DEST_SHOPIFY_STORE_DOMAIN"),os.getenv("DEST_SHOPIFY_CLIENT_ID"),os.getenv("DEST_SHOPIFY_CLIENT_SECRET"))
-        print(json.dumps(restore_archive(api,archive,args.apply),ensure_ascii=False,indent=2))
+        print(json.dumps(restore_archive(api,archive,profile,args.apply),ensure_ascii=False,indent=2))
     else:
         archive=json.loads(Path(args.archive).read_text(encoding="utf-8"))
         if archive.get("format")!="valuted-shopify-migration-v1" or archive.get("profile",{}).get("name")!=profile["name"]:
