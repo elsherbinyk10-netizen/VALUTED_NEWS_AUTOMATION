@@ -34,15 +34,15 @@ Destination:
 - `DEST_SHOPIFY_CLIENT_ID`
 - `DEST_SHOPIFY_CLIENT_SECRET`
 
-The Shopify app must be installed on each store and granted Admin API access to read/write blogs, articles and pages. The tool exchanges the Client ID/Secret for a short-lived token at runtime and never writes tokens to disk.
+For Beauty, use the separate `BEAUTY_SHOPIFY_STORE_DOMAIN`, `BEAUTY_SHOPIFY_CLIENT_ID`, `BEAUTY_SHOPIFY_CLIENT_SECRET`, `BEAUTY_DEST_SHOPIFY_STORE_DOMAIN`, `BEAUTY_DEST_SHOPIFY_CLIENT_ID`, and `BEAUTY_DEST_SHOPIFY_CLIENT_SECRET` repository secrets. News and SolePick use the standard source/destination secret names. The Shopify app must be installed on each store and granted Admin API access to read/write blogs, articles and pages. The tool exchanges the Client ID/Secret for a short-lived token at runtime and never writes tokens to disk.
 
 ## Safety and coverage
 
-- Source domain is checked against the selected profile before export.
+- Source public domain and verified Shopify Admin domain are checked against the selected profile before export.
 - Source and destination must be different Shopify stores.
 - Restore is dry-run unless `--apply` is explicitly supplied.
 - Existing article/page handles are skipped, making retries safe and idempotent.
-- Blog handles are mapped within the selected profile; cross-store profile mismatch stops. News profile includes the `news` and `hidden-egypt-stories` blogs; SolePick uses `recipes`; Beauty includes `free-beauty-academy` and `beauty-trends`.
+- Blog handles are mapped within the selected profile; cross-store profile mismatch stops. News includes `news` and `hidden-egypt-stories`; SolePick uses `recipes`; Beauty includes `free-beauty-academy` and `beauty-trends`. News profile includes the `news` and `hidden-egypt-stories` blogs; SolePick uses `recipes`; Beauty includes `free-beauty-academy` and `beauty-trends`.
 - Archive includes blog articles, pages, SEO fields, publication state, article image URLs/alt text, body HTML and summary.
 
 **Not yet included:** products, customers, orders, inventory, app installations, domains, navigation menus, theme files/settings, scripts, or private media binaries. Public Shopify CDN image URLs are preserved as references; the original store must remain available until the destination is checked. Theme migration must be reviewed separately and must not publish a theme automatically.
