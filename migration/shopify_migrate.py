@@ -68,6 +68,8 @@ def pages_all(api, field, query, variables=None):
 def export_store(api, profile):
     shop = api.shop()
     actual_domain = (shop.get("primaryDomain") or {}).get("host", "").lower()
+    if profile.get("myshopify_domain") and shop.get("myshopifyDomain") != profile["myshopify_domain"]:
+        raise MigrationError(f"Shopify domain lock failed for {profile['name']}: got {shop.get('myshopifyDomain')}.")
     if actual_domain and actual_domain not in (profile["public_domain"], "www." + profile["public_domain"]):
         raise MigrationError(f"Store lock failed: expected {profile['public_domain']}, got {actual_domain}.")
     blogs = pages_all(api, "blogs", "query($first:Int!,$after:String){blogs(first:$first,after:$after){nodes{id title handle commentPolicy} pageInfo{hasNextPage endCursor}}}")
@@ -76,7 +78,7 @@ def export_store(api, profile):
     if not selected:
         # News may use a custom handle; fail closed rather than exporting another store's blog.
         raise MigrationError("No profile-approved blog handle found. Review the profile mapping before migration.")
-    article_query = """query($first:Int!,$after:String,$filter:String!){articles(first:$first,after:$after,query:$filter){nodes{id title handle body summary tags publishedAt isPublished image{url altText} author{name} blog{handle}} pageInfo{hasNextPage endCursor}}}"""
+    article_query = """query($first:Int!,$after:String,$filter:String!){articles(first:$first,after:$after,query:$filter){nodes{id title handle body summary tags publishedAt isPublished templateSuffix image{url altText} author{name} blog{handle}} pageInfo{hasNextPage endCursor}}}"""
     articles = []
     for blog in selected:
         articles += pages_all(api, "articles", article_query, {"filter": "blog_id:" + blog["id"].split("/")[-1]})
@@ -86,7 +88,7 @@ def export_store(api, profile):
         "format":"valuted-shopify-migration-v1", "profile":profile, "source":shop,
         "created_at":dt.datetime.now(dt.timezone.utc).isoformat(),
         "blogs":[{k:b.get(k) for k in ("title","handle","commentPolicy")} for b in selected],
-        "articles":[{k:a.get(k) for k in ("title","handle","body","summary","tags","publishedAt","isPublished","image","author","blog")} for a in articles],
+        "articles":[{k:a.get(k) for k in ("title","handle","body","summary","tags","publishedAt","isPublished","templateSuffix","image","author","blog")} for a in articles],
         "pages":[{k:p.get(k) for k in ("title","handle","body","publishedAt","isPublished","templateSuffix")} for p in pages],
     }
 
@@ -122,7 +124,7 @@ def restore_archive(api, archive, profile, apply=False):
     for blog in archive["blogs"]:
         if blog["handle"] not in target_blogs:
             result=api.gql("mutation($blog:BlogCreateInput!){blogCreate(blog:$blog){blog{id handle} userErrors{field message}}}",
-                {"blog":{"title":blog["title"],"handle":blog["handle"]}})
+                {"blog":{"title":blog["title"],"handle":blog["handle"],"commentPolicy":blog.get("commentPolicy") }})
             payload=result["blogCreate"]
             if payload["userErrors"]: raise MigrationError("Blog create failed: "+json.dumps(payload["userErrors"]))
             blog_ids[blog["handle"]]=payload["blog"]["id"]
