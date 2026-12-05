@@ -18,7 +18,7 @@ python migration/shopify_migrate.py restore --profile solepick --archive migrati
 python migration/shopify_migrate.py restore --profile solepick --archive migration-backup.json --apply
 ```
 
-Use profile `news`, `solepick`, or `beauty`. Each profile has a strict public-domain/store identity lock. Beauty's *.myshopify.com domain must be supplied through the environment because it is not confirmed in the existing automation records.
+Use profile `news`, `solepick`, or `beauty`. Each profile has a strict public-domain/store identity lock. Verified Shopify Admin domains: News `5xd8ae-md.myshopify.com`, SolePick `0mxbjk-cz.myshopify.com`, Beauty `zdnann-ir.myshopify.com`.
 
 ## Credentials (never commit these)
 
@@ -42,7 +42,7 @@ The Shopify app must be installed on each store and granted Admin API access to 
 - Source and destination must be different Shopify stores.
 - Restore is dry-run unless `--apply` is explicitly supplied.
 - Existing article/page handles are skipped, making retries safe and idempotent.
-- Blog handles are mapped within the selected profile; cross-store profile mismatch stops.
+- Blog handles are mapped within the selected profile; cross-store profile mismatch stops. News profile includes the `news` and `hidden-egypt-stories` blogs; SolePick uses `recipes`; Beauty includes `free-beauty-academy` and `beauty-trends`.
 - Archive includes blog articles, pages, SEO fields, publication state, article image URLs/alt text, body HTML and summary.
 
 **Not yet included:** products, customers, orders, inventory, app installations, domains, navigation menus, theme files/settings, scripts, or private media binaries. Public Shopify CDN image URLs are preserved as references; the original store must remain available until the destination is checked. Theme migration must be reviewed separately and must not publish a theme automatically.
