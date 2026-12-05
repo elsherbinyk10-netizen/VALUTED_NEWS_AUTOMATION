@@ -8,7 +8,7 @@ on:
         type: choice
         options: [backup, verify, restore]
       profile:
-        description: Store profile (must match the credentials configured in this repository)
+        description: Brand/store profile
         required: true
         type: choice
         options: [news, solepick, beauty]
@@ -29,26 +29,14 @@ jobs:
           python-version: '3.12'
       - name: Run safety tests
         run: python -m unittest discover -s migration/tests -v
-      - name: Validate operation
-        env:
-          PROFILE: ${{ inputs.profile }}
-          OPERATION: ${{ inputs.operation }}
-          APPLY: ${{ inputs.apply }}
-        run: |
-          if [ "$PROFILE" = "beauty" ]; then
-            echo "Beauty credentials must be configured separately before running this profile."
-            exit 1
-          fi
       - name: Run migration operation
         env:
-          SHOPIFY_STORE_DOMAIN: ${{ secrets.SHOPIFY_STORE_DOMAIN }}
-          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
-          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
-          SHOPIFY_API_KEY: ${{ secrets.SHOPIFY_API_KEY }}
-          SHOPIFY_API_SECRET: ${{ secrets.SHOPIFY_API_SECRET }}
-          DEST_SHOPIFY_STORE_DOMAIN: ${{ secrets.DEST_SHOPIFY_STORE_DOMAIN }}
-          DEST_SHOPIFY_CLIENT_ID: ${{ secrets.DEST_SHOPIFY_CLIENT_ID }}
-          DEST_SHOPIFY_CLIENT_SECRET: ${{ secrets.DEST_SHOPIFY_CLIENT_SECRET }}
+          SHOPIFY_STORE_DOMAIN: ${{ inputs.profile == 'news' && secrets.SHOPIFY_STORE_DOMAIN || inputs.profile == 'solepick' && secrets.SHOPIFY_STORE_DOMAIN || secrets.BEAUTY_SHOPIFY_STORE_DOMAIN }}
+          SHOPIFY_CLIENT_ID: ${{ inputs.profile == 'news' && secrets.SHOPIFY_API_KEY || inputs.profile == 'solepick' && secrets.SHOPIFY_CLIENT_ID || secrets.BEAUTY_SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ inputs.profile == 'news' && secrets.SHOPIFY_API_SECRET || inputs.profile == 'solepick' && secrets.SHOPIFY_CLIENT_SECRET || secrets.BEAUTY_SHOPIFY_CLIENT_SECRET }}
+          DEST_SHOPIFY_STORE_DOMAIN: ${{ inputs.profile == 'beauty' && secrets.BEAUTY_DEST_SHOPIFY_STORE_DOMAIN || secrets.DEST_SHOPIFY_STORE_DOMAIN }}
+          DEST_SHOPIFY_CLIENT_ID: ${{ inputs.profile == 'beauty' && secrets.BEAUTY_DEST_SHOPIFY_CLIENT_ID || secrets.DEST_SHOPIFY_CLIENT_ID }}
+          DEST_SHOPIFY_CLIENT_SECRET: ${{ inputs.profile == 'beauty' && secrets.BEAUTY_DEST_SHOPIFY_CLIENT_SECRET || secrets.DEST_SHOPIFY_CLIENT_SECRET }}
         run: |
           mkdir -p migration-output
           python migration/shopify_migrate.py "${{ inputs.operation }}" --profile "${{ inputs.profile }}" --archive migration-output/migration-backup.json ${{ inputs.apply && '--apply' || '' }}
