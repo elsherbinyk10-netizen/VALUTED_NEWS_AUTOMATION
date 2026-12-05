@@ -31,9 +31,9 @@ jobs:
         run: python -m unittest discover -s migration/tests -v
       - name: Run migration operation
         env:
-          SHOPIFY_STORE_DOMAIN: ${{ inputs.profile == 'news' && secrets.SHOPIFY_STORE_DOMAIN || inputs.profile == 'solepick' && secrets.SHOPIFY_STORE_DOMAIN || secrets.BEAUTY_SHOPIFY_STORE_DOMAIN }}
-          SHOPIFY_CLIENT_ID: ${{ inputs.profile == 'news' && secrets.SHOPIFY_API_KEY || inputs.profile == 'solepick' && secrets.SHOPIFY_CLIENT_ID || secrets.BEAUTY_SHOPIFY_CLIENT_ID }}
-          SHOPIFY_CLIENT_SECRET: ${{ inputs.profile == 'news' && secrets.SHOPIFY_API_SECRET || inputs.profile == 'solepick' && secrets.SHOPIFY_CLIENT_SECRET || secrets.BEAUTY_SHOPIFY_CLIENT_SECRET }}
+          SHOPIFY_STORE_DOMAIN: ${{ inputs.profile == 'beauty' && secrets.BEAUTY_SHOPIFY_STORE_DOMAIN || secrets.SHOPIFY_STORE_DOMAIN }}
+          SHOPIFY_CLIENT_ID: ${{ inputs.profile == 'news' && secrets.SHOPIFY_API_KEY || inputs.profile == 'beauty' && secrets.BEAUTY_SHOPIFY_CLIENT_ID || secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ inputs.profile == 'news' && secrets.SHOPIFY_API_SECRET || inputs.profile == 'beauty' && secrets.BEAUTY_SHOPIFY_CLIENT_SECRET || secrets.SHOPIFY_CLIENT_SECRET }}
           DEST_SHOPIFY_STORE_DOMAIN: ${{ inputs.profile == 'beauty' && secrets.BEAUTY_DEST_SHOPIFY_STORE_DOMAIN || secrets.DEST_SHOPIFY_STORE_DOMAIN }}
           DEST_SHOPIFY_CLIENT_ID: ${{ inputs.profile == 'beauty' && secrets.BEAUTY_DEST_SHOPIFY_CLIENT_ID || secrets.DEST_SHOPIFY_CLIENT_ID }}
           DEST_SHOPIFY_CLIENT_SECRET: ${{ inputs.profile == 'beauty' && secrets.BEAUTY_DEST_SHOPIFY_CLIENT_SECRET || secrets.DEST_SHOPIFY_CLIENT_SECRET }}
