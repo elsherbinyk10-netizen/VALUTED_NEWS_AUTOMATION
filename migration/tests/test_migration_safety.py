@@ -1,5 +1,5 @@
 import unittest
-from migration.shopify_migrate import PROFILES, MigrationError, restore_archive
+from migration.shopify_migrate import PROFILES, MigrationError, restore_archive, verify_destination
 
 class FakeAPI:
     def __init__(self, domain="destination.myshopify.com"):
@@ -25,7 +25,7 @@ class MigrationSafetyTests(unittest.TestCase):
     def test_refuses_cross_profile_archive(self):
         with self.assertRaises(MigrationError):
             restore_archive(FakeAPI(),self.archive(),PROFILES["news"],False)
-    def test_profiles_are_isolated(self):
+    def test_destination_verification_reports_missing_content(self):\n        report=verify_destination(FakeAPI(),self.archive(),PROFILES["solepick"])\n        self.assertEqual(report["status"],"incomplete")\n        self.assertEqual(report["missing"]["blogs"],["recipes"])\n    def test_profiles_are_isolated(self):
         self.assertNotEqual(PROFILES["news"]["public_domain"],PROFILES["solepick"]["public_domain"])
         self.assertNotEqual(PROFILES["beauty"]["public_domain"],PROFILES["solepick"]["public_domain"])
 
