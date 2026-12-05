@@ -25,7 +25,11 @@ class MigrationSafetyTests(unittest.TestCase):
     def test_refuses_cross_profile_archive(self):
         with self.assertRaises(MigrationError):
             restore_archive(FakeAPI(),self.archive(),PROFILES["news"],False)
-    def test_destination_verification_reports_missing_content(self):\n        report=verify_destination(FakeAPI(),self.archive(),PROFILES["solepick"])\n        self.assertEqual(report["status"],"incomplete")\n        self.assertEqual(report["missing"]["blogs"],["recipes"])\n    def test_profiles_are_isolated(self):
+    def test_destination_verification_reports_missing_content(self):
+        report=verify_destination(FakeAPI(),self.archive(),PROFILES["solepick"])
+        self.assertEqual(report["status"],"incomplete")
+        self.assertEqual(report["missing"]["blogs"],["recipes"])
+    def test_profiles_are_isolated(self):
         self.assertNotEqual(PROFILES["news"]["public_domain"],PROFILES["solepick"]["public_domain"])
         self.assertNotEqual(PROFILES["beauty"]["public_domain"],PROFILES["solepick"]["public_domain"])
 
