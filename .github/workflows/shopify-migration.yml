@@ -1,0 +1,61 @@
+name: Shopify Migration (manual, guarded)
+on:
+  workflow_dispatch:
+    inputs:
+      operation:
+        description: backup, verify, or restore
+        required: true
+        type: choice
+        options: [backup, verify, restore]
+      profile:
+        description: Store profile (must match the credentials configured in this repository)
+        required: true
+        type: choice
+        options: [news, solepick, beauty]
+      apply:
+        description: Apply restore writes (leave false for a dry-run)
+        required: true
+        type: boolean
+        default: false
+jobs:
+  migration:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run safety tests
+        run: python -m unittest discover -s migration/tests -v
+      - name: Validate operation
+        env:
+          PROFILE: ${{ inputs.profile }}
+          OPERATION: ${{ inputs.operation }}
+          APPLY: ${{ inputs.apply }}
+        run: |
+          if [ "$PROFILE" = "beauty" ]; then
+            echo "Beauty credentials must be configured separately before running this profile."
+            exit 1
+          fi
+      - name: Run migration operation
+        env:
+          SHOPIFY_STORE_DOMAIN: ${{ secrets.SHOPIFY_STORE_DOMAIN }}
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+          SHOPIFY_API_KEY: ${{ secrets.SHOPIFY_API_KEY }}
+          SHOPIFY_API_SECRET: ${{ secrets.SHOPIFY_API_SECRET }}
+          DEST_SHOPIFY_STORE_DOMAIN: ${{ secrets.DEST_SHOPIFY_STORE_DOMAIN }}
+          DEST_SHOPIFY_CLIENT_ID: ${{ secrets.DEST_SHOPIFY_CLIENT_ID }}
+          DEST_SHOPIFY_CLIENT_SECRET: ${{ secrets.DEST_SHOPIFY_CLIENT_SECRET }}
+        run: |
+          mkdir -p migration-output
+          python migration/shopify_migrate.py "${{ inputs.operation }}" --profile "${{ inputs.profile }}" --archive migration-output/migration-backup.json ${{ inputs.apply && '--apply' || '' }}
+      - name: Upload migration archive
+        if: inputs.operation == 'backup'
+        uses: actions/upload-artifact@v4
+        with:
+          name: shopify-migration-backup-${{ inputs.profile }}
+          path: migration-output/migration-backup.json
+          retention-days: 90
