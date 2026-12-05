@@ -1,0 +1,50 @@
+# Portable Shopify Migration
+
+This repository contains a guarded, repeatable migration tool. It does not change production workflows or switch publishing destinations.
+
+## Commands
+
+```bash
+# Export from the source store (creates migration-backup.json)
+python migration/shopify_migrate.py backup --profile solepick
+
+# Validate an archive and print a checksum/count report
+python migration/shopify_migrate.py verify --profile solepick
+
+# Preview a restore (NO writes)
+python migration/shopify_migrate.py restore --profile solepick --archive migration-backup.json
+
+# Apply only after reviewing the dry-run plan
+python migration/shopify_migrate.py restore --profile solepick --archive migration-backup.json --apply
+```
+
+Use profile `news`, `solepick`, or `beauty`. Each profile has a strict public-domain/store identity lock. Beauty's *.myshopify.com domain must be supplied through the environment because it is not confirmed in the existing automation records.
+
+## Credentials (never commit these)
+
+Source:
+- `SHOPIFY_STORE_DOMAIN`
+- `SHOPIFY_CLIENT_ID`
+- `SHOPIFY_CLIENT_SECRET`
+
+Legacy News aliases are supported for source authentication: `SHOPIFY_API_KEY` and `SHOPIFY_API_SECRET`.
+
+Destination:
+- `DEST_SHOPIFY_STORE_DOMAIN`
+- `DEST_SHOPIFY_CLIENT_ID`
+- `DEST_SHOPIFY_CLIENT_SECRET`
+
+The Shopify app must be installed on each store and granted Admin API access to read/write blogs, articles and pages. The tool exchanges the Client ID/Secret for a short-lived token at runtime and never writes tokens to disk.
+
+## Safety and coverage
+
+- Source domain is checked against the selected profile before export.
+- Source and destination must be different Shopify stores.
+- Restore is dry-run unless `--apply` is explicitly supplied.
+- Existing article/page handles are skipped, making retries safe and idempotent.
+- Blog handles are mapped within the selected profile; cross-store profile mismatch stops.
+- Archive includes blog articles, pages, SEO fields, publication state, article image URLs/alt text, body HTML and summary.
+
+**Not yet included:** products, customers, orders, inventory, app installations, domains, navigation menus, theme files/settings, scripts, or private media binaries. Public Shopify CDN image URLs are preserved as references; the original store must remain available until the destination is checked. Theme migration must be reviewed separately and must not publish a theme automatically.
+
+After restore, compare counts, inspect representative pages/articles and verify canonicals, redirects and sitemap output before switching any scheduled publisher. Keep the source store and schedules unchanged until that sign-off.
