@@ -12,6 +12,10 @@ on:
         required: true
         type: choice
         options: [news, solepick, beauty]
+      backup_run_id:
+        description: Required for verify/restore; GitHub Actions run ID that created the backup artifact
+        required: false
+        type: string
       apply:
         description: Apply restore writes (leave false for a dry-run)
         required: true
@@ -22,6 +26,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
+      actions: read
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,6 +34,24 @@ jobs:
           python-version: '3.12'
       - name: Run safety tests
         run: python -m unittest discover -s migration/tests -v
+      - name: Validate backup selection
+        if: inputs.operation != 'backup'
+        env:
+          BACKUP_RUN_ID: ${{ inputs.backup_run_id }}
+        run: |
+          if [ -z "$BACKUP_RUN_ID" ]; then
+            echo "Provide the run ID of the backup artifact to verify or restore."
+            exit 1
+          fi
+      - name: Download selected backup
+        if: inputs.operation != 'backup'
+        uses: actions/download-artifact@v4
+        with:
+          name: shopify-migration-backup-${{ inputs.profile }}
+          run-id: ${{ inputs.backup_run_id }}
+          repository: ${{ github.repository }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: migration-output
       - name: Run migration operation
         env:
           SHOPIFY_STORE_DOMAIN: ${{ inputs.profile == 'beauty' && secrets.BEAUTY_SHOPIFY_STORE_DOMAIN || secrets.SHOPIFY_STORE_DOMAIN }}
