@@ -1,0 +1,26 @@
+import json, unittest
+from migration.shopify_migrate import PROFILES, MigrationError, restore_archive
+
+class FakeAPI:
+    def __init__(self, domain="destination.myshopify.com"):
+        self.domain=domain
+    def shop(self):
+        return {"myshopifyDomain":self.domain,"primaryDomain":{"host":"example.com"}}
+
+class MigrationSafetyTests(unittest.TestCase):
+    def archive(self):
+        return {"format":"valuted-shopify-migration-v1","profile":PROFILES["solepick"],
+                "source":{"myshopifyDomain":"source.myshopify.com"},
+                "blogs":[{"title":"Recipes","handle":"recipes"}],"articles":[],"pages":[]}
+    def test_refuses_same_store(self):
+        with self.assertRaises(MigrationError):
+            restore_archive(FakeAPI("source.myshopify.com"),self.archive(),False)
+    def test_dry_run_has_no_write_path(self):
+        result=restore_archive(FakeAPI(),self.archive(),False)
+        self.assertTrue(result["dry_run"])
+        self.assertEqual(result["planned"][0]["action"],"create")
+    def test_profiles_are_isolated(self):
+        self.assertNotEqual(PROFILES["news"]["public_domain"],PROFILES["solepick"]["public_domain"])
+        self.assertNotEqual(PROFILES["beauty"]["public_domain"],PROFILES["solepick"]["public_domain"])
+
+if __name__=="__main__": unittest.main()
