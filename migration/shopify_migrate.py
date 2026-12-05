@@ -67,6 +67,8 @@ def pages_all(api, field, query, variables=None):
 
 def export_store(api, profile):
     shop = api.shop()
+    if profile.get("myshopify_domain") and shop.get("myshopifyDomain") != profile["myshopify_domain"]:
+        raise MigrationError(f"Shopify domain lock failed for {profile['name']}: got {shop.get('myshopifyDomain')}.")
     actual_domain = (shop.get("primaryDomain") or {}).get("host", "").lower()
     if profile.get("myshopify_domain") and shop.get("myshopifyDomain") != profile["myshopify_domain"]:
         raise MigrationError(f"Shopify domain lock failed for {profile['name']}: got {shop.get('myshopifyDomain')}.")
@@ -98,6 +100,8 @@ def existing_handles(api, field, query):
 def restore_archive(api, archive, profile, apply=False):
     if archive.get("format") != "valuted-shopify-migration-v1":
         raise MigrationError("Unsupported or invalid migration archive.")
+    if archive.get("profile", {}).get("name") != profile["name"]:
+        raise MigrationError("Archive profile mismatch; refusing cross-store restore.")
     target = api.shop()
     src_domain = archive.get("source", {}).get("myshopifyDomain")
     if target.get("myshopifyDomain") == src_domain:
@@ -133,17 +137,20 @@ def restore_archive(api, archive, profile, apply=False):
         handle=article["handle"]; blog_handle=article.get("blog",{}).get("handle")
         if (blog_handle,handle) in current_articles: continue
         image=article.get("image")
-        inp={k:article.get(k) for k in ("title","handle","body","summary","tags","publishedAt","isPublished")}
+        inp={k:article.get(k) for k in ("title","handle","body","summary","tags","isPublished","templateSuffix")}
+        inp["publishDate"]=article.get("publishedAt")
+        inp["author"]={"name":(article.get("author") or {}).get("name") or "VALUTED NETWORK GROUP"}
+        inp["blogId"]=blog_ids[blog_handle]
         inp["blogId"]=blog_ids[blog_handle]
         if image and image.get("url"): inp["image"]={"url":image["url"],"altText":image.get("altText") or ""}
-        if article.get("seo"): inp["seo"]=article["seo"]
         result=api.gql("mutation($article:ArticleCreateInput!){articleCreate(article:$article){article{id handle} userErrors{field message}}}",{"article":inp})
         payload=result["articleCreate"]
         if payload["userErrors"]: raise MigrationError("Article create failed for "+handle+": "+json.dumps(payload["userErrors"]))
         created.append({"type":"article","handle":handle,"id":payload["article"]["id"]})
     for page in archive["pages"]:
         if page["handle"] in current_pages: continue
-        inp={k:page.get(k) for k in ("title","handle","body","isPublished","templateSuffix")}\n        inp["publishDate"]=page.get("publishedAt")
+        inp={k:page.get(k) for k in ("title","handle","body","isPublished","templateSuffix")}
+        inp["publishDate"]=page.get("publishedAt")
         result=api.gql("mutation($page:PageCreateInput!){pageCreate(page:$page){page{id handle} userErrors{field message}}}",{"page":inp})
         payload=result["pageCreate"]
         if payload["userErrors"]: raise MigrationError("Page create failed for "+page["handle"]+": "+json.dumps(payload["userErrors"]))
