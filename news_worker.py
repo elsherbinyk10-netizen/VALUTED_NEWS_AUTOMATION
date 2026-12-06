@@ -94,7 +94,7 @@ def resolve_discovery_source_url(url):
         }
         page = requests.get(
             f"https://news.google.com/rss/articles/{article_id}",
-            headers=headers, timeout=(5, 15), allow_redirects=True,
+            headers=headers, timeout=(3, 5), allow_redirects=True,
         )
         if not page.ok:
             logging.debug("Google News article shell returned HTTP %s", page.status_code)
@@ -125,7 +125,7 @@ def resolve_discovery_source_url(url):
                 "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
                 "Referer": f"https://news.google.com/rss/articles/{article_id}",
             },
-            timeout=(5, 15),
+            timeout=(3, 5),
         )
         if not rpc.ok:
             logging.debug("Google News URL RPC returned HTTP %s", rpc.status_code)
