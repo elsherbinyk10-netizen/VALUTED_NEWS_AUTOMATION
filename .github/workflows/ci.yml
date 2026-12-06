@@ -1,0 +1,49 @@
+name: Valuted News CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main, "fix/**"]
+    paths:
+      - "news_worker.py"
+      - "article_quality.py"
+      - "publisher_video.py"
+      - "official_channel_video.py"
+      - "publisher_image_policy.py"
+      - "image_quality.py"
+      - "feeds.json"
+      - "tests/**"
+      - "requirements.txt"
+      - ".github/workflows/ci.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: valuted-news-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install test dependencies
+        run: python -m pip install --disable-pip-version-check -r requirements.txt
+
+      - name: Validate Python syntax
+        run: python -m py_compile news_worker.py article_quality.py image_quality.py publisher_image_policy.py publisher_video.py official_channel_video.py
+
+      - name: Run full test suite without Shopify credentials
+        run: python -m unittest discover -s tests -v
