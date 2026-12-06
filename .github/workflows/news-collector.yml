@@ -45,7 +45,7 @@ jobs:
       SHOPIFY_API_VERSION: "2026-10"
       AUTO_PUBLISH: 'true'
       MAX_ARTICLES_PER_RUN: '5'
-      MAX_AGE_HOURS: ${{ vars.MAX_AGE_HOURS || '36' }}
+      MAX_AGE_HOURS: ${{ vars.MAX_AGE_HOURS || '24' }}
 
     steps:
       - name: Check out repository
