@@ -1564,11 +1564,15 @@ def main():
                 continue
             if normalized_story_title(title) in existing_titles:
                 continue
+            # Bound resolver work so a very large set of city feeds cannot
+            # consume the entire publishing window before editorial checks.
+            if source_url not in discovery_urls and len(discovery_urls) >= 180:
+                continue
             discovery_urls[source_url] = source_url
 
     resolved_discovery_urls = {}
     if discovery_urls:
-        with ThreadPoolExecutor(max_workers=8) as executor:
+        with ThreadPoolExecutor(max_workers=20) as executor:
             futures = {
                 executor.submit(resolve_discovery_source_url, source_url): source_url
                 for source_url in discovery_urls
