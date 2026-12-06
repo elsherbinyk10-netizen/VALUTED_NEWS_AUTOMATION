@@ -71,19 +71,80 @@ def is_trusted_publisher_url(url):
 
 
 def resolve_discovery_source_url(url):
-    """Resolve Google News discovery links to direct, allowlisted publisher articles only."""
+    """Resolve Google News RSS tokens through Google's current article URL RPC.
+
+    Plain HTTP redirects stop at Google's article shell; the shell exposes a
+    signed id/timestamp pair used by the Fbv4je batchexecute endpoint. The
+    resolved URL is still subject to the strict publisher allowlist.
+    """
     try:
-        response = requests.get(
-            url,
-            headers={"User-Agent": "VALUTED-NEWS-RSS-Bot/1.0", "Accept": "text/html,application/xhtml+xml"},
-            timeout=(4, 10), allow_redirects=True, stream=True,
+        parsed = urlparse(str(url or ""))
+        if parsed.scheme != "https" or (parsed.hostname or "").lower() != "news.google.com":
+            direct = canonical_url(url)
+            return direct if is_trusted_publisher_url(direct) else ""
+
+        article_id = parsed.path.rstrip("/").split("/")[-1]
+        if not article_id or not re.fullmatch(r"[A-Za-z0-9_-]+", article_id):
+            return ""
+
+        headers = {
+            "User-Agent": "Mozilla/5.0 (compatible; VALUTED-NewsBot/1.0)",
+            "Accept": "text/html,application/xhtml+xml",
+            "Cookie": "CONSENT=YES+cb; SOCS=CAI",
+        }
+        page = requests.get(
+            f"https://news.google.com/rss/articles/{article_id}",
+            headers=headers, timeout=(5, 15), allow_redirects=True,
         )
+        if not page.ok:
+            logging.debug("Google News article shell returned HTTP %s", page.status_code)
+            return ""
+        soup = BeautifulSoup(page.text or "", "html.parser")
+        signed_node = soup.find(attrs={"data-n-a-id": True, "data-n-a-ts": True, "data-n-a-sg": True})
+        if not signed_node:
+            logging.debug("Google News article shell did not expose its signed URL parameters")
+            return ""
+        timestamp = str(signed_node.get("data-n-a-ts") or "").strip()
+        signature = str(signed_node.get("data-n-a-sg") or "").strip()
+        if not timestamp.isdigit() or not signature:
+            return ""
+
+        inner = (
+            '["garturlreq",[["X","X",["X","X"],null,null,1,1,"US:en",null,1,'
+            'null,null,null,null,null,0,1],"X","X",1,[1,1,1],1,1,null,0,0,null,0],'
+            + json.dumps(article_id) + "," + timestamp + "," + json.dumps(signature) + "]"
+        )
+        request_payload = {
+            "f.req": json.dumps([[["Fbv4je", inner, None, "generic"]]])
+        }
+        rpc = requests.post(
+            "https://news.google.com/_/DotsSplashUi/data/batchexecute?rpcids=Fbv4je",
+            data=request_payload,
+            headers={
+                **headers,
+                "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
+                "Referer": f"https://news.google.com/rss/articles/{article_id}",
+            },
+            timeout=(5, 15),
+        )
+        if not rpc.ok:
+            logging.debug("Google News URL RPC returned HTTP %s", rpc.status_code)
+            return ""
+        raw = (rpc.text or "").split("\\n\\n", 1)
+        if len(raw) != 2:
+            logging.debug("Google News URL RPC response had an unexpected format")
+            return ""
         try:
-            final_url = canonical_url(response.url)
-            return final_url if response.ok and is_trusted_publisher_url(final_url) else ""
-        finally:
-            response.close()
-    except requests.RequestException:
+            rows = json.loads(raw[1])
+            row = rows[0][2]
+            resolved = json.loads(row)[1] if row else ""
+        except (ValueError, TypeError, IndexError, KeyError):
+            logging.debug("Google News URL RPC response did not contain a publisher URL")
+            return ""
+        resolved = canonical_url(resolved)
+        return resolved if resolved and is_trusted_publisher_url(resolved) else ""
+    except requests.RequestException as error:
+        logging.debug("Google News URL resolution request failed: %s", error)
         return ""
 
 
