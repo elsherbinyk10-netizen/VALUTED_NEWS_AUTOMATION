@@ -130,7 +130,7 @@ def resolve_discovery_source_url(url):
         if not rpc.ok:
             logging.debug("Google News URL RPC returned HTTP %s", rpc.status_code)
             return ""
-        raw = (rpc.text or "").split("\\n\\n", 1)
+        raw = (rpc.text or "").split("\n\n", 1)
         if len(raw) != 2:
             logging.debug("Google News URL RPC response had an unexpected format")
             return ""
