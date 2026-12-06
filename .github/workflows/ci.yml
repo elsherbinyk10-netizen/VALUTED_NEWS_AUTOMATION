@@ -1,5 +1,5 @@
 name: Valuted News CI
-# Includes signed Google News URL resolver and regional publisher allowlist tests.
+# Includes signed Google News URL resolver and regional publisher allowlist tests; re-run after resolver fixture correction.
 
 on:
   pull_request:
