@@ -54,7 +54,13 @@ def canonical_url(url):
         return ""
 
 TRUSTED_PUBLISHER_DOMAINS = (
+    # International wire services and established global publishers.
     "bbc.co.uk", "bbc.com", "npr.org", "nasa.gov", "theguardian.com",
+    "reuters.com", "apnews.com", "aljazeera.com",
+    # Egyptian and Arabic-language reporting desks requested for regional coverage.
+    "ahram.org.eg", "egypttoday.com", "dailynewsegypt.com", "madamasr.com",
+    "alarabiya.net", "skynewsarabia.com", "arabnews.com",
+    # Entertainment and specialist desks.
     "variety.com", "rollingstone.com", "billboard.com",
 )
 
@@ -65,19 +71,80 @@ def is_trusted_publisher_url(url):
 
 
 def resolve_discovery_source_url(url):
-    """Resolve Google News discovery links to direct, allowlisted publisher articles only."""
+    """Resolve Google News RSS tokens through Google's current article URL RPC.
+
+    Plain HTTP redirects stop at Google's article shell; the shell exposes a
+    signed id/timestamp pair used by the Fbv4je batchexecute endpoint. The
+    resolved URL is still subject to the strict publisher allowlist.
+    """
     try:
-        response = requests.get(
-            url,
-            headers={"User-Agent": "VALUTED-NEWS-RSS-Bot/1.0", "Accept": "text/html,application/xhtml+xml"},
-            timeout=(4, 10), allow_redirects=True, stream=True,
+        parsed = urlparse(str(url or ""))
+        if parsed.scheme != "https" or (parsed.hostname or "").lower() != "news.google.com":
+            direct = canonical_url(url)
+            return direct if is_trusted_publisher_url(direct) else ""
+
+        article_id = parsed.path.rstrip("/").split("/")[-1]
+        if not article_id or not re.fullmatch(r"[A-Za-z0-9_-]+", article_id):
+            return ""
+
+        headers = {
+            "User-Agent": "Mozilla/5.0 (compatible; VALUTED-NewsBot/1.0)",
+            "Accept": "text/html,application/xhtml+xml",
+            "Cookie": "CONSENT=YES+cb; SOCS=CAI",
+        }
+        page = requests.get(
+            f"https://news.google.com/rss/articles/{article_id}",
+            headers=headers, timeout=(3, 5), allow_redirects=True,
         )
+        if not page.ok:
+            logging.debug("Google News article shell returned HTTP %s", page.status_code)
+            return ""
+        soup = BeautifulSoup(page.text or "", "html.parser")
+        signed_node = soup.find(attrs={"data-n-a-id": True, "data-n-a-ts": True, "data-n-a-sg": True})
+        if not signed_node:
+            logging.debug("Google News article shell did not expose its signed URL parameters")
+            return ""
+        timestamp = str(signed_node.get("data-n-a-ts") or "").strip()
+        signature = str(signed_node.get("data-n-a-sg") or "").strip()
+        if not timestamp.isdigit() or not signature:
+            return ""
+
+        inner = (
+            '["garturlreq",[["X","X",["X","X"],null,null,1,1,"US:en",null,1,'
+            'null,null,null,null,null,0,1],"X","X",1,[1,1,1],1,1,null,0,0,null,0],'
+            + json.dumps(article_id) + "," + timestamp + "," + json.dumps(signature) + "]"
+        )
+        request_payload = {
+            "f.req": json.dumps([[["Fbv4je", inner, None, "generic"]]])
+        }
+        rpc = requests.post(
+            "https://news.google.com/_/DotsSplashUi/data/batchexecute?rpcids=Fbv4je",
+            data=request_payload,
+            headers={
+                **headers,
+                "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
+                "Referer": f"https://news.google.com/rss/articles/{article_id}",
+            },
+            timeout=(3, 5),
+        )
+        if not rpc.ok:
+            logging.debug("Google News URL RPC returned HTTP %s", rpc.status_code)
+            return ""
+        raw = (rpc.text or "").split("\n\n", 1)
+        if len(raw) != 2:
+            logging.debug("Google News URL RPC response had an unexpected format")
+            return ""
         try:
-            final_url = canonical_url(response.url)
-            return final_url if response.ok and is_trusted_publisher_url(final_url) else ""
-        finally:
-            response.close()
-    except requests.RequestException:
+            rows = json.loads(raw[1])
+            row = rows[0][2]
+            resolved = json.loads(row)[1] if row else ""
+        except (ValueError, TypeError, IndexError, KeyError):
+            logging.debug("Google News URL RPC response did not contain a publisher URL")
+            return ""
+        resolved = canonical_url(resolved)
+        return resolved if resolved and is_trusted_publisher_url(resolved) else ""
+    except requests.RequestException as error:
+        logging.debug("Google News URL resolution request failed: %s", error)
         return ""
 
 
@@ -1478,6 +1545,48 @@ def main():
             feed_payloads[feed_url] = (payload, error)
     logging.info("RSS feed fetch complete: %d/%d feeds returned data", sum(1 for payload, _ in feed_payloads.values() if payload), len(feeds))
 
+    # Resolve a small, fresh sample from each discovery feed concurrently.
+    # Resolving every item serially caused the collector to hit its 12-minute
+    # ceiling before editorial checks could publish anything.
+    discovery_urls = {}
+    for config in feeds:
+        name, feed_url = config["name"], config["url"]
+        if not (("google news" in name.lower()) or config.get("discovery_only")):
+            continue
+        payload, _ = feed_payloads.get(feed_url, (None, None))
+        if not payload:
+            continue
+        for entry in feedparser.parse(payload).entries[:2]:
+            title = clean_text(entry.get("title", ""))
+            source_url = canonical_url(entry.get("link", ""))
+            published = entry_datetime(entry)
+            if not title or not source_url or not published or published < cutoff:
+                continue
+            if normalized_story_title(title) in existing_titles:
+                continue
+            discovery_urls[source_url] = source_url
+
+    resolved_discovery_urls = {}
+    if discovery_urls:
+        with ThreadPoolExecutor(max_workers=8) as executor:
+            futures = {
+                executor.submit(resolve_discovery_source_url, source_url): source_url
+                for source_url in discovery_urls
+            }
+            for future in as_completed(futures):
+                source_url = futures[future]
+                try:
+                    resolved = future.result()
+                except Exception:
+                    logging.exception("Google News URL resolution failed")
+                    resolved = ""
+                if resolved:
+                    resolved_discovery_urls[source_url] = resolved
+        logging.info(
+            "Google News URL resolution complete: %d/%d approved direct publisher URLs",
+            len(resolved_discovery_urls), len(discovery_urls),
+        )
+
     for config in feeds:
         name, url, category = config["name"], config["url"], config["category"]
         # Google News feeds are discovery-only. Each result must redirect to a direct,
@@ -1507,7 +1616,7 @@ def main():
                     continue
                 is_discovery = is_discovery_feed
                 if is_discovery:
-                    resolved_url = resolve_discovery_source_url(source_url)
+                    resolved_url = resolved_discovery_urls.get(source_url, "")
                     if not resolved_url:
                         logging.info("Discovery result did not resolve to an approved direct publisher; skipping: %s", source_url)
                         continue
