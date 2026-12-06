@@ -1,6 +1,6 @@
 import unittest
 
-from news_worker import is_trusted_publisher_url
+from news_worker import HIGH_RISK, is_trusted_publisher_url
 
 
 class TrustedPublisherAllowlistTests(unittest.TestCase):
@@ -14,9 +14,26 @@ class TrustedPublisherAllowlistTests(unittest.TestCase):
             "https://www.aljazeera.com/news/2026/12/6/example",
             "https://www.alarabiya.net/example",
             "https://www.skynewsarabia.com/example",
+            "https://www.aljazeera.net/aljazeera/rss/ar",
+            "https://english.ahram.org.eg/News/123.aspx",
+            "https://www.egyptindependent.com/news/example",
+            "https://www.youm7.com/story/2026/12/7/example",
+            "https://www.almasryalyoum.com/news/details/example",
+            "https://www.nytimes.com/2026/12/07/world/example.html",
+            "https://feeds.washingtonpost.com/rss/world",
+            "https://feeds.skynews.com/feeds/rss/world.xml",
+            "https://www.dw.com/en/example/a-123",
+            "https://www.france24.com/en/example",
+            "https://www.cbc.ca/news/world/example",
+            "https://www.euronews.com/2026/12/07/example",
         ):
             with self.subTest(url=url):
                 self.assertTrue(is_trusted_publisher_url(url))
+
+    def test_flags_high_risk_arabic_headlines_for_editorial_review(self):
+        for headline in ("هجوم على منشأة", "وفاة مسؤول", "زلزال قوي"):
+            with self.subTest(headline=headline):
+                self.assertIsNotNone(HIGH_RISK.search(headline))
 
     def test_accepts_subdomains_of_allowlisted_publishers(self):
         self.assertTrue(is_trusted_publisher_url("https://arabic.reuters.com/world/story"))

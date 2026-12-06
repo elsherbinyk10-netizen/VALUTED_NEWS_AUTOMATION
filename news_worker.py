@@ -28,7 +28,8 @@ DAILY_NEWS_PUBLISH_LIMIT = 5
 CAIRO = ZoneInfo("Africa/Cairo")
 TRACKING_PARAMS = {"utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "fbclid", "gclid"}
 HIGH_RISK = re.compile(
-    r"\b(election|war|attack|killed|death|terror|outbreak|epidemic|pandemic|recall|lawsuit|fraud|bankrupt|crash|emergency|earthquake|hurricane|president|prime minister|minister|shooting|hostage|missing child)\b",
+    r"\b(election|war|attack|killed|death|terror|outbreak|epidemic|pandemic|recall|lawsuit|fraud|bankrupt|crash|emergency|earthquake|hurricane|president|prime minister|minister|shooting|hostage|missing child)\b"
+    r"|حرب|هجوم|هجمات|قتيل|قتلى|وفاة|وفيات|إرهاب|إرهابي|تفجير|انفجار|زلزال|إعصار|طوارئ|اختطاف|رهائن|اغتيال|رئيس|وزير|انتخابات|وباء|كارثة",
     re.I,
 )
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
@@ -56,9 +57,12 @@ def canonical_url(url):
 TRUSTED_PUBLISHER_DOMAINS = (
     # International wire services and established global publishers.
     "bbc.co.uk", "bbc.com", "npr.org", "nasa.gov", "theguardian.com",
-    "reuters.com", "apnews.com", "aljazeera.com",
+    "reuters.com", "apnews.com", "aljazeera.com", "aljazeera.net",
+    "nytimes.com", "washingtonpost.com", "skynews.com", "dw.com",
+    "france24.com", "cbc.ca", "euronews.com", "scmp.com",
     # Egyptian and Arabic-language reporting desks requested for regional coverage.
     "ahram.org.eg", "egypttoday.com", "dailynewsegypt.com", "madamasr.com",
+    "egyptindependent.com", "youm7.com", "almasryalyoum.com",
     "alarabiya.net", "skynewsarabia.com", "arabnews.com",
     # Entertainment and specialist desks.
     "variety.com", "rollingstone.com", "billboard.com",
@@ -1556,7 +1560,10 @@ def main():
         payload, _ = feed_payloads.get(feed_url, (None, None))
         if not payload:
             continue
-        for entry in feedparser.parse(payload).entries[:2]:
+        # Sample five fresh headlines per Google News discovery feed (rather than
+        # only the first two) so the resolver sees more of each market's current
+        # coverage while retaining a hard global request budget.
+        for entry in feedparser.parse(payload).entries[:5]:
             title = clean_text(entry.get("title", ""))
             source_url = canonical_url(entry.get("link", ""))
             published = entry_datetime(entry)
@@ -1566,7 +1573,7 @@ def main():
                 continue
             # Bound resolver work so a very large set of city feeds cannot
             # consume the entire publishing window before editorial checks.
-            if source_url not in discovery_urls and len(discovery_urls) >= 180:
+            if source_url not in discovery_urls and len(discovery_urls) >= 600:
                 continue
             discovery_urls[source_url] = source_url
 
@@ -1673,7 +1680,7 @@ def main():
     # and playable-video gates do not exhaust a run on the first batch of candidates.
     # The publisher still stops immediately after max_items verified stories; the
     # larger pool only supplies more fallback choices and never relaxes quality gates.
-    candidates = candidates[:max_items * 12]
+    candidates = candidates[:max_items * 20]
     logging.info("Found %d candidates to quality-check; publication cap=%d; dry_run=%s; auto_publish=%s", len(candidates), max_items, args.dry_run, auto_publish)
 
     failures = 0
