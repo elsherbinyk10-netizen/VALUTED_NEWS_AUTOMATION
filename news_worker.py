@@ -54,7 +54,13 @@ def canonical_url(url):
         return ""
 
 TRUSTED_PUBLISHER_DOMAINS = (
+    # International wire services and established global publishers.
     "bbc.co.uk", "bbc.com", "npr.org", "nasa.gov", "theguardian.com",
+    "reuters.com", "apnews.com", "aljazeera.com",
+    # Egyptian and Arabic-language reporting desks requested for regional coverage.
+    "ahram.org.eg", "egypttoday.com", "dailynewsegypt.com", "madamasr.com",
+    "alarabiya.net", "skynewsarabia.com", "arabnews.com",
+    # Entertainment and specialist desks.
     "variety.com", "rollingstone.com", "billboard.com",
 )
 
