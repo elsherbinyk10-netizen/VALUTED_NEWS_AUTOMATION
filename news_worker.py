@@ -1565,10 +1565,14 @@ def main():
             if normalized_story_title(title) in existing_titles:
                 continue
             discovery_urls[source_url] = source_url
+            if len(discovery_urls) >= 180:
+                break
+        if len(discovery_urls) >= 180:
+            break
 
     resolved_discovery_urls = {}
     if discovery_urls:
-        with ThreadPoolExecutor(max_workers=8) as executor:
+        with ThreadPoolExecutor(max_workers=20) as executor:
             futures = {
                 executor.submit(resolve_discovery_source_url, source_url): source_url
                 for source_url in discovery_urls
