@@ -28,7 +28,8 @@ DAILY_NEWS_PUBLISH_LIMIT = 5
 CAIRO = ZoneInfo("Africa/Cairo")
 TRACKING_PARAMS = {"utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "fbclid", "gclid"}
 HIGH_RISK = re.compile(
-    r"\b(election|war|attack|killed|death|terror|outbreak|epidemic|pandemic|recall|lawsuit|fraud|bankrupt|crash|emergency|earthquake|hurricane|president|prime minister|minister|shooting|hostage|missing child)\b",
+    r"\b(election|war|attack|killed|death|terror|outbreak|epidemic|pandemic|recall|lawsuit|fraud|bankrupt|crash|emergency|earthquake|hurricane|president|prime minister|minister|shooting|hostage|missing child)\b"
+    r"|حرب|هجوم|هجمات|قتيل|قتلى|وفاة|وفيات|إرهاب|إرهابي|تفجير|انفجار|زلزال|إعصار|طوارئ|اختطاف|رهائن|اغتيال|رئيس|وزير|انتخابات|وباء|كارثة",
     re.I,
 )
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
