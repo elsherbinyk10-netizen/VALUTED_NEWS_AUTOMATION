@@ -1545,6 +1545,48 @@ def main():
             feed_payloads[feed_url] = (payload, error)
     logging.info("RSS feed fetch complete: %d/%d feeds returned data", sum(1 for payload, _ in feed_payloads.values() if payload), len(feeds))
 
+    # Resolve a small, fresh sample from each discovery feed concurrently.
+    # Resolving every item serially caused the collector to hit its 12-minute
+    # ceiling before editorial checks could publish anything.
+    discovery_urls = {}
+    for config in feeds:
+        name, feed_url = config["name"], config["url"]
+        if not (("google news" in name.lower()) or config.get("discovery_only")):
+            continue
+        payload, _ = feed_payloads.get(feed_url, (None, None))
+        if not payload:
+            continue
+        for entry in feedparser.parse(payload).entries[:2]:
+            title = clean_text(entry.get("title", ""))
+            source_url = canonical_url(entry.get("link", ""))
+            published = entry_datetime(entry)
+            if not title or not source_url or not published or published < cutoff:
+                continue
+            if normalized_story_title(title) in existing_titles:
+                continue
+            discovery_urls[source_url] = source_url
+
+    resolved_discovery_urls = {}
+    if discovery_urls:
+        with ThreadPoolExecutor(max_workers=8) as executor:
+            futures = {
+                executor.submit(resolve_discovery_source_url, source_url): source_url
+                for source_url in discovery_urls
+            }
+            for future in as_completed(futures):
+                source_url = futures[future]
+                try:
+                    resolved = future.result()
+                except Exception:
+                    logging.exception("Google News URL resolution failed")
+                    resolved = ""
+                if resolved:
+                    resolved_discovery_urls[source_url] = resolved
+        logging.info(
+            "Google News URL resolution complete: %d/%d approved direct publisher URLs",
+            len(resolved_discovery_urls), len(discovery_urls),
+        )
+
     for config in feeds:
         name, url, category = config["name"], config["url"], config["category"]
         # Google News feeds are discovery-only. Each result must redirect to a direct,
@@ -1574,7 +1616,7 @@ def main():
                     continue
                 is_discovery = is_discovery_feed
                 if is_discovery:
-                    resolved_url = resolve_discovery_source_url(source_url)
+                    resolved_url = resolved_discovery_urls.get(source_url, "")
                     if not resolved_url:
                         logging.info("Discovery result did not resolve to an approved direct publisher; skipping: %s", source_url)
                         continue
