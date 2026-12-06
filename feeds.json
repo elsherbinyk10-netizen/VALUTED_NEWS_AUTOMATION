@@ -1578,5 +1578,77 @@
     "url": "https://news.google.com/rss/search?q=extreme%20weather%20OR%20climate%20OR%20floods%20OR%20heatwave&hl=en-US&gl=US&ceid=US%3Aen",
     "category": "Science",
     "discovery_only": true
+  },
+  {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/xml/rss/all.xml",
+    "category": "World"
+  },
+  {
+    "name": "Al Jazeera Arabic",
+    "url": "https://www.aljazeera.net/aljazeera/rss/all",
+    "category": "World",
+    "country": "Egypt"
+  },
+  {
+    "name": "Ahram Online English",
+    "url": "https://english.ahram.org.eg/rss.aspx",
+    "category": "World",
+    "country": "Egypt"
+  },
+  {
+    "name": "Daily News Egypt",
+    "url": "https://www.dailynewsegypt.com/feed/",
+    "category": "World",
+    "country": "Egypt"
+  },
+  {
+    "name": "Mada Masr Arabic",
+    "url": "https://www.madamasr.com/ar/feed/",
+    "category": "World",
+    "country": "Egypt"
+  },
+  {
+    "name": "Egypt Independent",
+    "url": "https://www.egyptindependent.com/feed/",
+    "category": "World",
+    "country": "Egypt"
+  },
+  {
+    "name": "Youm7 Arabic",
+    "url": "https://www.youm7.com/rss",
+    "category": "World",
+    "country": "Egypt"
+  },
+  {
+    "name": "Al-Masry Al-Youm Arabic",
+    "url": "https://www.almasryalyoum.com/rss/",
+    "category": "World",
+    "country": "Egypt"
+  },
+  {
+    "name": "Sky News Arabia",
+    "url": "https://www.skynewsarabia.com/rss",
+    "category": "World",
+    "country": "United Arab Emirates"
+  },
+  {
+    "name": "Al Jazeera English Middle East",
+    "url": "https://news.google.com/rss/search?q=when:24h+site:aljazeera.com+OR+site:aljazeera.net&hl=en-US&gl=US&ceid=US:en",
+    "category": "World",
+    "discovery_only": true
+  },
+  {
+    "name": "Egypt and Arabic news publishers",
+    "url": "https://news.google.com/rss/search?q=when:24h+(site:ahram.org.eg+OR+site:egypttoday.com+OR+site:dailynewsegypt.com+OR+site:madamasr.com+OR+site:egyptindependent.com+OR+site:youm7.com+OR+site:almasryalyoum.com)&hl=en-EG&gl=EG&ceid=EG:en",
+    "category": "World",
+    "country": "Egypt",
+    "discovery_only": true
+  },
+  {
+    "name": "Sky News and DW world coverage",
+    "url": "https://news.google.com/rss/search?q=when:24h+(site:sky.com+OR+site:dw.com+OR+site:france24.com+OR+site:euronews.com)&hl=en-US&gl=US&ceid=US:en",
+    "category": "World",
+    "discovery_only": true
   }
 ]
