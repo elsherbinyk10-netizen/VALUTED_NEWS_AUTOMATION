@@ -10,7 +10,7 @@ class GoogleNewsResolverTests(unittest.TestCase):
         page = Mock(ok=True, status_code=200)
         page.text = '<div data-n-a-id="opaque-id" data-n-a-ts="123456" data-n-a-sg="signature"></div>'
         rpc = Mock(ok=True, status_code=200)
-        rpc.text = ")]}'\\n\\n" + json.dumps([
+        rpc.text = ")]}'\n\n" + json.dumps([
             ["wrb.fr", "Fbv4je", json.dumps(["garturlres", "https://www.reuters.com/world/example-story"]), None, None, None]
         ])
         with patch("news_worker.requests.get", return_value=page) as get, patch(
@@ -28,7 +28,7 @@ class GoogleNewsResolverTests(unittest.TestCase):
         page = Mock(ok=True, status_code=200)
         page.text = '<div data-n-a-id="opaque-id" data-n-a-ts="123456" data-n-a-sg="signature"></div>'
         rpc = Mock(ok=True, status_code=200)
-        rpc.text = ")]}'\\n\\n" + json.dumps([
+        rpc.text = ")]}'\n\n" + json.dumps([
             ["wrb.fr", "Fbv4je", json.dumps(["garturlres", "https://unknown.example/story"]), None, None, None]
         ])
         with patch("news_worker.requests.get", return_value=page), patch(
