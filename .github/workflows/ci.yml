@@ -1,4 +1,5 @@
 name: Valuted News CI
+# Includes signed Google News URL resolver and regional publisher allowlist tests.
 
 on:
   pull_request:
