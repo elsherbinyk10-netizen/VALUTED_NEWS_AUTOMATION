@@ -145,7 +145,7 @@ jobs:
         shell: bash
         run: |
           set -o pipefail
-          timeout --signal=TERM --kill-after=30s 12m python news_worker.py 2>&1 | tee "$RUNNER_TEMP/news-worker.log"
+          timeout --signal=TERM --kill-after=30s 35m python news_worker.py 2>&1 | tee "$RUNNER_TEMP/news-worker.log"
 
       # Historical archive restoration is intentionally excluded from the
       # trending-news publisher: it can create non-trending legacy articles.
