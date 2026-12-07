@@ -137,11 +137,11 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_article_quality.py' -v
 
       - name: Repair reversible text corruption and duplicate source footers in existing articles
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[publish-news-now]'))
         run: python audit_repair_articles.py
 
       - name: Run RSS collector
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[publish-news-now]'))
         shell: bash
         run: |
           set -o pipefail
@@ -150,7 +150,7 @@ jobs:
       # Historical archive restoration is intentionally excluded from the
       # trending-news publisher: it can create non-trending legacy articles.
       - name: Add relevant videos to published articles
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[publish-news-now]'))
         env:
           VIDEO_BACKFILL_LIMIT: ${{ vars.VIDEO_BACKFILL_LIMIT || '250' }}
         run: |
@@ -162,7 +162,7 @@ jobs:
           exit 1
 
       - name: Backfill missing, generic, and low-resolution featured images
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[publish-news-now]'))
         env:
           MEDIA_BACKFILL_LIMIT: ${{ vars.MEDIA_BACKFILL_LIMIT || '100' }}
         run: |
@@ -174,7 +174,7 @@ jobs:
           exit 1
 
       - name: Audit and repair missing, broken, placeholder, reused, or low-resolution article images
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[publish-news-now]'))
         env:
           MEDIA_BACKFILL_LIMIT: ${{ vars.MEDIA_BACKFILL_LIMIT || '100' }}
         run: |
@@ -238,7 +238,7 @@ jobs:
           exit 1
 
       - name: Fail visibly when the collector publishes zero articles
-        if: always() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+        if: always() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[publish-news-now]')))
         shell: bash
         run: |
           set -euo pipefail
