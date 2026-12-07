@@ -1463,7 +1463,12 @@ def rank_trending_news(items, now=None, trend_signals=None):
     now = now or datetime.now(timezone.utc)
     prepared = []
     for index, item in enumerate(items):
-        title_tokens = _trend_tokens(item.get("title", ""))
+        # Headlines are often abbreviated; include source-provided story text
+        # while retaining the two-token direct-match threshold.
+        title_tokens = _trend_tokens(" ".join([
+            str(item.get("title", "") or ""),
+            str(item.get("description", "") or "")
+        ]))
         corroborating = set()
         for other_index, other in enumerate(items):
             if other_index == index:
