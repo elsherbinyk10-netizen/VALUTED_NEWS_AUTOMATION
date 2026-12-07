@@ -11970,6 +11970,17 @@
       "status": "draft",
       "title": "Charity reflects on changing needs over 25 years"
     },
+    "76e4552978e2872234f6a9b898b339884cf35158b626e65ac4e134a6bc89841a": {
+      "created_at": "2026-12-07T21:02:37.405662+00:00",
+      "has_embedded_video": true,
+      "has_publisher_artwork": true,
+      "publisher": "nasa.gov",
+      "risk_flag": false,
+      "shopify_article_id": "gid://shopify/Article/669845684461",
+      "source_url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
+      "status": "published",
+      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope"
+    },
     "76f9674cbc0ab01f54787e44afd52c9e7e71c1416ad6b1a8f6c397e1dcefc014": {
       "seen_at": "2026-10-24T12:44:36.694392+00:00",
       "source": "BBC Business",
@@ -17280,6 +17291,11 @@
       "source": "The Guardian Culture",
       "status": "skipped_stale"
     },
+    "a9c2d7c8b4f568ab8ac5ba6528bc621b31875647fbd04277923673c110a07094": {
+      "seen_at": "2026-12-07T21:02:37.405662+00:00",
+      "source": "Variety Music",
+      "status": "skipped_stale"
+    },
     "a9c62cdd7213c88961e4403e7c8e5c817d77e7b280e69357dfc54ae03f639b04": {
       "seen_at": "2026-11-27T16:35:21.385655+00:00",
       "source": "BBC Science and Environment",
@@ -17306,6 +17322,11 @@
     "a9e2a9b894951b98e6724e9c800edf68ab094e224e6644ff253f218068e209b2": {
       "seen_at": "2026-10-25T06:45:22.038349+00:00",
       "source": "Google News Business",
+      "status": "skipped_stale"
+    },
+    "a9f6dd6f8d51716b1ac3524d8e301d4c506d7816ff350d6e4cbf7928f53e48fe": {
+      "seen_at": "2026-12-07T21:02:37.405662+00:00",
+      "source": "Daily News Egypt",
       "status": "skipped_stale"
     },
     "aa0304dd796dd15dd41fc3f2d1c25c83fe4b1653ee1a1775ddd250046afd154f": {
@@ -17532,6 +17553,11 @@
     "ac31dedf5fc16d82c1628de333b658372ea3bed402a0acc2f9dcb13997514796": {
       "seen_at": "2026-11-03T03:55:58.146882+00:00",
       "source": "Google News World",
+      "status": "skipped_stale"
+    },
+    "ac4748c3d5f80a7fa341a7b91bb888316acb0b435500bbd1b05a9c63e2e18b36": {
+      "seen_at": "2026-12-07T21:02:37.405662+00:00",
+      "source": "The Guardian Environment",
       "status": "skipped_stale"
     },
     "ac4a43aa846ccf44f1d0ca04c3ef205b40a29a106d3f1ae71ed4a8e43effbdf3": {
