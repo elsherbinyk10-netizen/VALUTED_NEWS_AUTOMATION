@@ -386,6 +386,18 @@ class TrendingNewsRankingTests(unittest.TestCase):
         self.assertEqual(ranked[0]["title"], "New Artemis moon mission update")
         self.assertEqual(ranked[0]["google_trends_matches"], 1)
 
+    def test_google_trends_match_can_be_found_in_story_description(self):
+        now = datetime(2026, 12, 7, 12, 0, tzinfo=timezone.utc)
+        items = [{
+            "title": "President wins third term in close vote",
+            "description": "The Gambia election commission confirmed the result after the national vote. " * 20,
+            "publisher": "AP",
+            "published": now,
+        }]
+        signals = [{"text": "Gambia election", "geo": "GB", "source": "google_trends"}]
+        ranked = worker.rank_trending_news(items, now, signals)
+        self.assertEqual(ranked[0]["google_trends_matches"], 1)
+
     def test_news_seo_and_tags_are_relevant_and_bounded(self):
         seo_title, description = worker.build_news_seo(
             "NASA Artemis mission discovers lunar ice",
