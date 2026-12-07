@@ -377,6 +377,11 @@
       "status": "draft",
       "title": "US senators call for investigation into Ukraine's Starlink restrictions"
     },
+    "0463af8b28cac774bdc259f7899467124c0706f3111929ef5bd7e3654c13d653": {
+      "seen_at": "2026-12-07T19:08:42.123345+00:00",
+      "source": "Daily News Egypt",
+      "status": "skipped_stale"
+    },
     "046866fdb067a13d0b9dbd400ffb87042fb01a105320d635d58bd19aaecd5d6e": {
       "seen_at": "2026-10-12T06:38:38.333441+00:00",
       "source": "BBC Business",
@@ -1293,6 +1298,11 @@
     "0caeab95bb6afe294a6ed6d9323bad831bddef0d3a8b7fc8c095659b06da206b": {
       "seen_at": "2026-10-13T12:38:01.277096+00:00",
       "source": "BBC World",
+      "status": "skipped_stale"
+    },
+    "0cb2467172f7210423064a5134608add481df87769bbee2f0bf3310132716005": {
+      "seen_at": "2026-12-07T19:08:42.123345+00:00",
+      "source": "BBC Business",
       "status": "skipped_stale"
     },
     "0cb6a43a3e92516d2e7761d39d4dbdbb210a7e477bf907833ddaf2707cb83ee5": {
@@ -4574,6 +4584,11 @@
     "2c43e290abc0f3c1dd863df7d89198c0792e0ae1407944df98a0e38cac466414": {
       "seen_at": "2026-10-29T13:00:30.022198+00:00",
       "source": "BBC Business",
+      "status": "skipped_stale"
+    },
+    "2c65c96a6d2ea41106783edbd98c71c35c270f8759f491f3bac77154fa49f61e": {
+      "seen_at": "2026-12-07T19:08:42.123345+00:00",
+      "source": "Daily News Egypt",
       "status": "skipped_stale"
     },
     "2c6e526dc9401fdf4ef79ec7508bbabccc292937ec8415702c4f0f0907a4125f": {
@@ -9560,6 +9575,11 @@
       "source": "Variety Music",
       "status": "skipped_stale"
     },
+    "6103a6f30d4752bc1d2ed249bbd370fdb9d308bc30847be0f691a8f086abf5fe": {
+      "seen_at": "2026-12-07T19:08:42.123345+00:00",
+      "source": "Daily News Egypt",
+      "status": "skipped_stale"
+    },
     "6103d40234ae10198e8f3069ce3dd04661aff20a719b80596e1f4ddfd2275814": {
       "seen_at": "2026-11-12T15:07:36.142313+00:00",
       "source": "NASA News",
@@ -14094,6 +14114,11 @@
       "source": "Google News Technology",
       "status": "skipped_stale"
     },
+    "8ae3ca80712684d0c824c852ac747413ccb5012ef8d2f8bbd1958f99827763dd": {
+      "seen_at": "2026-12-07T19:08:42.123345+00:00",
+      "source": "Daily News Egypt",
+      "status": "skipped_stale"
+    },
     "8af2461495c6076cd32e4bf56d6a81a28cbd1b2e27ccfc4de7ea5d3b9cd57cfa": {
       "seen_at": "2026-11-03T08:41:11.273156+00:00",
       "source": "Google News World",
@@ -16384,6 +16409,11 @@
       "source": "Google News Science",
       "status": "skipped_stale"
     },
+    "a0f957c5d541bcad21cceb072853d1a877fe95876ad531d4aa172b4e7deed032": {
+      "seen_at": "2026-12-07T19:08:42.123345+00:00",
+      "source": "Rolling Stone Music News",
+      "status": "skipped_stale"
+    },
     "a107945cc9c74b6378174dcda9a9839cd85882871d37e8cae3f833366aaf5b89": {
       "seen_at": "2026-11-24T11:57:16.977087+00:00",
       "source": "BBC Entertainment and Arts",
@@ -16714,6 +16744,11 @@
     "a47380dceee2091be0b508ce7552c67d8050b5439f39e680e436885c094b865d": {
       "seen_at": "2026-10-17T12:41:47.879859+00:00",
       "source": "Google News Top Stories",
+      "status": "skipped_stale"
+    },
+    "a4810f2e19057d3b9196496b21454cba651c83daebd272f7293765c7640e4f4c": {
+      "seen_at": "2026-12-07T19:08:42.123345+00:00",
+      "source": "BBC World",
       "status": "skipped_stale"
     },
     "a4a1d4d555ac63067566f01dbf5691b8e628aa0157e0b35551e9c03d0daa951e": {
@@ -21902,6 +21937,17 @@
       "source": "NPR Business",
       "status": "skipped_stale"
     },
+    "d52eeb9758c6fdf1b33e9b98765d65ff6c67fd2840834bb7164284e4149a3cc4": {
+      "created_at": "2026-12-07T19:08:42.123345+00:00",
+      "has_embedded_video": true,
+      "has_publisher_artwork": true,
+      "publisher": "bbc.co.uk",
+      "risk_flag": false,
+      "shopify_article_id": "gid://shopify/Article/669844930797",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6kg7wk2mwy3o?at_medium=RSS&at_campaign=rss",
+      "status": "published",
+      "title": "The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off"
+    },
     "d533136b3f883c581421e8adcba70345f64a93c0c730b9970eeb0ea8251185aa": {
       "seen_at": "2026-10-23T05:45:26.319124+00:00",
       "source": "Google News World",
@@ -22442,6 +22488,11 @@
     "d9ce358ce0f24d9e1531f2fce37f131156f8903874eb4cc0856a823b0107507d": {
       "seen_at": "2026-11-01T12:54:22.780534+00:00",
       "source": "Billboard Pro Music Business",
+      "status": "skipped_stale"
+    },
+    "d9d7ff00c41bd3a34bb31d4979f64cb9a9f7517b55ac8582d193872b7ff26e09": {
+      "seen_at": "2026-12-07T19:08:42.123345+00:00",
+      "source": "BBC World",
       "status": "skipped_stale"
     },
     "d9e33ebda2557ab04ed12d45a3e982fe3ce9f5ecf13fd93b9cc82bf765be4067": {
@@ -23778,6 +23829,11 @@
     "e61dba9252f9b1b2cd9b4e96a2d97faef6c6e12f985f7e95b55677a62afd2204": {
       "seen_at": "2026-10-17T04:19:20.871064+00:00",
       "source": "Google News Business",
+      "status": "skipped_stale"
+    },
+    "e62fb43ae96eaa5437b966c190b72a2bb608b5c842cdf68f74f050aa6cc95361": {
+      "seen_at": "2026-12-07T19:08:42.123345+00:00",
+      "source": "BBC World",
       "status": "skipped_stale"
     },
     "e6430c4f0b912788f6640ff4fc32f746c0f650f99aafcbd35eb167acb0d4eb7a": {
