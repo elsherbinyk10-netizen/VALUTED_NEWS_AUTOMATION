@@ -797,6 +797,11 @@
       "source": "NPR Business",
       "status": "skipped_stale"
     },
+    "081ff6ded134cfac296ead9af4110990b026986f2ea2e788aac6ef6180420005": {
+      "seen_at": "2026-12-07T01:30:25.261487+00:00",
+      "source": "Variety Music",
+      "status": "skipped_stale"
+    },
     "082aa9ac915444e4fc36ccfeab832be2d2b8a49551597949a9fdb01fb22fbae7": {
       "seen_at": "2026-11-09T07:31:55.827789+00:00",
       "source": "BBC World",
@@ -3665,6 +3670,11 @@
     "24a3b939a1db8c6643dc0dc8a9746925be503003b2a478a5a8b667267bc69e40": {
       "seen_at": "2026-12-05T15:32:49.143701+00:00",
       "source": "The Guardian Culture",
+      "status": "skipped_stale"
+    },
+    "24b1467680a609e671e6049b793091fa112b0a606bb65f6910dc451687f8899c": {
+      "seen_at": "2026-12-07T01:30:25.261487+00:00",
+      "source": "BBC Business",
       "status": "skipped_stale"
     },
     "24b9634a1e2343bb991adc27f7b370ce1ba14a81bacd96052393014591b454ae": {
@@ -7071,6 +7081,11 @@
       "source": "Google News World",
       "status": "skipped_stale"
     },
+    "47401bf8a85b7a8b4368f03184c606290e8aba7e373c5e448d8283fe4250f3ec": {
+      "seen_at": "2026-12-07T01:30:25.261487+00:00",
+      "source": "BBC Entertainment and Arts",
+      "status": "skipped_stale"
+    },
     "4754449c1690fb5cf59f92b073a2051b842710c15deb90501e7ac76a51604739": {
       "seen_at": "2026-11-03T03:55:58.146882+00:00",
       "source": "Google News Politics",
@@ -9302,6 +9317,11 @@
       "source": "Google News Technology",
       "status": "skipped_stale"
     },
+    "5fd617f246363f97d32a44a7d93bb4b2ffafaa71990ef5dd6554a2af49e5866c": {
+      "seen_at": "2026-12-07T01:30:25.261487+00:00",
+      "source": "Variety Music",
+      "status": "skipped_stale"
+    },
     "5fe2af1f6ee407f92c575bd80c5ab80d7b18388c4e734a2fb7c9f3775e24adab": {
       "seen_at": "2026-11-05T07:23:49.954377+00:00",
       "source": "BBC Entertainment and Arts",
@@ -10040,6 +10060,11 @@
     "6701fc72f13b1f87186e315bccb72f3960b697876977fc720622beac0c3dda13": {
       "seen_at": "2026-11-22T14:29:58.270998+00:00",
       "source": "The Guardian Business",
+      "status": "skipped_stale"
+    },
+    "6706288ddad515d334dce7fbcadbe2f798efb32f6ecc337f69fe30dc73418ae1": {
+      "seen_at": "2026-12-07T01:30:25.261487+00:00",
+      "source": "BBC World",
       "status": "skipped_stale"
     },
     "671400f2e5ab88e2595da785110b79ca41586e0dc31785c567b5cff1faf0ae9a": {
@@ -20087,6 +20112,11 @@
       "status": "published",
       "title": "Interest rates hiked to 4% in first increase in over three years"
     },
+    "c5d06b25d29695bdc85bdb0c11dfc1a7479eaf47c70f0e19b9b402d75bea8f9e": {
+      "seen_at": "2026-12-07T01:30:25.261487+00:00",
+      "source": "NPR Arts and Entertainment",
+      "status": "skipped_stale"
+    },
     "c5dd5cc2c50bb0213d8b25da2f9b288ad2da3ba58fb674f6fe871412f747cf2d": {
       "seen_at": "2026-11-08T08:32:43.086208+00:00",
       "source": "The Guardian Technology",
@@ -20398,6 +20428,11 @@
     "c898fbbaef292e48c432dac8c2d1bc75b7c42553fd1e10620508634859a18aca": {
       "seen_at": "2026-12-06T15:35:57.562655+00:00",
       "source": "BBC Entertainment and Arts",
+      "status": "skipped_stale"
+    },
+    "c89b0ebb2334f8182b9243a05ee9d685a7835bbb17693f12562837cb0f3a417c": {
+      "seen_at": "2026-12-07T01:30:25.261487+00:00",
+      "source": "Variety Music",
       "status": "skipped_stale"
     },
     "c8aef14bcca24c1900f47b9f55f1ef006af90d0e601ba5619c9f78c888533d10": {
@@ -24143,6 +24178,11 @@
     "ec33d3f2667e6fcc5466eb7b767e1c01833a2ce7c2cbc1a09921e5af6c832a4c": {
       "seen_at": "2026-11-10T07:13:55.903933+00:00",
       "source": "The Guardian World",
+      "status": "skipped_stale"
+    },
+    "ec33efdae55bcb9180dab8988991b177b1eb0102d9cfa04598169ed644e113b1": {
+      "seen_at": "2026-12-07T01:30:25.261487+00:00",
+      "source": "BBC World",
       "status": "skipped_stale"
     },
     "ec4b91abeca9251c58a02e58bc79d6ad24d729f475f2665c146b7958105c9787": {
