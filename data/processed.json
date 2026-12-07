@@ -523,6 +523,11 @@
       "source": "NPR Arts and Entertainment",
       "status": "skipped_stale"
     },
+    "05dfc9c5994350dfdc29acdffad68cd3ca0ad5a85c28a0ed1e890a05ceb6125f": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "BBC World",
+      "status": "skipped_stale"
+    },
     "05e9b670ee7a44ab2bc0af45ec4d0fe2cf34a6997feeb7d9814beeb3cb756e53": {
       "seen_at": "2026-12-07T00:10:33.992830+00:00",
       "source": "BBC World",
@@ -1585,6 +1590,11 @@
       "source": "BBC Entertainment and Arts",
       "status": "skipped_stale"
     },
+    "0f7b48e6e4eba623f23e75bd39d3781d58b67386bf22a893d413bc40d085bd27": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "NPR Business",
+      "status": "skipped_stale"
+    },
     "0f7ce98817dbefb9e5c2ac895f9801fdbe45fa15f324609fbbf4c8372f076b5a": {
       "seen_at": "2026-11-14T13:27:15.188339+00:00",
       "source": "The Guardian Technology",
@@ -1902,6 +1912,11 @@
     "12b921d59225ce40c8796b8415fe3188b576b42a66813f26d917a5e742e55068": {
       "seen_at": "2026-12-04T07:52:08.356163+00:00",
       "source": "The Guardian Business",
+      "status": "skipped_stale"
+    },
+    "12de917f64e1ef17bde79c75350ee3a4f14f501ef839cde7851dba93465c7d33": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "BBC Science and Environment",
       "status": "skipped_stale"
     },
     "12e654d5611beb9ba68cbf466bf362abce33a1b52a37911b696defe458dfaf46": {
@@ -2652,6 +2667,11 @@
       "source": "Google News Science",
       "status": "skipped_stale"
     },
+    "1a59afbec815b074db1ca05f08d0cb89a502a59186727a44050ac49d840b0103": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "Variety Music",
+      "status": "skipped_stale"
+    },
     "1a62e7afe125d131eb032c667bac04ba871ba47ea2c3c24ab7688a3634531fc0": {
       "seen_at": "2026-11-02T07:29:49.590724+00:00",
       "source": "NPR Arts and Entertainment",
@@ -3098,6 +3118,11 @@
       "source": "Google News Science",
       "status": "skipped_stale"
     },
+    "1e862df2e086df3e5408fbcbe9f9195032d242c660adf8de501993a75f9525c2": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "Mada Masr Arabic",
+      "status": "skipped_stale"
+    },
     "1e8ff0ca33d7e5a6c752e04dcfd12982b079c6880ad59f57a63b43c4452cafab": {
       "seen_at": "2026-10-17T06:08:31.417343+00:00",
       "source": "Google News Business",
@@ -3373,6 +3398,11 @@
     "21425b0b25120d38ce9817180664a780214c8faa1af4633af3c8266e7b498605": {
       "seen_at": "2026-11-02T17:41:57.122272+00:00",
       "source": "The Guardian Business",
+      "status": "skipped_stale"
+    },
+    "21498ff22f6a0260d1130d3ab37fa2c5cc12414412b12479cfd6bc06fcb34c4c": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "BBC Science and Environment",
       "status": "skipped_stale"
     },
     "2165659aa7e3cefe549e2666b391c9a6fd92427bc511877f308f0ee767b37d8f": {
@@ -3944,6 +3974,11 @@
       "source": "NPR Arts and Entertainment",
       "status": "skipped_stale"
     },
+    "27711f31e1c1620a2a35b59540e5fbe9c8a8ff38c6c21debda1daba5aeccffb0": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "The Guardian Environment",
+      "status": "skipped_stale"
+    },
     "27775c413fd59286daaf8216b02dc84eceba20646ac287c2d056c0e1eb73f840": {
       "seen_at": "2026-10-21T12:33:58.920704+00:00",
       "source": "Google News Business",
@@ -4156,6 +4191,11 @@
     "296cd242ad534a0549753cbfb79c08d92d795d3faa2a6311e93a5b78cd799840": {
       "seen_at": "2026-11-21T14:35:47.501261+00:00",
       "source": "BBC Entertainment and Arts",
+      "status": "skipped_stale"
+    },
+    "29736c0cc5db0efa560527f15f60973688471f05ff822c196ff142d02154d0c7": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "BBC World",
       "status": "skipped_stale"
     },
     "297fe3313676c79775a58f895556eb55619b17599d80a25d5502a2d70cb0606c": {
@@ -4408,6 +4448,11 @@
       "source": "Google News Health",
       "status": "skipped_stale"
     },
+    "2b5459056ef1bef18f84ed4e976104807a2031ad6e605caa515f2beeb90d4eaa": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "The Guardian Culture",
+      "status": "skipped_stale"
+    },
     "2b563f30c6804ef9a094d0c2dcde64a9e7b0fdbc332b93d41480f12bbc8ca271": {
       "seen_at": "2026-10-27T18:49:42.592770+00:00",
       "source": "BBC Entertainment and Arts",
@@ -4624,6 +4669,17 @@
       "seen_at": "2026-11-04T08:40:52.307503+00:00",
       "source": "Google News Health",
       "status": "skipped_stale"
+    },
+    "2dafd6881bd60fba5b0375f5ca2a896649f29e6f44a55ace2261c8a60f1aed6f": {
+      "created_at": "2026-12-07T17:05:48.929563+00:00",
+      "has_embedded_video": true,
+      "has_publisher_artwork": true,
+      "publisher": "bbc.co.uk",
+      "risk_flag": false,
+      "shopify_article_id": "gid://shopify/Article/669844570349",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+      "status": "published",
+      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM"
     },
     "2dcdee8cb4e15480f41cfa8a6f6a0ae83cbf7e487543f308863ac977e68c9744": {
       "seen_at": "2026-10-17T12:41:47.879859+00:00",
@@ -4940,6 +4996,11 @@
       "source": "Variety Music",
       "status": "skipped_stale"
     },
+    "31b4aacb5aa5ea37243c66a5343278811e3370a61ba1cb38a54d144cf40e15f3": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "Rolling Stone Music News",
+      "status": "skipped_stale"
+    },
     "31c49203321b95e5613ebd2725b464267fcc9ef27d785f9309ef6e6dbfb09bf6": {
       "seen_at": "2026-11-15T13:53:13.942811+00:00",
       "source": "The Guardian Environment",
@@ -5064,6 +5125,11 @@
     "32d8556c864135da4f66198b897c2e99e6f322b6af57944f5f8b8e6f59577d93": {
       "seen_at": "2026-10-25T12:44:03.153981+00:00",
       "source": "Google News World",
+      "status": "skipped_stale"
+    },
+    "32feb1bea37d4e7410c68b4cb680645d8f30f3bafe55dd4f42df97704f13e998": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "The Guardian Technology",
       "status": "skipped_stale"
     },
     "330b86b2828fcf81a22c791bc95098016641cdb8b51ed2e2c0dc89358c6701bb": {
@@ -5193,6 +5259,11 @@
     "33f0c6feefd295ab9774b6c56a0a4e15ee34073be5263f8ab43c6922f8a705cf": {
       "seen_at": "2026-12-04T07:52:08.356163+00:00",
       "source": "BBC Entertainment and Arts",
+      "status": "skipped_stale"
+    },
+    "33ff1aa0e7566a9a44ed08105c326dac342ebbe247af91d37013132f1ba5e4a5": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "Rolling Stone Music News",
       "status": "skipped_stale"
     },
     "34038bb72868842835897f924e43e89f00623448d827b8788ff591a8ff4e6b3e": {
@@ -5529,6 +5600,16 @@
       "source_url": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
       "status": "draft",
       "title": "Car finance compensation payments delayed until next year"
+    },
+    "36dbad7ee7ce2a6783c153f9406bac41c5ab8c5a40cf278e1c2356331cb87d7e": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "NASA News",
+      "status": "skipped_stale"
+    },
+    "36ed28b9a2bb10b75691b29559e334e60620002cc67b9c2415ab6026c64504eb": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "Mada Masr Arabic",
+      "status": "skipped_stale"
     },
     "36f31fd286a26aedab88770c34f51a90cd6778828464bdc5433d135960f7b554": {
       "seen_at": "2026-11-03T10:22:46.950392+00:00",
@@ -5880,6 +5961,11 @@
     "3aff6ff8e13cd6da99a44caa4ff68af361efac7728c0e0a992a52eca340649d6": {
       "seen_at": "2026-10-24T06:45:02.857725+00:00",
       "source": "Google News World",
+      "status": "skipped_stale"
+    },
+    "3b08114f3b66d64460f1f0350f17301efdf72cde617d6ecb3f36b7b6df1c432e": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "Mada Masr Arabic",
       "status": "skipped_stale"
     },
     "3b08370629327fc3da8a29cac9037e874e4c56ca56c93df723ff846ba14cd7bd": {
@@ -7269,6 +7355,11 @@
       "source": "Google News Science",
       "status": "skipped_stale"
     },
+    "49bafcd74f2a11b823e40e17747120c4ebda67084a2fd82fdcd0123cc550e00f": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "The Guardian Technology",
+      "status": "skipped_stale"
+    },
     "49bed49d2962783932a22b197328586a4dad13d47a6ad0664d0ee33db440a6d9": {
       "seen_at": "2026-11-07T07:01:38.843423+00:00",
       "source": "BBC Business",
@@ -7968,6 +8059,11 @@
     "50ed42af2146ca4cb51603f268386b1acf535f8495ad36bb172c0eb747e77673": {
       "seen_at": "2026-11-15T13:53:13.942811+00:00",
       "source": "The Guardian World",
+      "status": "skipped_stale"
+    },
+    "50fb741a5f0be0586b4a1344640998daaf33fe28d86f87e85c983acfaf71a361": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "BBC World",
       "status": "skipped_stale"
     },
     "511f99ae5c2048ccc29b34073526a972faa2484b7784c4f3c7523eb6f4403b93": {
@@ -8812,6 +8908,11 @@
       "source": "NASA News",
       "status": "skipped_stale"
     },
+    "5a85df9b200eb19976654ce156486a3afc1fe5b97fa4097f2cfdce9904b6afe7": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "BBC Business",
+      "status": "skipped_stale"
+    },
     "5a9cd3303a442ab6cd0447e5d0ff5fe0bf7e0e5071d2923efd7a62245c37c2db": {
       "seen_at": "2026-11-20T23:58:21.164284+00:00",
       "source": "BBC Business",
@@ -8850,6 +8951,11 @@
     "5b444bdb4012622a241e7600d37880d5e886a060fc5be044a218a15bc15432cc": {
       "seen_at": "2026-11-04T07:21:09.092237+00:00",
       "source": "The Guardian Culture",
+      "status": "skipped_stale"
+    },
+    "5b4ad35c45830230381c446ba9f024d8016a9a64a65fd7370ed4b3cfe85905e3": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "The Guardian Technology",
       "status": "skipped_stale"
     },
     "5b574101b0057c8f1fb6a9de2b95f08185b9c09c939705082e69b507bd2cbe6c": {
@@ -8966,6 +9072,11 @@
     "5c5e896839608f17fa42b4abc8c4f10515980169aa84957449131a25afe3aa1b": {
       "seen_at": "2026-11-03T20:29:47.097687+00:00",
       "source": "Google News Entertainment",
+      "status": "skipped_stale"
+    },
+    "5ca97fd2359d7df06cf6bf4bbe495fd908e616da3df426caa71e5402bebafc86": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "BBC World",
       "status": "skipped_stale"
     },
     "5cab76d7a8f5891ae97644d27415014c87f4466c9b540f0e2fe42f052f0dd0f3": {
@@ -9452,6 +9563,11 @@
     "6103d40234ae10198e8f3069ce3dd04661aff20a719b80596e1f4ddfd2275814": {
       "seen_at": "2026-11-12T15:07:36.142313+00:00",
       "source": "NASA News",
+      "status": "skipped_stale"
+    },
+    "61040fe68d470906891c5bcd39aa1fb56887895b91f2a7cc62c9fb0e29d53d6a": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "Variety Music",
       "status": "skipped_stale"
     },
     "614d3ce15a04dbd93f34fa5954eea80cdf725de53e58b3256356b4d980cc9edf": {
@@ -10265,6 +10381,11 @@
       "source": "NPR Business",
       "status": "skipped_stale"
     },
+    "68b14fd2d679f9f2d35209a4300976f45719f589ee81a8ad655276b30edbf4b1": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "BBC Entertainment and Arts",
+      "status": "skipped_stale"
+    },
     "68d1483b3beb217b9f9b54278949c7f36639db4b930e486f60191e091abba950": {
       "seen_at": "2026-10-23T05:45:26.319124+00:00",
       "source": "BBC Business",
@@ -10282,6 +10403,11 @@
       "source_url": "https://www.bbc.co.uk/news/articles/cmkgev3ldl9ro?at_medium=RSS&at_campaign=rss",
       "status": "published",
       "title": "'Summer was a wake-up call, winter could be dire' warning over food supplies"
+    },
+    "68ea04b236a3a2a6931ecd8823cc2557190f09e3370b84c92e87b11fa9f6bd60": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "The Guardian Culture",
+      "status": "skipped_stale"
     },
     "68f798da31acd99fca6e5422c4ae21df684aa5a6d6f6351f9c1cc87b709f9ead": {
       "seen_at": "2026-11-08T20:19:33.298863+00:00",
@@ -10466,6 +10592,11 @@
       "source_url": "https://www.bbc.co.uk/news/articles/cw7vppyr80eeo?at_medium=RSS&at_campaign=rss",
       "status": "published",
       "title": "Democrat Scott Colom makes history as Mississippi's first black senator since 19th Century"
+    },
+    "6b08bd694ebca60c2f3409173944c01337c3cb1b8f22a72f84259e3086eb43ca": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "The Guardian Culture",
+      "status": "skipped_stale"
     },
     "6b097e37f95302379403b599e48743c4bffcb1af3d95a13e459a9746993cffe8": {
       "seen_at": "2026-11-28T02:13:54.186267+00:00",
@@ -13303,6 +13434,11 @@
       "source": "NPR Arts and Entertainment",
       "status": "skipped_stale"
     },
+    "8506ae9e444a904e1960c2392d39417ac2fd07b1e9e40aedfe8276da2ee81385": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "BBC World",
+      "status": "skipped_stale"
+    },
     "850eb7bec7645c6afc96ae3c5dd12881cce2e8d184fdba0a04dd284e3144d25d": {
       "seen_at": "2026-10-18T12:41:54.057892+00:00",
       "source": "Google News Business",
@@ -13328,9 +13464,19 @@
       "source": "BBC Technology",
       "status": "skipped_stale"
     },
+    "854ff28b59ce9c279318f17b23fc6e927dcf003ed3ccfd059f79f731e0aa56af": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "BBC Technology",
+      "status": "skipped_stale"
+    },
     "8560aa33eacd8979841c71f542143d3a0486b402e79c1babe04a595e06519086": {
       "seen_at": "2026-10-12T06:38:38.333441+00:00",
       "source": "BBC Business",
+      "status": "skipped_stale"
+    },
+    "856d54ac13081c20a3f75d403b44f4995a822d12cbe2ed727a23e913077e077e": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "BBC Science and Environment",
       "status": "skipped_stale"
     },
     "8573d9e8e576a4ad47319dd735515556d6060d6c722fedbbee4b42755b0ee71a": {
@@ -13714,6 +13860,11 @@
     "88e3fde42e28ded3980579820ce7e0928faad745867648f7f7e32a09ab934fb6": {
       "seen_at": "2026-11-13T23:30:17.556858+00:00",
       "source": "The Guardian Culture",
+      "status": "skipped_stale"
+    },
+    "88f34cbd7017dae08f598b86873fab0559c13736084b40156b1b65997bd5e25f": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "The Guardian World",
       "status": "skipped_stale"
     },
     "88fd9e5b6be26d2450d185cfadb587c9778f5940926be98728ed8456dece892b": {
@@ -14955,6 +15106,11 @@
       "source": "The Guardian Culture",
       "status": "skipped_stale"
     },
+    "946189aeb8910b44afcc1153f41bba9cb8f104fce0aef3feebc3c52758da2dc5": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "The Guardian World",
+      "status": "skipped_stale"
+    },
     "9469fee28cf0eda7c7a959dd46dd8908f0e926dbdfbda8e39375d441d786fd83": {
       "seen_at": "2026-12-07T00:10:33.992830+00:00",
       "source": "The Guardian Technology",
@@ -15207,6 +15363,11 @@
     "96bbf92b47efbf6222f95438232c0bf815c6fc8db3176f5d01ebefdbaf5b3ed7": {
       "seen_at": "2026-11-18T20:18:28.174049+00:00",
       "source": "BBC Science and Environment",
+      "status": "skipped_stale"
+    },
+    "96d332f34f9e24f32cb8946dacefed9b94ecd8c44fdea3056b49b04f76afb12a": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "The Guardian Environment",
       "status": "skipped_stale"
     },
     "96d3c7281a87c1011a92df7d77b0051ce2c82b46931db8cf7121b60b16d1f579": {
@@ -15838,6 +15999,11 @@
       "source": "Variety Music",
       "status": "skipped_stale"
     },
+    "9d250f0c64fef8b3e1147335942ba8fbd8e1adf48166e3c05a09368c909d6f72": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "BBC World",
+      "status": "skipped_stale"
+    },
     "9d298ee6cccff0bd02b7e0f4c818aee3d1344c66b85c22dd365afe5ba5652124": {
       "seen_at": "2026-10-24T06:45:02.857725+00:00",
       "source": "BBC Business",
@@ -15996,6 +16162,11 @@
     "9e593355f4f9795ab018469baa2cce1a68738ebdf67fa458f02a3f0477d0fa8f": {
       "seen_at": "2026-11-14T22:19:49.798488+00:00",
       "source": "NPR Arts and Entertainment",
+      "status": "skipped_stale"
+    },
+    "9e64cf841a7378976483b429ae58ba0d5d1c014e1bac735d1d47152d94c12f8b": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "The Guardian World",
       "status": "skipped_stale"
     },
     "9e6db592ef0fb226d8294cdb931b7b8a1d954f0069c11b3b931ad1649b56e2ef": {
@@ -16303,6 +16474,11 @@
     "a18e42c9cfdc20c24427979da1493f5f08de319b25ec1541b04159d0a4f7698f": {
       "seen_at": "2026-11-04T07:21:09.092237+00:00",
       "source": "Google News World",
+      "status": "skipped_stale"
+    },
+    "a18e9b2f9841394bcebb8c0e094ba186160741dc00e165f5d396518fbf20e158": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "BBC Business",
       "status": "skipped_stale"
     },
     "a1bfb66f6335880fbb21970e8d6518248a7304ec43563ad974d03abf56019381": {
@@ -16878,6 +17054,11 @@
       "source": "The Guardian World",
       "status": "skipped_stale"
     },
+    "a77bafeba14f6b47ce63a874cba1d102741da245d917f3a93fec7c3b6fb40d41": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "BBC Entertainment and Arts",
+      "status": "skipped_stale"
+    },
     "a78524245ccecf633b6efbb2f5fbcf0ea3387848318163873290261e2ce1577b": {
       "seen_at": "2026-10-19T12:49:09.789011+00:00",
       "source": "Google News Entertainment",
@@ -17007,6 +17188,11 @@
     "a913ad2599467baf00df981b84ff2a3e7f4c1a6db6742feddf2a1ddd6a987440": {
       "seen_at": "2026-11-21T14:35:47.501261+00:00",
       "source": "NPR Arts and Entertainment",
+      "status": "skipped_stale"
+    },
+    "a91a173e5daa5cd698cb82b4be461c4c3f1a95a0a2196711e177fd17afa098d5": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "The Guardian Technology",
       "status": "skipped_stale"
     },
     "a92cc23a668bfe4b397d68bda61deee81a28977c97da17850de73a278000fe5b": {
@@ -17545,6 +17731,11 @@
       "source": "The Guardian Environment",
       "status": "skipped_stale"
     },
+    "aedcb89c0ee25b571a5f40e7baffd753816d9d4e3d2f554f6429ec1c042af418": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "The Guardian Technology",
+      "status": "skipped_stale"
+    },
     "aee68fc2e0feba9ebd839f38d0a1a5b28a5fef5c62c6860faf0fc9425bae56f0": {
       "seen_at": "2026-11-03T07:14:01.426928+00:00",
       "source": "The Guardian World",
@@ -17893,6 +18084,11 @@
       "status": "published",
       "title": "What will the energy cap changes mean for my bills?"
     },
+    "b1df9eba043efe7527779ee5964e01ab2d07d354b499202c7c8c717856855522": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "The Guardian World",
+      "status": "skipped_stale"
+    },
     "b1ec56d4f3bf48b64460b777428a80c0412ff056264565b0c6b2a1ecfe8f8768": {
       "seen_at": "2026-10-21T12:33:58.920704+00:00",
       "source": "Google News Business",
@@ -18002,6 +18198,11 @@
     "b2c8d06dad1e2250e1f9b1662438ab7c3c91fe6fea67210bd1f5764297f87343": {
       "seen_at": "2026-11-21T14:35:47.501261+00:00",
       "source": "The Guardian Technology",
+      "status": "skipped_stale"
+    },
+    "b2ccc129ac3859b1b233b56cae74a2873eb1ea1c3968e3f661bc25cab1b4114b": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "The Guardian World",
       "status": "skipped_stale"
     },
     "b2d307115dacb4d88167bebb988b89e8b17998c83f6e23c518395ac4e324c8b2": {
@@ -19758,6 +19959,11 @@
       "source": "The Guardian Technology",
       "status": "skipped_stale"
     },
+    "c2c12a2452ebfd7dc878e4eed7a5b62904ac7ec752531a66d4652ba6eb56d355": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "NPR Arts and Entertainment",
+      "status": "skipped_stale"
+    },
     "c2c96bd84b3ba5dfacc313d502710dfa9fa9bc8b817a500a6db5333aa5b46066": {
       "seen_at": "2026-11-25T02:22:26.625354+00:00",
       "source": "BBC Technology",
@@ -19983,6 +20189,11 @@
       "status": "published",
       "title": "Nvidia shares tumble over investigation into Huang's affair with alleged Chinese spy"
     },
+    "c4bf6c840387ad2b48ab21113b2c9e1d1f01bbaa7be441c8669dc925c6631b37": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "The Guardian Culture",
+      "status": "skipped_stale"
+    },
     "c4c648932b3d7ff19108f28fd9ffcfe36b011c419bbcdff07b9bb160e2241a40": {
       "seen_at": "2026-11-09T13:17:58.177345+00:00",
       "source": "BBC World",
@@ -20026,6 +20237,11 @@
     "c5350b600e30be7c325c67b4a663163325a79ef5eca68f8bc3ee424219e4556b": {
       "seen_at": "2026-11-03T11:51:24.938062+00:00",
       "source": "BBC Business",
+      "status": "skipped_stale"
+    },
+    "c53d85d8bb09bcc9858353851d2c575ca48591ffa68b3b57f436d62a460e1b61": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "NASA News",
       "status": "skipped_stale"
     },
     "c546feec3ff82ee7e2c8a34734ecd2180a36d7785192c6947424f012028a61d3": {
@@ -20312,6 +20528,11 @@
       "source": "BBC Entertainment and Arts",
       "status": "skipped_stale"
     },
+    "c7a779ac95c15fb8355ea0434d114c0b2f86ffb7251fa54c018f1f086cc7e2ea": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "Mada Masr Arabic",
+      "status": "skipped_stale"
+    },
     "c7a8ed42ce85c6c90ec3be770f6d2d549f2caa93357f9d26efb3dd018b96dbaf": {
       "seen_at": "2026-11-12T23:34:59.272434+00:00",
       "source": "The Guardian Culture",
@@ -20506,6 +20727,11 @@
       "source_url": "https://www.bbc.co.uk/news/articles/cq62ped2ypy4o?at_medium=RSS&at_campaign=rss",
       "status": "published",
       "title": "William and Kate meet PM Modi as they wrap up India tour"
+    },
+    "c936d047427187dd8c91fbdbb4e89c75ee32b313d35d8f7a2612ba2b6c92750c": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "BBC Science and Environment",
+      "status": "skipped_stale"
     },
     "c94caeff94a36b1ac23d3379602f50e4e374425b67aa1989ef62973bb2d872fb": {
       "seen_at": "2026-10-20T18:44:16.994007+00:00",
@@ -20924,6 +21150,11 @@
     "cd76452c505433457e2ca3745754168ac60c68daf0e4f4244021567eddb139f4": {
       "seen_at": "2026-11-01T07:00:28.338527+00:00",
       "source": "BBC Business",
+      "status": "skipped_stale"
+    },
+    "cd7c679a1b8b33c9f8edaadfdb4aa0d67ccd42518c9efd691e0f0ec2c139f08a": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "Rolling Stone Music News",
       "status": "skipped_stale"
     },
     "cd88bbef362e828535aa307e32f41f2cc490fa2a93ce350686d6bf5f8eb3607b": {
@@ -21410,6 +21641,11 @@
     "d2993bad186de5c25047abc08d290e95c1d2bb3d332d97e2b54cd6f41443fab0": {
       "seen_at": "2026-11-21T14:35:47.501261+00:00",
       "source": "Rolling Stone Music News",
+      "status": "skipped_stale"
+    },
+    "d29a54a9d0abda9ea32c609c9dc666c75a3b7ef0a6c4bade15b2565ce7581455": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "The Guardian Environment",
       "status": "skipped_stale"
     },
     "d29c42f2da6d852db176b80153348382275d7b6e351021135f4a7376e7220928": {
@@ -22796,6 +23032,17 @@
       "source": "NASA News",
       "status": "skipped_stale"
     },
+    "dfee4d64f3fb8dd634c50d03277490fccd1fd51f0d8d1bd1d4687329a7be554f": {
+      "created_at": "2026-12-07T17:05:48.929563+00:00",
+      "has_embedded_video": true,
+      "has_publisher_artwork": true,
+      "publisher": "bbc.co.uk",
+      "risk_flag": false,
+      "shopify_article_id": "gid://shopify/Article/669844603117",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+      "status": "published",
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble"
+    },
     "dffc64bdea63bb54444563a62ac64482ef524693912613f3cc6a0059b18bd2a8": {
       "seen_at": "2026-10-27T06:48:31.538195+00:00",
       "source": "Google News Science",
@@ -22904,6 +23151,11 @@
       "source": "The Guardian Technology",
       "status": "skipped_stale"
     },
+    "e0c4eb8fc68e48dd7936f401948aa206e53eff1ff8b168f8b871b11e6c52c574": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "The Guardian Business",
+      "status": "skipped_stale"
+    },
     "e0d76b8e43b043e67bf0b31bf533b156c6ca2726b02d3c4d2b621edf38594999": {
       "seen_at": "2026-11-07T07:01:38.843423+00:00",
       "source": "BBC Entertainment and Arts",
@@ -22927,6 +23179,11 @@
     "e10d839a4c3c21a88e3ffa20db29dc84a8447a9781fa7ae5b6b75f14a6c3e341": {
       "seen_at": "2026-10-17T04:04:22.722721+00:00",
       "source": "BBC Science and Environment",
+      "status": "skipped_stale"
+    },
+    "e1191c6b55f81d81a5430922bdb8fc05c23c78b840457fff2f2d66785a85c929": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "BBC Business",
       "status": "skipped_stale"
     },
     "e12e4919bf957a7f6384582d12637c4066e8ddbf5fd5503799dc53ebf5515499": {
@@ -24654,6 +24911,11 @@
       "source": "Google News Technology",
       "status": "skipped_stale"
     },
+    "f13c5dc16af0079124e2ad070ba5329260740d9a43c260dbeb48926741b41cbc": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "The Guardian World",
+      "status": "skipped_stale"
+    },
     "f1530085e68acc0153c6f304ebe319954dac2342d255e5773cfbb91acc15c365": {
       "seen_at": "2026-10-20T12:49:14.255050+00:00",
       "source": "Google News Science",
@@ -25099,6 +25361,11 @@
     "f4d8438053ed674ec29173d28b6a67c02ff919b5d74e42a83a58f4072088aebb": {
       "seen_at": "2026-11-09T07:31:55.827789+00:00",
       "source": "The Guardian Technology",
+      "status": "skipped_stale"
+    },
+    "f4e2a4323fa0f8f5214fbf232e7c8337d3cd558c9aa646682559c1a403de3856": {
+      "seen_at": "2026-12-07T17:05:48.929563+00:00",
+      "source": "The Guardian Culture",
       "status": "skipped_stale"
     },
     "f507dd8766dd5dc28a58dd3ba5f2ed4999b5240e59ed87f559f6c92778211b80": {
