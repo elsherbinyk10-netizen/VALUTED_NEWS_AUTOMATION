@@ -922,6 +922,11 @@
       "source": "Google News Politics",
       "status": "skipped_stale"
     },
+    "093add9d8b5708c29856451eb18081c6d9e6d6920020395de10df5a83db16d0c": {
+      "seen_at": "2026-12-09T03:44:18.698270+00:00",
+      "source": "The Guardian Sport",
+      "status": "skipped_stale"
+    },
     "094c4c0d22bc06bdb5bba0e7f290984b0a82456ffea3f06c2d13f6e3fd2d7b82": {
       "seen_at": "2026-10-31T12:52:32.223221+00:00",
       "source": "Billboard Pro Music Business",
@@ -1109,6 +1114,11 @@
     "0aeb208b6cbf0fbd6aad9e20a8bbf165f2eb96cb59b257e21b4e7f15f48fdb1b": {
       "seen_at": "2026-11-19T15:40:40.175868+00:00",
       "source": "The Guardian Technology",
+      "status": "skipped_stale"
+    },
+    "0aede00891e83ba107a09d2adb4d6b432b1f45e3848becf0dd01452a2236abfe": {
+      "seen_at": "2026-12-09T03:44:18.698270+00:00",
+      "source": "The Guardian World",
       "status": "skipped_stale"
     },
     "0af444376bc42e2e0246f43632aaf93358906277f58db11821837e18bf15d70c": {
@@ -3249,6 +3259,11 @@
       "source": "Google News Science",
       "status": "skipped_stale"
     },
+    "1f6000a6e99c56115845128e98dc52604f303fa2e5fef95c68f523cc34196ee9": {
+      "seen_at": "2026-12-09T03:44:18.698270+00:00",
+      "source": "The Guardian Sport",
+      "status": "skipped_stale"
+    },
     "1f6258bca171e5fea12a3f249c94ef3f722da670f8f2351e82949b08e7e07890": {
       "seen_at": "2026-10-26T14:51:31.038592+00:00",
       "source": "NPR Arts and Entertainment",
@@ -3771,6 +3786,11 @@
       "source": "Google News Science",
       "status": "skipped_stale"
     },
+    "24c743fc6882a79877edc6b9d9f5d03839a61a61f8b77a713a9982394883d1ba": {
+      "seen_at": "2026-12-09T03:44:18.698270+00:00",
+      "source": "BBC Business",
+      "status": "skipped_stale"
+    },
     "24f4e73ce7f92a3648d27ebeae84245d600002e9c5b070750c5baf84d79a3f5d": {
       "created_at": "2026-10-26T06:51:53.293616+00:00",
       "has_embedded_video": true,
@@ -4002,6 +4022,11 @@
     "26f3f0c7055459d022c4f8ec7a6976ee6f29b59b38a2768bdbcc77866097701b": {
       "seen_at": "2026-12-06T15:35:57.562655+00:00",
       "source": "Billboard Pro Music Business",
+      "status": "skipped_stale"
+    },
+    "26f9b47b6ddfb4a571878197ec40da4a510f5d225b532bff7284f9c261d88228": {
+      "seen_at": "2026-12-09T03:44:18.698270+00:00",
+      "source": "BBC World",
       "status": "skipped_stale"
     },
     "270879205b536562567a812284606b26377ab504b84dadeb5c62d184a5eda76f": {
@@ -4656,6 +4681,17 @@
       "source": "Google News Technology",
       "status": "skipped_stale"
     },
+    "2c716c73bc2272ac6dedf06cf86c0f0a48fdff89f341b6b3a36c18261c1b8b4b": {
+      "created_at": "2026-12-09T03:44:18.698270+00:00",
+      "has_embedded_video": true,
+      "has_publisher_artwork": true,
+      "publisher": "aljazeera.com",
+      "risk_flag": false,
+      "shopify_article_id": "gid://shopify/Article/669870883053",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/9/psg-endure-one-of-their-worst-matches-says-luis-enrique-after-villa-draw?traffic_source=rss",
+      "status": "published",
+      "title": "PSG endure one of their \u2018worst matches\u2019 says Luis Enrique after Villa draw"
+    },
     "2c811975257a4ca630fc5ac8ad3bf32dc3b970f22a1a31c1d82649385ae4a356": {
       "seen_at": "2026-10-17T04:19:20.871064+00:00",
       "source": "Google News Business",
@@ -4789,6 +4825,11 @@
     "2e0d31c14023129d11d9503851ae61edf8b9a4f82fa82b1edfb89346955a9792": {
       "seen_at": "2026-10-28T12:59:42.364008+00:00",
       "source": "Google News World",
+      "status": "skipped_stale"
+    },
+    "2e2cd65ab04fbb777340e98d533660c8917a750e91b77c56144a76df2c2753cf": {
+      "seen_at": "2026-12-09T03:44:18.698270+00:00",
+      "source": "BBC World",
       "status": "skipped_stale"
     },
     "2e2dbc7f1cf99aa67485ce9501e49f84c661a49f314548810c0fe203b9366a72": {
@@ -6134,6 +6175,11 @@
       "status": "published",
       "title": "Ariana Grande Says Reaction to \u2018Petal\u2019 Video Felt Like \u2018Black Mirror\u2019"
     },
+    "3b7b30bcde4cd19a21b17f8de31e1bcdb30e84203ee1bd9e7e273fc859a3c813": {
+      "seen_at": "2026-12-09T03:44:18.698270+00:00",
+      "source": "The Guardian Business",
+      "status": "skipped_stale"
+    },
     "3b8e150f33429e8f1590cb3ba1b9b988e5ebeed83b52381fe4530868c50c5108": {
       "seen_at": "2026-11-24T11:57:16.977087+00:00",
       "source": "The Guardian Environment",
@@ -6643,6 +6689,11 @@
     "413419b34994bd5bf196ddd5043548e7180e6a50ce62caab4e6fb98e48b4355c": {
       "seen_at": "2026-10-29T06:59:32.446399+00:00",
       "source": "Google News Science",
+      "status": "skipped_stale"
+    },
+    "413914c438e9a3cee8e503fb12dda03a8bd00de93cf438faad1e832da9b16f72": {
+      "seen_at": "2026-12-09T03:44:18.698270+00:00",
+      "source": "BBC Business",
       "status": "skipped_stale"
     },
     "413f6d0285c7eaee37489d22bf86ba8b5d08ee9778c6bb106eb0c5f75ea636b1": {
@@ -7448,6 +7499,11 @@
     "493348d036cc722c2b4b081f5e079d134e194b50472b9c632fa2371bfbd465cd": {
       "seen_at": "2026-11-16T15:38:31.458477+00:00",
       "source": "NPR Business",
+      "status": "skipped_stale"
+    },
+    "493b00bdfd78656bd1563f7429b254b5b8891d6ac6c9351ded7bf74301ae92b1": {
+      "seen_at": "2026-12-09T03:44:18.698270+00:00",
+      "source": "BBC Business",
       "status": "skipped_stale"
     },
     "494a84273146762f54b85eb73d8f98695ed2f483c0b8cc4c55f0095f1cb13aa9": {
@@ -8402,6 +8458,11 @@
     },
     "5364652c0d17f83c5f10759f07021ecc8a0b87334f447ff786eff672b82733d2": {
       "seen_at": "2026-11-17T19:47:22.173448+00:00",
+      "source": "The Guardian Technology",
+      "status": "skipped_stale"
+    },
+    "536e8443c6cc58afa3dc0847d23f8125408d706388dca82c802169fe9fe6b46b": {
+      "seen_at": "2026-12-09T03:44:18.698270+00:00",
       "source": "The Guardian Technology",
       "status": "skipped_stale"
     },
@@ -9589,6 +9650,11 @@
     "5ffb723b93ee5729e9f55c25db8854e4988498829056bb8e406aa039f66fc630": {
       "seen_at": "2026-10-27T12:50:27.915668+00:00",
       "source": "Google News Technology",
+      "status": "skipped_stale"
+    },
+    "60376254b7a26626ac31c4e912d8ada17df6682c50437153ef038afaf4cabc6f": {
+      "seen_at": "2026-12-09T03:44:18.698270+00:00",
+      "source": "The Guardian World",
       "status": "skipped_stale"
     },
     "60380d92da4727adf707378a9ebb981f2b30eedde618933a7e9cd4ef4ff9716b": {
@@ -12079,6 +12145,11 @@
       "source": "The Guardian Environment",
       "status": "skipped_stale"
     },
+    "7689d7582cde5e49af279306526bc12c44c4abe14a0a33facf74fea5ab009388": {
+      "seen_at": "2026-12-09T03:44:18.698270+00:00",
+      "source": "Variety Music",
+      "status": "skipped_stale"
+    },
     "769ab4fd860c72a6815804b38e72e322c125ffa3b63831a8dc3c77b1bfa3c0f7": {
       "seen_at": "2026-11-21T14:35:47.501261+00:00",
       "source": "BBC Entertainment and Arts",
@@ -12129,6 +12200,11 @@
     "76fb74b8697dec5c44715614e71327590ce31da57d90dd18c05d290c8be5d4bf": {
       "seen_at": "2026-12-08T18:14:19.232643+00:00",
       "source": "BBC Business",
+      "status": "skipped_stale"
+    },
+    "770424cc5bd609059fe5ec74f529171fa33f382c5151bfc2296a2768206e85be": {
+      "seen_at": "2026-12-09T03:44:18.698270+00:00",
+      "source": "Variety Music",
       "status": "skipped_stale"
     },
     "7709f317831355854cf82c2b2165e92cc8458d29f8b1e3521c73506750c90d83": {
@@ -12473,6 +12549,11 @@
     "7ad8f1eb72847040cc60cd229a766927fc4ec00bc0f37f0102b2b27441e3f640": {
       "seen_at": "2026-11-03T15:34:06.880397+00:00",
       "source": "Google News Science",
+      "status": "skipped_stale"
+    },
+    "7adb4eb25263064495d351d0d534de7ab154dd499b35ea0a0d804d860145a059": {
+      "seen_at": "2026-12-09T03:44:18.698270+00:00",
+      "source": "BBC World",
       "status": "skipped_stale"
     },
     "7ae1aeb5ffe3a23f6ceb972d1ca36b350ba9af2d3af5c3a65602089fa6775088": {
@@ -14628,6 +14709,11 @@
       "status": "published",
       "title": "Del Casher, Guitarist Who Invented the Wah-Wah Pedal, Dead at 88"
     },
+    "8e714b5d17ef51623a6739c8176eeb8b5d17b4bd2c137256ccec2d7022f88fbc": {
+      "seen_at": "2026-12-09T03:44:18.698270+00:00",
+      "source": "NPR Business",
+      "status": "skipped_stale"
+    },
     "8e748445a2262c424cd5ca26e08e504f8e7f3b2811021bbb2047ee0911b28bcc": {
       "seen_at": "2026-11-22T14:29:58.270998+00:00",
       "source": "BBC World",
@@ -15965,6 +16051,11 @@
       "source": "The Guardian World",
       "status": "skipped_stale"
     },
+    "9a42a86f05e4cc625333eb44c6fe026ddf0352eae9e2cf1ed0313219b3128d57": {
+      "seen_at": "2026-12-09T03:44:18.698270+00:00",
+      "source": "Variety Music",
+      "status": "skipped_stale"
+    },
     "9a43202cc411b56842fce58f1eba81bc684a2889557dae6c7817967e3771da5c": {
       "seen_at": "2026-12-06T15:35:57.562655+00:00",
       "source": "BBC Entertainment and Arts",
@@ -16210,6 +16301,17 @@
       "source": "Google News Business",
       "status": "skipped_stale"
     },
+    "9ce23a0aed299b12218a537735c102c7de898adcd44ca1d3e388dba48c469350": {
+      "created_at": "2026-12-09T03:44:18.698270+00:00",
+      "has_embedded_video": true,
+      "has_publisher_artwork": true,
+      "publisher": "aljazeera.com",
+      "risk_flag": false,
+      "shopify_article_id": "gid://shopify/Article/669870915821",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/9/manchester-united-survive-leipzig-onslaught-to-earn-champions-league-point?traffic_source=rss",
+      "status": "published",
+      "title": "Manchester United survive Leipzig onslaught to earn Champions League point"
+    },
     "9cf90d82065fad883f97aaf228e95411a387e7e3d96cd46baf2e9e7b410d3800": {
       "seen_at": "2026-11-02T07:29:49.590724+00:00",
       "source": "Google News Science",
@@ -16429,6 +16531,17 @@
       "seen_at": "2026-11-26T16:49:31.079642+00:00",
       "source": "Variety Music",
       "status": "skipped_stale"
+    },
+    "9ee8f46443ccdaecccfcfd2db8dc2da13f8245f90a74c622fc4d3bc482eff069": {
+      "created_at": "2026-12-09T03:44:18.698270+00:00",
+      "has_embedded_video": true,
+      "has_publisher_artwork": true,
+      "publisher": "aljazeera.com",
+      "risk_flag": false,
+      "shopify_article_id": "gid://shopify/Article/669870948589",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/8/raphinha-hands-barcelona-champions-league-win-over-man-city?traffic_source=rss",
+      "status": "published",
+      "title": "Raphinha hands Barcelona 2-1 Champions League win over Manchester City"
     },
     "9f04938368cd338eb5ff492ce1b63b3e91e435212ec6e9c2d0c97ba478b84447": {
       "seen_at": "2026-11-13T23:30:17.556858+00:00",
@@ -18390,6 +18503,11 @@
       "source": "NPR Business",
       "status": "skipped_stale"
     },
+    "b20710ea71e8e4d3bf50b4650993240a070d192ff880fbc0b3b5a0365b70acdf": {
+      "seen_at": "2026-12-09T03:44:18.698270+00:00",
+      "source": "BBC World",
+      "status": "skipped_stale"
+    },
     "b21f4940a2050bd3ce9cf62dc871ef46d20f17760c66f9bdc8bf02a9cc1ab5e7": {
       "seen_at": "2026-11-02T17:41:57.122272+00:00",
       "source": "The Guardian Environment",
@@ -19240,6 +19358,11 @@
       "status": "published",
       "title": "Slayyyter Cancels Remaining European and U.K. Tour Dates to Recover From Laryngitis"
     },
+    "ba93798e5fc92a56d3f6170a26b25a8940409e8c5f4501699f97570c1124d03b": {
+      "seen_at": "2026-12-09T03:44:18.698270+00:00",
+      "source": "BBC World",
+      "status": "skipped_stale"
+    },
     "ba94a2c3f1ae1f4f008acc6b77824aebda11294e6e1a6aaa957096b2bf6afd17": {
       "seen_at": "2026-11-16T15:38:31.458477+00:00",
       "source": "The Guardian Technology",
@@ -20008,6 +20131,11 @@
       "source": "BBC World",
       "status": "skipped_stale"
     },
+    "c0588f89b67b8afa62d3e42acbeea3177c9a87cebfe5dc94106a31380dee2ec1": {
+      "seen_at": "2026-12-09T03:44:18.698270+00:00",
+      "source": "BBC Entertainment and Arts",
+      "status": "skipped_stale"
+    },
     "c05d5fb1f0463660e0f1ffbc90b73431a7e882346980fb511e4a0aabe33100c7": {
       "created_at": "2026-11-10T18:58:12.608846+00:00",
       "has_embedded_video": true,
@@ -20606,6 +20734,11 @@
       "source": "The Guardian Environment",
       "status": "skipped_stale"
     },
+    "c5a43e19f40913816c396300f0af5218d09143093f97987d90e3db5e96883384": {
+      "seen_at": "2026-12-09T03:44:18.698270+00:00",
+      "source": "BBC Business",
+      "status": "skipped_stale"
+    },
     "c5a56df9ef05386d870d84e8d51123acdc5fb409a3280ce3b5744173f7b04ae4": {
       "seen_at": "2026-10-20T06:46:53.923558+00:00",
       "source": "Google News Science",
@@ -21156,6 +21289,17 @@
       "source": "Google News World",
       "status": "skipped_stale"
     },
+    "ca5d959126cd39503a58da1d0411b8af00cc7da7768e26be9dd22c027a5bc7bf": {
+      "created_at": "2026-12-09T03:44:18.698270+00:00",
+      "has_embedded_video": true,
+      "has_publisher_artwork": true,
+      "publisher": "aljazeera.com",
+      "risk_flag": false,
+      "shopify_article_id": "gid://shopify/Article/669870850285",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/8/slavia-prague-stun-bayern-munich-in-5-3-champions-league-win-in-germany?traffic_source=rss",
+      "status": "published",
+      "title": "Slavia Prague stun Bayern Munich in 5-3 Champions League win in Germany"
+    },
     "ca5e43b179e12f1a949323891ba2536a80daee303dd18100e53b12dd01bdbe4f": {
       "seen_at": "2026-10-18T12:41:54.057892+00:00",
       "source": "Google News Business",
@@ -21548,6 +21692,11 @@
       "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRUlsZVQwRS0xdzNOV09jVzh6NnQzZndNN25GdEQ0YUw1U294ZTZLcm9uNXAtZzBUampmT1pzVDVjUHR1cDNqS3pTM2g1czAwbWo5WHN6bU9tMC1wYXRqSmp5UmNES0xpVlBfRnZkQzVDNVBWMlRrSnpZV3hYb3JNY0pwSXZvUUtYd1BlQmFRU21Nd3p5OVl2Z0pUZkZ2LXVFYlJORDk0M2J3ZDVEaDBTUkt3NnJ1eXJCTFNKRUdRM3REMnhEUnBGMFZzdjIzUmNjSDR0OE5yZw?oc=5",
       "status": "draft",
       "title": "Rep. Ilhan Omar\u2019s lawyers say authorities ignored judge\u2019s restrictions on home search - The Washington Post"
+    },
+    "ce7837f3b32f71410599a57ddf6340aa3dadf44f0598ceca33bd355cbb8c89c7": {
+      "seen_at": "2026-12-09T03:44:18.698270+00:00",
+      "source": "BBC Entertainment and Arts",
+      "status": "skipped_stale"
     },
     "ce78f6fa9ef5a5ec91c8536944ba9f7b89e7fda53ccb5b7c7f1d70b432e98e50": {
       "seen_at": "2026-11-21T14:35:47.501261+00:00",
@@ -24102,6 +24251,11 @@
       "source": "Google News Entertainment",
       "status": "skipped_stale"
     },
+    "e5b1688425bf09c6595473f116c79ef6ace490695b7990e4a0b8d7212d37649d": {
+      "seen_at": "2026-12-09T03:44:18.698270+00:00",
+      "source": "BBC Entertainment and Arts",
+      "status": "skipped_stale"
+    },
     "e5c55093687be57387a7370e28226526bb52200331b48676a017117526343c33": {
       "seen_at": "2026-12-03T09:29:00.257817+00:00",
       "source": "Billboard Pro Music Business",
@@ -24232,6 +24386,11 @@
     "e6dc47c77304d1a4b0bdc38e5d9d93f95ef9c4f1c3a4c3b2dc952e7a0b0ab1b9": {
       "seen_at": "2026-10-23T18:45:13.548852+00:00",
       "source": "BBC Business",
+      "status": "skipped_stale"
+    },
+    "e6e807c15fc874a2452ac2989a8d491b70cb7b047180c7b681d9b30e62dd32bd": {
+      "seen_at": "2026-12-09T03:44:18.698270+00:00",
+      "source": "Billboard Pro Music Business",
       "status": "skipped_stale"
     },
     "e6fafbcf435ceb81aab4e14610af3a716e6b8789ad8ca1fc90d05adf58879c5b": {
@@ -25640,6 +25799,11 @@
       "source": "Billboard Pro Music Business",
       "status": "skipped_stale"
     },
+    "f3efc9f2da3af3e022dff80483fc4a18ba1853402b0e2028b5192be61d15a1c7": {
+      "seen_at": "2026-12-09T03:44:18.698270+00:00",
+      "source": "NPR Arts and Entertainment",
+      "status": "skipped_stale"
+    },
     "f3f98f9cb4735f3ceb3b551aee355c3ea6142508c85174de2bc9bdae1cdcc52a": {
       "seen_at": "2026-11-05T13:15:18.266721+00:00",
       "source": "NPR Business",
@@ -26506,6 +26670,11 @@
       "source": "BBC World",
       "status": "skipped_stale"
     },
+    "fcfa2a02fa25c18480ae10e85075814921676dfe9b801d87622b5bdc64f1a321": {
+      "seen_at": "2026-12-09T03:44:18.698270+00:00",
+      "source": "BBC Entertainment and Arts",
+      "status": "skipped_stale"
+    },
     "fd016d605ca8153274856cd188861c7259992fea1d6dc13dd0e21aad81e934ff": {
       "seen_at": "2026-12-06T15:35:57.562655+00:00",
       "source": "The Guardian Culture",
@@ -26701,6 +26870,11 @@
     "fefbc7cfa54a720a2d3011f741167baa82db2e30d42de3f47b139de7e9da907e": {
       "seen_at": "2026-11-01T07:00:28.338527+00:00",
       "source": "Google News Business",
+      "status": "skipped_stale"
+    },
+    "fefe0b29d4076197fcd23fec92ef9915c67fd470aec6b836b32728fdc0cc7e18": {
+      "seen_at": "2026-12-09T03:44:18.698270+00:00",
+      "source": "BBC Science and Environment",
       "status": "skipped_stale"
     },
     "ff0501dec8e204f83b6b26a1d2b43f4a11440380c5c11221bcdfeda09678add8": {
