@@ -3520,6 +3520,11 @@
       "source": "BBC Entertainment and Arts",
       "status": "skipped_stale"
     },
+    "218d51fe66d3f31a7334a372ab0d6688dd19b0fc21d27ad51eb02c697a13ae0f": {
+      "seen_at": "2026-12-09T22:47:14.289931+00:00",
+      "source": "Rolling Stone Music News",
+      "status": "skipped_stale"
+    },
     "2196e4ab4372d06694b9e69c7c102fc1f79a13733a76171b31c02a669805cdb0": {
       "seen_at": "2026-11-08T07:04:06.879708+00:00",
       "source": "The Guardian Environment",
@@ -4117,6 +4122,11 @@
     "2792ce4b915938783301ebab5b108d81c5a822149720f29be4237dd8b13040c1": {
       "seen_at": "2026-10-18T12:41:54.057892+00:00",
       "source": "Google News World",
+      "status": "skipped_stale"
+    },
+    "27a300c7270482f457b8a66625a022af8b7ef716150220b6e08de36026a65033": {
+      "seen_at": "2026-12-09T22:47:14.289931+00:00",
+      "source": "BBC World",
       "status": "skipped_stale"
     },
     "27a36da23bccab2312f8913f3c4e1cc8a34eea262d9e7c51ee7bdf7bd46a9c80": {
@@ -6654,6 +6664,11 @@
     "40273b59e390562fd8a5f33445e30e2ac788781fc0ab35792960ea1674ab26fd": {
       "seen_at": "2026-10-31T18:48:49.607226+00:00",
       "source": "BBC Entertainment and Arts",
+      "status": "skipped_stale"
+    },
+    "403b6f252c44073498cfc059eba9908779ec5e61a4769f82ab2e9a012b884ba2": {
+      "seen_at": "2026-12-09T22:47:14.289931+00:00",
+      "source": "Rolling Stone Music News",
       "status": "skipped_stale"
     },
     "403bcfdcb0f581475d0c699419b764935179d51cc9194bc09137a913c6e09e15": {
@@ -9515,6 +9530,11 @@
       "source": "NASA News",
       "status": "skipped_stale"
     },
+    "5d84f65110d54d427dc2a5e0a81058e5cf64800783c788ab5a4703dfd08a2f12": {
+      "seen_at": "2026-12-09T22:47:14.289931+00:00",
+      "source": "BBC Entertainment and Arts",
+      "status": "skipped_stale"
+    },
     "5d996523ab3fc2efa690a91119f62f1968f9604a4c9751e8d366aef226a9191a": {
       "seen_at": "2026-11-22T14:29:58.270998+00:00",
       "source": "The Guardian Culture",
@@ -11754,6 +11774,11 @@
       "source": "BBC Science and Environment",
       "status": "skipped_stale"
     },
+    "72e7b3cb4a532606b3ea2317f4513f3e0989fcfc5fae4db8b609d03aff0fa883": {
+      "seen_at": "2026-12-09T22:47:14.289931+00:00",
+      "source": "BBC World",
+      "status": "skipped_stale"
+    },
     "72fd85f9f64512a08ff0f4a845661dd4d4001254ac0033556cab8bce75c3b944": {
       "seen_at": "2026-10-22T06:29:51.905141+00:00",
       "source": "NPR Arts and Entertainment",
@@ -13863,6 +13888,11 @@
     },
     "84c497a0e8f15aaa9004013b7977dcf65b4da6afac21c2c5493249878da78b90": {
       "seen_at": "2026-10-21T18:45:36.006025+00:00",
+      "source": "BBC Entertainment and Arts",
+      "status": "skipped_stale"
+    },
+    "84cddb4161993a0b7948b09abb588d5864922512b2838615dacf70ec783592d9": {
+      "seen_at": "2026-12-09T22:47:14.289931+00:00",
       "source": "BBC Entertainment and Arts",
       "status": "skipped_stale"
     },
@@ -22459,6 +22489,11 @@
       "source": "BBC Business",
       "status": "skipped_stale"
     },
+    "d2fd6e4b7cae849e75c4e9fd61516878623fec77698f960ceeabd3dc26ab4221": {
+      "seen_at": "2026-12-09T22:47:14.289931+00:00",
+      "source": "Variety Music",
+      "status": "skipped_stale"
+    },
     "d30f99379d6416e0adca93391717885527f119031ac188d1aaf9bd34c6996f0a": {
       "seen_at": "2026-11-16T15:38:31.458477+00:00",
       "source": "BBC Entertainment and Arts",
@@ -24885,6 +24920,11 @@
       "status": "draft",
       "title": "Pope Leo leaves hospital after lung cancer operation - The Washington Post"
     },
+    "e82c8c3a486dfa1037ab3e06cdc6efc79ef8fcda282bc47996ca392071c502f8": {
+      "seen_at": "2026-12-09T22:47:14.289931+00:00",
+      "source": "The Guardian Technology",
+      "status": "skipped_stale"
+    },
     "e82d380a21676abe5ff25db7a7d4abdc30e282b1f13dccdd0e842ac69f8429af": {
       "seen_at": "2026-11-21T23:11:19.093182+00:00",
       "source": "The Guardian World",
@@ -26207,6 +26247,11 @@
     "f49925f99012b242856118197e0105d9119d48258d93a7bbf32e38e0d95e8e5d": {
       "seen_at": "2026-11-21T14:35:47.501261+00:00",
       "source": "The Guardian Culture",
+      "status": "skipped_stale"
+    },
+    "f4a451ae733af4bce4336c1a36f3ec07a2a566ca73834eb5a2dbaf19de8aaeb1": {
+      "seen_at": "2026-12-09T22:47:14.289931+00:00",
+      "source": "BBC Technology",
       "status": "skipped_stale"
     },
     "f4af00e11b56ea34a22123856f3d76b8530cbac43a7ae18d9f34d622dc89a4ef": {
