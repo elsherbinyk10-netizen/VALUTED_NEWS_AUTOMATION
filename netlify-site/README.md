@@ -15,5 +15,8 @@ The root workflow `.github/workflows/netlify-news-refresh.yml` runs daily at 05:
 ## Editorial and copyright note
 This site displays attributed headlines and short feed excerpts only, with links to the original publisher. It does not reproduce full articles or third-party images. Check each publisher's feed terms and permissions before commercial use. Automated aggregation is not independent fact-checking; review sensitive or high-impact stories.
 
-## Domain
-The generator is configured for `https://valutednews.com`. Confirm the domain is registered and point its DNS to Netlify before launch. Change `DOMAIN` in `generate_news.py` if using another domain.
+## Domain and deployment settings
+The generator defaults to `https://valutednews.com`. Set the Netlify environment variable `SITE_URL` to your registered canonical HTTPS domain if it differs. Point that domain's DNS to Netlify before launch.
+
+## Site features and privacy
+The homepage includes responsive headline cards and client-side headline search. Security headers are configured in `netlify.toml`. This build does not include third-party advertising scripts, analytics, or tracking pixels. Review feed terms and the privacy notice before launch or monetization.
