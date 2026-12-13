@@ -1,4 +1,5 @@
 from pathlib import Path
+import os
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 import feedparser, html, hashlib, json, re
@@ -10,7 +11,7 @@ NEWS = PUBLIC / "news"
 for folder in (PUBLIC, ASSETS, NEWS):
     folder.mkdir(parents=True, exist_ok=True)
 
-DOMAIN = "https://valutednews.com"
+DOMAIN = os.environ.get("SITE_URL", "https://valutednews.com").rstrip("/")
 FEEDS = [
     ("BBC News", "https://feeds.bbci.co.uk/news/world/rss.xml", "World"),
     ("NPR", "https://feeds.npr.org/1004/rss.xml", "World"),
@@ -72,7 +73,7 @@ css = r"""
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,Segoe UI,sans-serif}a{color:inherit;text-decoration:none}.wrap{max-width:1160px;margin:auto;padding:0 22px}
 .top{background:var(--navy);color:#dce5f1;font-size:12px;padding:7px 0}.mast{background:#fff;border-bottom:1px solid var(--line)}.mastin{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 0}.brand{display:flex;align-items:center;gap:12px}.brand img{width:48px;height:48px}.brand strong{display:block;font-size:27px;letter-spacing:-1px;line-height:1}.tag{font-size:11px;color:var(--muted);letter-spacing:2px;text-transform:uppercase}.nav{display:flex;gap:23px;flex-wrap:wrap;font-size:14px;font-weight:650}.nav a:hover,.read:hover{color:var(--red)}.breaking{background:var(--red);color:white}.breaking .wrap{display:flex;gap:14px;align-items:center;padding-top:9px;padding-bottom:9px;font-size:13px}.breaking b{font-size:11px;letter-spacing:1px}.hero{padding:34px 0 20px}.eyebrow{color:var(--red);font-size:11px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.04;letter-spacing:-2px;margin:8px 0 12px;max-width:780px}.hero p{color:var(--muted);max-width:680px;margin:0}.sectionhead{display:flex;justify-content:space-between;align-items:end;border-bottom:2px solid var(--navy);margin:28px 0 18px;padding-bottom:9px}.sectionhead h2{margin:0;font-size:22px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.card{background:white;border:1px solid var(--line);border-radius:12px;padding:20px;min-height:210px;display:flex;flex-direction:column;box-shadow:0 4px 18px #172b4408}.meta{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.8px;font-weight:750}.meta span{color:var(--red)}.card h3{font-size:19px;line-height:1.3;margin:11px 0}.card p{color:var(--muted);font-size:14px;margin:0 0 15px}.read{margin-top:auto;font-size:13px;font-weight:800;color:var(--blue)}.article{background:#fff;border:1px solid var(--line);border-radius:14px;padding:clamp(22px,5vw,54px);margin:35px auto;max-width:850px}.article h1{font-size:clamp(30px,5vw,48px);line-height:1.12;letter-spacing:-1.5px}.article .summary{font-size:19px;color:#475467}.notice{background:#f0f4f8;border-left:4px solid var(--blue);padding:15px 18px;color:#475467;font-size:14px;margin:24px 0}.footer{margin-top:55px;background:var(--navy);color:#dce5f1;padding:35px 0}.footer small{color:#aebbd0}.footerlinks{display:flex;gap:18px;flex-wrap:wrap;margin:12px 0}.empty{background:white;border-radius:12px;padding:25px;color:var(--muted)}@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.mastin{align-items:flex-start;flex-direction:column}.nav{gap:14px}}@media(max-width:540px){.grid{grid-template-columns:1fr}.brand strong{font-size:24px}.wrap{padding:0 16px}.hero{padding-top:26px}}
 """
-(ASSETS / "style.css").write_text(css, encoding="utf-8")
+(ASSETS / "style.css").write_text(css + "\n" + ".card{transition:transform .18s ease,box-shadow .18s ease}.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px #172b4414}.card:focus-within{outline:2px solid var(--blue);outline-offset:2px}.article .read{display:inline-block;padding:12px 18px;border-radius:8px;background:var(--navy);color:#fff}.article .read:hover{background:var(--red);color:#fff}.nav a:focus-visible,.read:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:3px}\n", encoding="utf-8")
 icon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#101d33"/><path d="M12 15h40v9H22v8h26v9H22v8h30v9H12z" fill="#fff"/><path d="M42 15h10v10H42z" fill="#e33b45"/></svg>'
 (ASSETS / "favicon.svg").write_text(icon, encoding="utf-8")
 (ASSETS / "logo.svg").write_text(icon, encoding="utf-8")
