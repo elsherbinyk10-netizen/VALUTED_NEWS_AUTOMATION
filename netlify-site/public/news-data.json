@@ -1,95 +1,671 @@
 {
-  "updated": "2026-12-18T11:14:25.045839+00:00",
+  "updated": "2026-12-19T10:42:54.896977+00:00",
   "stories": [
+    {
+      "title": "Powerful floods leave 11 dead and more missing in Ecuador",
+      "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Intense flooding in western Ecuadoran towns of San Vicente and Manta is linked to El Nino storms.",
+      "date": "2026-12-19T10:17:20+00:00",
+      "slug": "powerful-floods-leave-11-dead-and-more-missing-in-ecuador-b29e27b"
+    },
+    {
+      "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+      "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
+      "date": "2026-12-19T08:55:02+00:00",
+      "slug": "trump-threatens-to-pull-us-troops-from-south-korea-over-trade-defici-0a26558"
+    },
+    {
+      "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+      "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.",
+      "date": "2026-12-19T08:53:59+00:00",
+      "slug": "we-need-justice-families-mourn-nepali-soldiers-killed-by-israel-in-s-68ab671"
+    },
+    {
+      "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
+      "date": "2026-12-19T08:41:21+00:00",
+      "slug": "israel-launches-large-scale-military-operation-in-occupied-west-bank-5b4c4b7"
+    },
+    {
+      "title": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
+      "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Israeli forces close 50 checkpoints and restrict movement across the territory, claiming unspecified 'security threats'.",
+      "date": "2026-12-19T08:31:49+00:00",
+      "slug": "israeli-army-shuts-roads-tightens-restrictions-across-occupied-west--5b36109"
+    },
+    {
+      "title": "Somali refugees in the US face deportation under new plans",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "US Secretary of State Marco Rubio has cleared the way to deport thousands of Somali refugees without a green card.",
+      "date": "2026-12-19T08:27:11+00:00",
+      "slug": "somali-refugees-in-the-us-face-deportation-under-new-plans-9d4d09b"
+    },
+    {
+      "title": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
+      "url": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Hashem Khudair's modest strawberry farm seeks to revive Gaza's agricultural spirit after years of destruction from war.",
+      "date": "2026-12-19T08:11:10+00:00",
+      "slug": "amid-the-rubble-gaza-s-red-gold-strawberries-grow-again-3a2ab0e"
+    },
+    {
+      "title": "Chinese premiere of Dune: Part Three cancelled",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "date": "2026-12-19T08:04:25+00:00",
+      "slug": "chinese-premiere-of-dune-part-three-cancelled-d69afc5"
+    },
+    {
+      "title": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
+      "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Senior Democrats have accused the Trump administration of waiting until the holidays to push through the reported deal.",
+      "date": "2026-12-19T07:49:57+00:00",
+      "slug": "white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel-ca8893f"
+    },
+    {
+      "title": "US says thousands of Somali refugees could be deported",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "date": "2026-12-19T07:27:23+00:00",
+      "slug": "us-says-thousands-of-somali-refugees-could-be-deported-9d94e31"
+    },
+    {
+      "title": "Diaz scores to put Bayern back on the winning trail against Bremen",
+      "url": "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Vincent Kompany's Bayern Munich are one point behind leaders Borussia Dortmund, who have a game in hand.",
+      "date": "2026-12-19T07:24:33+00:00",
+      "slug": "diaz-scores-to-put-bayern-back-on-the-winning-trail-against-bremen-860524e"
+    },
+    {
+      "title": "UN extends peacekeeping mission in DR Congo for a year",
+      "url": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "France-led UN resolution urges armed groups to halt violence in eastern DRC and calls for Rwandan troop withdrawal.",
+      "date": "2026-12-19T07:17:08+00:00",
+      "slug": "un-extends-peacekeeping-mission-in-dr-congo-for-a-year-7ab7c8c"
+    },
+    {
+      "title": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/thousands-of-arab-nomads-expelled-from-niger-seek-refuge-in-nigeria?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
+      "date": "2026-12-19T07:16:03+00:00",
+      "slug": "thousands-of-arab-nomads-expelled-from-niger-seek-refuge-in-nigeria-9dbb81b"
+    },
+    {
+      "title": "‘I just want my son’: Families of Indian miners reject compensation offer",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/i-just-want-my-son-families-of-indian-miners-reject-compensation-offer?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "The loved ones of Indian miners who are still missing after an explosion last Sunday have rejected compensation.",
+      "date": "2026-12-19T07:07:34+00:00",
+      "slug": "i-just-want-my-son-families-of-indian-miners-reject-compensation-off-1d7c470"
+    },
+    {
+      "title": "‘My son struggles to breathe’: Sudan’s displaced face medicine shortages",
+      "url": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Charitable efforts in Sudan fund vital treatment as medicine prices rise 500% due to conflict and infrastructure damage.",
+      "date": "2026-12-19T06:52:02+00:00",
+      "slug": "my-son-struggles-to-breathe-sudan-s-displaced-face-medicine-shortage-f792f29"
+    },
+    {
+      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The c",
+      "date": "2026-12-19T06:49:56+00:00",
+      "slug": "landslide-kills-21-in-peru-as-el-ni-o-causes-havoc-in-latin-america-fda5d0c"
+    },
+    {
+      "title": "Hull City under investigation by regulator over stadium security disclosure",
+      "url": "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Hull, who play at the 25,000-capacity MKM Stadium, secured promotion to the Premier League last season.",
+      "date": "2026-12-19T06:32:13+00:00",
+      "slug": "hull-city-under-investigation-by-regulator-over-stadium-security-dis-51ce7ec"
+    },
+    {
+      "title": "Who is David Lisnard, the Cannes mayor shaking up French presidential race?",
+      "url": "https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "His pledges to slash public spending and tighten immigration rules are drawing voters from France’s traditional right.",
+      "date": "2026-12-19T06:19:27+00:00",
+      "slug": "who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-2f3cd9a"
+    },
+    {
+      "title": "British man deported from Sweden ended up sleeping rough in UK",
+      "url": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and home A 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and forcibly separated from his wife and his home. Although born in Britain, Charles, an only child with no children himself, d",
+      "date": "2026-12-19T06:00:29+00:00",
+      "slug": "british-man-deported-from-sweden-ended-up-sleeping-rough-in-uk-c8b8a2f"
+    },
+    {
+      "title": "MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title",
+      "url": "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Defender Mathias Laborda scores in the ‌second half as the Vancouver Whitecaps win the 31st MLS Cup.",
+      "date": "2026-12-19T05:45:38+00:00",
+      "slug": "mls-cup-vancouver-whitecaps-beat-new-england-1-0-to-win-first-title-29a9746"
+    },
+    {
+      "title": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
+      "url": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "As wartime prices rise and the economy severely contracts, women are increasingly burdened.",
+      "date": "2026-12-19T05:22:54+00:00",
+      "slug": "shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs-f4c824c"
+    },
+    {
+      "title": "Hegseth casts himself apart from ‘boring’ conservatives",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hegseth-casts-himself-apart-from-boring-conservatives?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "US Defense Secretary Pete Hegseth delivered a campaign-style speech at Turning Point USA’s AmericaFest.",
+      "date": "2026-12-19T05:20:28+00:00",
+      "slug": "hegseth-casts-himself-apart-from-boring-conservatives-f6712df"
+    },
+    {
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "date": "2026-12-19T05:13:33+00:00",
+      "slug": "ukraine-strikes-russian-bridge-to-crimea-russia-says-1c5530f"
+    },
+    {
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+      "publisher": "NASA",
+      "category": "Science",
+      "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional",
+      "date": "2026-12-19T05:05:00+00:00",
+      "slug": "apod-2026-december-19-pinhole-panorama-solargraph-4e88c28"
+    },
+    {
+      "title": "Will Russia attack Europe? Spy agencies on what could happen next",
+      "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regular public messaging from western and Russ",
+      "date": "2026-12-19T05:00:28+00:00",
+      "slug": "will-russia-attack-europe-spy-agencies-on-what-could-happen-next-6931d04"
+    },
+    {
+      "title": "Rubio clears way to deport Somali refugees without permanent residence",
+      "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "US State Department deems Somali refugees who lack green cards a potential threat to national security.",
+      "date": "2026-12-19T04:57:37+00:00",
+      "slug": "rubio-clears-way-to-deport-somali-refugees-without-permanent-residen-e550ec9"
+    },
+    {
+      "title": "US judge bars use of Guantanamo to hold immigrants awaiting deportation",
+      "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Federal law does not permit Homeland Security to use overseas sites as immigration detention centres, judge rules.",
+      "date": "2026-12-19T04:54:24+00:00",
+      "slug": "us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportat-dde4333"
+    },
+    {
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+      "date": "2026-12-19T04:47:47+00:00",
+      "slug": "fiji-extends-state-of-disaster-as-el-ni-o-fuels-severe-drought-f39fe22"
+    },
+    {
+      "title": "Hezbollah supporters launch fireworks toward govt headquarters",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Hezbollah supporters launch fireworks toward govt headquarters",
+      "date": "2026-12-19T04:06:15+00:00",
+      "slug": "hezbollah-supporters-launch-fireworks-toward-govt-headquarters-7efd8b6"
+    },
+    {
+      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+      "date": "2026-12-19T03:33:24+00:00",
+      "slug": "release-of-new-epstein-files-faces-uncertain-path-even-with-new-law--ac6123d"
+    },
+    {
+      "title": "UN to appoint caretaker leader after failing to pick new secretary-general",
+      "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Diplomats say Catherine Pollard has been put forward as interim UN chief as Antonio Guterres's term ends on December 31.",
+      "date": "2026-12-19T03:28:14+00:00",
+      "slug": "un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-g-8b07bc8"
+    },
+    {
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+      "publisher": "NASA",
+      "category": "Science",
+      "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, parti",
+      "date": "2026-12-19T03:21:02+00:00",
+      "slug": "tilt-wing-test-rig-test-1-twtr1-performance-data-42ac5af"
+    },
+    {
+      "title": "Bolivian teachers clash with police at rally against education reforms",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Rural and urban teachers faced tear gas as they protested against reforms to decentralise education in Bolivia.",
+      "date": "2026-12-19T03:16:04+00:00",
+      "slug": "bolivian-teachers-clash-with-police-at-rally-against-education-refor-0fe75cb"
+    },
+    {
+      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+      "date": "2026-12-19T03:10:23+00:00",
+      "slug": "japan-approves-major-defence-spending-boost-in-response-to-strong-se-bff5ec4"
+    },
+    {
+      "title": "Secret burial sites found in Mexico amid outcry over missing",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Mexican authorities and relatives of missing people have located at least 10 burial sites in northern Mexico.",
+      "date": "2026-12-19T03:06:36+00:00",
+      "slug": "secret-burial-sites-found-in-mexico-amid-outcry-over-missing-b2b5871"
+    },
+    {
+      "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
+      "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Sara Duterte also claims her impeachment trial was rigged and says she will wait until next year to decide what to do.",
+      "date": "2026-12-19T02:44:29+00:00",
+      "slug": "philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-prot-4862973"
+    },
+    {
+      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+      "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+      "date": "2026-12-19T01:58:10+00:00",
+      "slug": "how-tulum-s-barefoot-luxury-tourism-boom-went-bust-16cf725"
+    },
+    {
+      "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burd",
+      "date": "2026-12-19T01:17:07+00:00",
+      "slug": "trump-tells-south-korean-president-us-troops-will-be-pulled-unless-t-da03e32"
+    },
+    {
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+      "date": "2026-12-19T00:33:50+00:00",
+      "slug": "spirit-just-fell-out-of-my-body-rihanna-details-crawling-on-floor-as-ad4a361"
+    },
+    {
+      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+      "date": "2026-12-19T00:28:59+00:00",
+      "slug": "i-feel-like-a-beggar-the-financial-burden-cancer-patients-face-in-ke-be86c5f"
+    },
+    {
+      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+      "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+      "date": "2026-12-19T00:16:22+00:00",
+      "slug": "emotional-testimony-and-an-apology-inside-luigi-mangione-s-sentencin-4bfe185"
+    },
+    {
+      "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email , free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year, astronaut Katherine Benne",
+      "date": "2026-12-19T00:16:00+00:00",
+      "slug": "european-space-agency-knocks-back-australia-s-bid-to-send-katherine--6435128"
+    },
+    {
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "date": "2026-12-19T00:12:39+00:00",
+      "slug": "us-soldier-found-guilty-of-wire-fraud-in-400-000-bet-on-maduro-s-ous-e63b225"
+    },
+    {
+      "title": "A little boy's thank you letter takes this Indian film to Oscars",
+      "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
+      "date": "2026-12-19T00:01:55+00:00",
+      "slug": "a-little-boy-s-thank-you-letter-takes-this-indian-film-to-oscars-0c6e057"
+    },
+    {
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "date": "2026-12-18T23:54:54+00:00",
+      "slug": "luigi-mangione-sentenced-to-more-than-35-years-in-prison-for-killing-aca499a"
+    },
+    {
+      "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
+      "publisher": "NPR",
+      "category": "World",
+      "summary": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
+      "date": "2026-12-18T23:51:57+00:00",
+      "slug": "in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-6474932"
+    },
+    {
+      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+      "publisher": "NASA",
+      "category": "Science",
+      "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research",
+      "date": "2026-12-18T23:22:21+00:00",
+      "slug": "space-technology-early-stage-innovations-smallsat-technology-partner-123b701"
+    },
+    {
+      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+      "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
+      "date": "2026-12-18T23:01:59+00:00",
+      "slug": "our-activist-friend-got-10-more-years-in-jail-and-now-he-s-scared-we-814cc6c"
+    },
+    {
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+      "date": "2026-12-18T21:18:24+00:00",
+      "slug": "chile-firefighters-and-forestry-workers-get-long-jail-terms-for-star-3428816"
+    },
+    {
+      "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+      "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday in Los Angeles at the age of 84. “With h",
+      "date": "2026-12-18T20:48:02+00:00",
+      "slug": "genevi-ve-bujold-star-of-anne-of-the-thousand-days-and-coma-dies-age-dcb1479"
+    },
+    {
+      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+      "publisher": "NASA",
+      "category": "Science",
+      "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit o",
+      "date": "2026-12-18T20:21:49+00:00",
+      "slug": "nasa-supported-mission-to-test-cryogenic-propellant-technologies-e4ebd05"
+    },
+    {
+      "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said on Friday. The development comes des",
+      "date": "2026-12-18T20:06:26+00:00",
+      "slug": "equatorial-guinea-could-send-man-deported-by-us-back-to-eritrea-un-w-bf8e6fd"
+    },
+    {
+      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+      "date": "2026-12-18T19:57:35+00:00",
+      "slug": "un-peacekeepers-to-phase-out-lebanon-withdrawal-over-next-year-937d418"
+    },
+    {
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+      "date": "2026-12-18T19:55:02+00:00",
+      "slug": "chinese-chef-liang-jie-cai-who-was-killed-in-subway-attack-remembere-9700025"
+    },
+    {
+      "title": "NASA Takes Quantum Communications to Skies",
+      "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+      "publisher": "NASA",
+      "category": "Science",
+      "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward inco",
+      "date": "2026-12-18T19:22:10+00:00",
+      "slug": "nasa-takes-quantum-communications-to-skies-f74bbf2"
+    },
+    {
+      "title": "First-edition copy of Copernicus’s landmark 1543 book found 30 years after being stolen",
+      "url": "https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "On the Revolutions of the Heavenly Spheres recovered in London after allegedly being smuggled from Poland in 1998 A first-edition copy of Nicolaus Copernicus’s 1543 masterpiece that first argued that the Earth orbits the sun and not the other way round has been recovered thanks to a London rare book dealer nearly 30 ye",
+      "date": "2026-12-18T19:16:22+00:00",
+      "slug": "first-edition-copy-of-copernicus-s-landmark-1543-book-found-30-years-96c5614"
+    },
+    {
+      "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+      "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leader Early screenings in China of Dune: Part Three have reportedly been cancelled after the film’s costume designer cited the Dalai Lama as an inspiration. China’s Film Bureau, the r",
+      "date": "2026-12-18T19:13:43+00:00",
+      "slug": "first-showings-of-dune-part-three-in-china-reportedly-cancelled-afte-281d3ae"
+    },
+    {
+      "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the w",
+      "date": "2026-12-18T17:58:54+00:00",
+      "slug": "guardian-publishes-us-government-records-on-rfk-jr-s-trip-to-samoa-4aa7177"
+    },
+    {
+      "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
+      "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from Egypt to spend her last days with family A 60-year-old Palestinian woman with terminal cancer has been held by Israel for two months without treatment after being detained while crossing back into Gaza from Egypt – where she was undergoing chem",
+      "date": "2026-12-18T17:51:44+00:00",
+      "slug": "palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-f5ef1c7"
+    },
+    {
+      "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
+      "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stopped Canada ’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately led to racial profiling. The landmark ruling related to Queb",
+      "date": "2026-12-18T17:18:16+00:00",
+      "slug": "canada-s-top-court-cites-racial-profiling-in-forbidding-arbitrary-po-40a25e2"
+    },
+    {
+      "title": "Miliband warns US against renewing hostilities against Iran",
+      "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "UK foreign secretary underlines impact of conflict on cost of living during summit of European and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation, Ed Miliband, the UK foreign secretary, said in an attempt to send a clear message to the US",
+      "date": "2026-12-18T17:17:44+00:00",
+      "slug": "miliband-warns-us-against-renewing-hostilities-against-iran-930ae7f"
+    },
+    {
+      "title": "Space Station Festivities",
+      "url": "https://www.nasa.gov/image-article/space-station-festivities/",
+      "publisher": "NASA",
+      "category": "Science",
+      "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
+      "date": "2026-12-18T17:10:13+00:00",
+      "slug": "space-station-festivities-3b7b6d3"
+    },
+    {
+      "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
+      "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Prime minister points finger at predecessor and promises his government will crack down on the violence Israel’s prime minister, Gadi Eisenkot, has said that the country’s far-right opposition is inciting racist violence for political gain, after days of attacks on Palestinian citizens including a bus driver and munici",
+      "date": "2026-12-18T17:00:44+00:00",
+      "slug": "gadi-eisenkot-accuses-israeli-far-right-of-inciting-racist-violence--c942d80"
+    },
+    {
+      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+      "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+      "publisher": "NASA",
+      "category": "Science",
+      "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecra",
+      "date": "2026-12-18T16:56:28+00:00",
+      "slug": "nasa-s-dragonfly-gears-up-to-probe-titan-element-by-element-6e0e7a9"
+    },
+    {
+      "title": "EIC: Earth Science Technology Office",
+      "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+      "publisher": "NASA",
+      "category": "Science",
+      "summary": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore",
+      "date": "2026-12-18T16:00:00+00:00",
+      "slug": "eic-earth-science-technology-office-ff7e09e"
+    },
+    {
+      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+      "publisher": "NASA",
+      "category": "Science",
+      "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase p",
+      "date": "2026-12-18T15:42:24+00:00",
+      "slug": "nasa-announces-new-awards-for-11-innovative-aerospace-concepts-82b6184"
+    },
+    {
+      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+      "publisher": "NASA",
+      "category": "Science",
+      "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-",
+      "date": "2026-12-18T15:27:54+00:00",
+      "slug": "venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-1c24696"
+    },
+    {
+      "title": "German states appoint working group to examine possible AfD ban",
+      "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Twelve of 16 federal states vote in Bundesrat to explore constitutional grounds for prohibition of far-right party Germany’s federal states have voted in favour of examining the feasibility of banning the far-right Alternative für Deutschland, despite concerns that such a move could bolster support for the party, which",
+      "date": "2026-12-18T14:39:08+00:00",
+      "slug": "german-states-appoint-working-group-to-examine-possible-afd-ban-433fb8e"
+    },
+    {
+      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+      "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
+      "date": "2026-12-18T14:21:37+00:00",
+      "slug": "us-fans-enjoy-dunesday-as-blockbuster-films-released-on-same-day-96ac40f"
+    },
+    {
+      "title": "Attempt to widen eligibility of Australia’s PBS subsidy for weight loss drug Wegovy rejected",
+      "url": "https://www.theguardian.com/science/2026/dec/19/glp-1-drugs-obesity-weight-loss-wegovy-rejected",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Use of GLP-1 drugs to manage obesity will continue at Australians’ own cost as manufacturer calls decision ‘disappointing’ Get our breaking news email , free app or daily news podcast Australians using expensive weight-loss drugs to manage obesity will have to continue doing so at private cost, after the nation’s pharm",
+      "date": "2026-12-18T14:00:08+00:00",
+      "slug": "attempt-to-widen-eligibility-of-australia-s-pbs-subsidy-for-weight-l-699f654"
+    },
+    {
+      "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+      "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month Ukrainian drones have attacked the Kerch rail bridge linking the annexed Crimean peninsula to Russia, Moscow said, after similar strikes last month brought down the parallel roadway. The attacks led to a susp",
+      "date": "2026-12-18T13:22:23+00:00",
+      "slug": "ukraine-attacks-kerch-rail-bridge-linking-annexed-crimea-to-russia-171561f"
+    },
+    {
+      "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+      "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit. The National Weather Service issued 10 severe ",
+      "date": "2026-12-18T11:17:06+00:00",
+      "slug": "record-rainfall-in-florida-and-snowfall-in-china-after-earthquake-ca-68698a4"
+    },
     {
       "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
       "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
       "publisher": "The Guardian",
       "category": "World",
-      "summary": "Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story of why he went there Robert F Kennedy Jr flew to Samoa in 2019 as part of an apparent effort to conduct questionable research about vaccines, according to a review of exc",
+      "summary": "Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story of why he went there Guardian publishes US government records on RFK Jr’s trip to Samoa Robert F Kennedy Jr flew to Samoa in 2019 as part of an apparent effort to conduct",
       "date": "2026-12-18T11:00:06+00:00",
       "slug": "rfk-jr-said-a-tragedy-in-samoa-created-a-natural-experiment-then-tri-54e53b5"
     },
     {
-      "title": "Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled'",
+      "title": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
       "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
       "publisher": "NPR",
       "category": "World",
-      "summary": "António Guterres says he's \"deeply troubled by the state of our world,\" but keeps an \"abiding faith in the power of multilateralism,\" as he prepares to leave the job of U.N. chief at the end of the month.",
+      "summary": "Outgoing U.N. Secretary-General António Guterres says despite his deep concerns about the state of the world, he leaves office with an \"abiding faith in the power of multilateralism.\"",
       "date": "2026-12-18T11:00:00+00:00",
-      "slug": "secretary-general-ant-nio-guterres-bids-farewell-to-the-u-n-deeply-t-ed818f7"
-    },
-    {
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
-      "date": "2026-12-18T10:55:10+00:00",
-      "slug": "ukraine-strikes-russian-bridge-to-crimea-moscow-installed-official-s-82ab7b2"
-    },
-    {
-      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "date": "2026-12-18T10:44:25+00:00",
-      "slug": "trump-says-he-has-nothing-to-hide-after-congress-overrides-epstein-f-34dea38"
-    },
-    {
-      "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
-      "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.",
-      "date": "2026-12-18T10:35:35+00:00",
-      "slug": "how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-block-52515c8"
-    },
-    {
-      "title": "Ukraine strikes key bridge that connects Russia with Crimea",
-      "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Kerch Bridge hit again as Russia says military air defences intercepted 341 Ukrainian drones overnight.",
-      "date": "2026-12-18T10:34:43+00:00",
-      "slug": "ukraine-strikes-key-bridge-that-connects-russia-with-crimea-4387163"
-    },
-    {
-      "title": "Ukraine launches fresh strike on Kerch bridge linking annexed Crimea to Russia",
-      "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Train traffic on railway section of the bridge suspended as Russian transport ministry describes ‘overnight attack’ Ukrainian drones on Friday attacked the bridge linking the annexed Crimean peninsula to Russia, Moscow said, after similar strikes last month caused severe damage and halted road traffic. The multibillion",
-      "date": "2026-12-18T10:34:15+00:00",
-      "slug": "ukraine-launches-fresh-strike-on-kerch-bridge-linking-annexed-crimea-73f586f"
-    },
-    {
-      "title": "‘I want my brother back’: Families of missing Indian coal miners despair",
-      "url": "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Families remain in an agonising vigil behind a security barricade, as the death toll rises to 42 after blast.",
-      "date": "2026-12-18T10:32:27+00:00",
-      "slug": "i-want-my-brother-back-families-of-missing-indian-coal-miners-despai-9c2e3da"
-    },
-    {
-      "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
-      "url": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "New security plan cites China as ‘greatest strategic challenge’ amid rising tensions over Taiwan Strait Japan must be prepared to endure a long conflict in an increasingly unstable world, its government has said in a new security and defence plan, with the war in Ukraine and renewed Chinese pressure on Taiwan fuelling ",
-      "date": "2026-12-18T10:14:12+00:00",
-      "slug": "japan-announces-record-defence-spending-as-it-tells-citizens-to-prep-84ff686"
-    },
-    {
-      "title": "UK plans to abolish 700-year-old House of Lords: What happens next?",
-      "url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Labour leaders, as far back as the early 1900s, have sought to eliminate the unelected House of Lords.",
-      "date": "2026-12-18T10:10:17+00:00",
-      "slug": "uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next-8ad2da8"
+      "slug": "u-n-chief-ant-nio-guterres-bids-farewell-deeply-troubled-by-the-stat-4945688"
     },
     {
       "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
@@ -101,58 +677,22 @@
       "slug": "as-data-centers-boom-in-brazil-some-brazilians-worry-about-climate-i-6262ad7"
     },
     {
-      "title": "India mine blast exposes safety lapses as death toll climbs",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
-      "publisher": "Al Jazeera",
+      "title": "After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account",
+      "publisher": "NPR",
       "category": "World",
-      "summary": "Six days after a coal mine explosion in eastern India, the death toll has risen to 42.",
-      "date": "2026-12-18T09:45:03+00:00",
-      "slug": "india-mine-blast-exposes-safety-lapses-as-death-toll-climbs-e849654"
+      "summary": "World Central Kitchen founder José Andrés reflects on his latest visit to Gaza and what it will take to rebuild.",
+      "date": "2026-12-18T09:11:00+00:00",
+      "slug": "after-a-rare-glimpse-inside-gaza-jos-andr-s-says-reconstruction-cann-53f8979"
     },
     {
-      "title": "In the country that renamed Christmas, what place is left for the Church?",
-      "url": "https://www.aljazeera.com/features/longform/2026/12/18/in-the-country-that-renamed-christmas-what-place-is-left-for-the-church?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "In Uruguay, the Church retains a social role, even as its influence over public life and personal choices has waned.",
-      "date": "2026-12-18T09:34:04+00:00",
-      "slug": "in-the-country-that-renamed-christmas-what-place-is-left-for-the-chu-e0ef5cb"
-    },
-    {
-      "title": "Right-wing pro-Netanyahu protests turn violent; Israel arrests 11",
-      "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "The former PM bears responsibility for 'rampant' post-election violence, says the new government.",
-      "date": "2026-12-18T09:12:12+00:00",
-      "slug": "right-wing-pro-netanyahu-protests-turn-violent-israel-arrests-11-4e68f9d"
-    },
-    {
-      "title": "British Prime Minister proposes abolishing the unelected House of Lords",
+      "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
       "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
       "publisher": "NPR",
       "category": "World",
-      "summary": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of parliament with an elected \"Senate of the Nations and Regions.\"",
+      "summary": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected \"Senate of the Nations and Regions.\"",
       "date": "2026-12-18T09:06:24+00:00",
-      "slug": "british-prime-minister-proposes-abolishing-the-unelected-house-of-lo-f3073dd"
-    },
-    {
-      "title": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Former Philippine VP Sara Duterte said her impeachment came as no surprise, and that she hadn’t lobbied senators.",
-      "date": "2026-12-18T08:59:27+00:00",
-      "slug": "philippines-ousted-vp-sara-duterte-calls-impeachment-no-surprise-36c0d10"
-    },
-    {
-      "title": "Japan hikes interest rates to highest level since 1995",
-      "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Bank of Japan lifts key rate to 1.5 percent amid AI boom and higher energy costs.",
-      "date": "2026-12-18T08:44:43+00:00",
-      "slug": "japan-hikes-interest-rates-to-highest-level-since-1995-e395bb1"
+      "slug": "britain-s-prime-minister-proposes-abolishing-the-unelected-house-of--2740a26"
     },
     {
       "title": "Alan Jones can travel freely during months-long wait for verdict in indecent assault case, court hears",
@@ -164,15 +704,6 @@
       "slug": "alan-jones-can-travel-freely-during-months-long-wait-for-verdict-in--e99c3ac"
     },
     {
-      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-      "date": "2026-12-18T08:22:27+00:00",
-      "slug": "extra-counter-terror-resources-could-not-have-prevented-bondi-attack-3682a32"
-    },
-    {
       "title": "Victorian Liberal MP alleged to have groomed teenager sent on leave",
       "url": "https://www.theguardian.com/australia-news/2026/dec/18/victorian-liberal-mp-grooming-allegations-teenager-police-investigation-ntwnfb",
       "publisher": "The Guardian",
@@ -180,24 +711,6 @@
       "summary": "David Kitchen takes leave after Bayswater MP identifies himself as subject of police investigation, rejecting ‘defamatory’ allegations Get our breaking news email , free app or daily news podcast The Victorian premier, Jess Wilson, has ordered one of her party’s newly elected MPs to take leave after police launched an ",
       "date": "2026-12-18T08:18:30+00:00",
       "slug": "victorian-liberal-mp-alleged-to-have-groomed-teenager-sent-on-leave-e2afc80"
-    },
-    {
-      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-      "date": "2026-12-18T08:12:12+00:00",
-      "slug": "japan-lifts-interest-rate-again-ending-the-year-with-most-hikes-sinc-eefa465"
-    },
-    {
-      "title": "World Arabic Language Day: The push to promote Modern Standard Arabic",
-      "url": "https://www.aljazeera.com/features/2026/12/18/world-arabic-language-day-the-push-to-promote-modern-standard-arabic?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "This year, the 'rich linguistic and cultural heritage' of the language spoken by 500 million is being celebrated.",
-      "date": "2026-12-18T08:11:17+00:00",
-      "slug": "world-arabic-language-day-the-push-to-promote-modern-standard-arabic-9532ccd"
     },
     {
       "title": "Museum corrects colonial-era records to recognise Indigenous Australian collectors",
@@ -209,195 +722,6 @@
       "slug": "museum-corrects-colonial-era-records-to-recognise-indigenous-austral-854c213"
     },
     {
-      "title": "Qatar continuing mediation efforts between US and Iran, prime minister says",
-      "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Doha has played key mediation role between Washington and Tehran in efforts to keep dialogue open and avoid escalation.",
-      "date": "2026-12-18T07:57:35+00:00",
-      "slug": "qatar-continuing-mediation-efforts-between-us-and-iran-prime-ministe-dd3aba0"
-    },
-    {
-      "title": "Expert picks apart Trump’s defence of Epstein files veto",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/expert-picks-apart-trumps-defence-of-epstein-files-veto?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Expert picks apart Trump’s defence of Epstein files veto",
-      "date": "2026-12-18T07:54:49+00:00",
-      "slug": "expert-picks-apart-trump-s-defence-of-epstein-files-veto-6ca18eb"
-    },
-    {
-      "title": "UN envoys demand accountability over Israeli killing of peacekeepers",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "UN envoys demand accountability after an Israeli attack on a UN facility killed four Nepalese peacekeepers in Syria.",
-      "date": "2026-12-18T07:49:13+00:00",
-      "slug": "un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers-aa77831"
-    },
-    {
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-      "date": "2026-12-18T07:48:21+00:00",
-      "slug": "elizabeth-holmes-seeks-to-overturn-fraud-conviction-saying-evidence--692aed6"
-    },
-    {
-      "title": "What is the EU Civil Protection Mechanism activated for Serbia’s blast?",
-      "url": "https://www.aljazeera.com/news/2026/12/18/what-is-the-eu-civil-protection-mechanism-activated-for-serbias-blast?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "As European experts arrive in Serbia after deadly blasts, here’s how the EU disaster relief mechanism works.",
-      "date": "2026-12-18T07:47:21+00:00",
-      "slug": "what-is-the-eu-civil-protection-mechanism-activated-for-serbia-s-bla-7dd7e3d"
-    },
-    {
-      "title": "US’s Bessent says the dollar’s reign will endure. Why he’s probably right",
-      "url": "https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "The greenback still has no serious challenger, despite the efforts of Washington's rivals.",
-      "date": "2026-12-18T07:41:40+00:00",
-      "slug": "us-s-bessent-says-the-dollar-s-reign-will-endure-why-he-s-probably-r-a263e61"
-    },
-    {
-      "title": "Real Madrid advance to Copa del Rey last-16 as Vinicius Jr strikes",
-      "url": "https://www.aljazeera.com/sports/2026/12/18/real-madrid-copa-del-rey-avila-vinicius-dumfries-espi-football?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Los Blancos joined Barcelona, Atletico Madrid and defending champions Real Sociedad in the last 16 of the Spanish Cup.",
-      "date": "2026-12-18T07:31:21+00:00",
-      "slug": "real-madrid-advance-to-copa-del-rey-last-16-as-vinicius-jr-strikes-7c2857b"
-    },
-    {
-      "title": "‘Toughest battle of my life’: Helen Haines sends Christmas message to supporters after alleged attack",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/18/mp-helen-haines-christmas-message-after-alleged-attack-ntwnfb",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "The federal member for Indi thanked emergency services and said she was ‘thankful to be alive’ after losing both her legs Get our breaking news email , free app or daily news podcast The independent MP Helen Haines has described her recovery and rehabilitation after she was hit by a car as the “toughest battle of my li",
-      "date": "2026-12-18T07:31:00+00:00",
-      "slug": "toughest-battle-of-my-life-helen-haines-sends-christmas-message-to-s-37c00c5"
-    },
-    {
-      "title": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
-      "url": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Experts anticipate Israel's new government may show greater willingness to advance the stalled Gaza peace plan.",
-      "date": "2026-12-18T07:30:34+00:00",
-      "slug": "israel-s-defence-minister-lieberman-to-meet-board-of-peace-how-will--80c0096"
-    },
-    {
-      "title": "US military strike on boat in the Caribbean kills three people",
-      "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "A fourth such strike in three weeks, with the Trump administration having killed more than 250 people on vessels.",
-      "date": "2026-12-18T07:23:53+00:00",
-      "slug": "us-military-strike-on-boat-in-the-caribbean-kills-three-people-329d4c6"
-    },
-    {
-      "title": "What’s behind Pakistan’s claim of Indian, Afghan support for Baloch rebels?",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/18/whats-behind-pakistans-claim-of-indian-afghan-support-for-baloch-rebels?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Islamabad points to foreign interference, but questions remain over the evidence behind its claims.",
-      "date": "2026-12-18T07:20:47+00:00",
-      "slug": "what-s-behind-pakistan-s-claim-of-indian-afghan-support-for-baloch-r-daad6ad"
-    },
-    {
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-      "date": "2026-12-18T07:06:04+00:00",
-      "slug": "anthropic-unveils-hundreds-of-potential-biological-ai-discoveries-daf51a8"
-    },
-    {
-      "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
-      "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
-      "date": "2026-12-18T07:05:36+00:00",
-      "slug": "sara-duterte-ex-philippines-vice-president-says-she-accepts-impeachm-62233f0"
-    },
-    {
-      "title": "Hundreds of files related to Joanna Howe are being investigated by Adelaide University, court told",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/18/joanna-howe-adelaide-university-abortion-legal-action-fair-work-academic-freedom-ntwnfb",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Anti-abortion campaigner’s lawyer calls seven letters sent by university a ‘form of harassment’ as she continued action against employer in federal court Get our breaking news email , free app or daily news podcast Adelaide University is investigating more than 300 files concerning the anti-abortion activist Joanna How",
-      "date": "2026-12-18T06:58:38+00:00",
-      "slug": "hundreds-of-files-related-to-joanna-howe-are-being-investigated-by-a-96ad30a"
-    },
-    {
-      "title": "Death toll from India coal mine explosion rises to 42",
-      "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Carbon monoxide levels in parts of the mine have exceeded 40 times the permissible limit.",
-      "date": "2026-12-18T06:40:21+00:00",
-      "slug": "death-toll-from-india-coal-mine-explosion-rises-to-42-49e28d8"
-    },
-    {
-      "title": "Former Kosovo PM released after supporters violently confront police",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/former-kosovo-pm-released-after-supporters-violently-confront-police?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Former Kosovo prime minister Ramush Haradinaj has been released after he slapped a ruling party lawmaker in the face.",
-      "date": "2026-12-18T06:38:02+00:00",
-      "slug": "former-kosovo-pm-released-after-supporters-violently-confront-police-88c0ae7"
-    },
-    {
-      "title": "Everton crush Fleetwood Town’s League Cup dream to reach semifinals",
-      "url": "https://www.aljazeera.com/sports/2026/12/18/everton-league-cup-fleetwood-town-semifinals-barry-tarkowski?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Everton will face Man City in the last four as they seek to end a trophy drought stretching back more than 30 years.",
-      "date": "2026-12-18T06:21:35+00:00",
-      "slug": "everton-crush-fleetwood-town-s-league-cup-dream-to-reach-semifinals-a300653"
-    },
-    {
-      "title": "Perseverance Update: The Martian Graffiti Artist",
-      "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
-      "publisher": "NASA",
-      "category": "Science",
-      "summary": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect rock core samples for potential future return to Earth. The rocks of the crater i",
-      "date": "2026-12-18T06:12:30+00:00",
-      "slug": "perseverance-update-the-martian-graffiti-artist-f479de6"
-    },
-    {
-      "title": "FIFA confirms Netflix wins US broadcasting rights for 2030, 2034 World Cups",
-      "url": "https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Netflix wins US rights for the next two editions of the men's World Cup after a bidding war with broadcaster Fox.",
-      "date": "2026-12-18T06:07:13+00:00",
-      "slug": "fifa-confirms-netflix-wins-us-broadcasting-rights-for-2030-2034-worl-3207907"
-    },
-    {
-      "title": "JD Vance is wrong about the NHS",
-      "url": "https://www.aljazeera.com/opinions/2026/12/18/jd-vance-is-wrong-about-the-nhs?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "The UK’s struggling healthcare system still has much to teach the US.",
-      "date": "2026-12-18T06:05:51+00:00",
-      "slug": "jd-vance-is-wrong-about-the-nhs-c40069c"
-    },
-    {
-      "title": "Beyond the journey: Why migrants matter for MENA’s development",
-      "url": "https://www.aljazeera.com/opinions/2026/12/18/beyond-the-journey-why-migrants-matter-for-menas-development?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "On International Migrants Day, we must recognise migrants’ contributions to development.",
-      "date": "2026-12-18T06:04:55+00:00",
-      "slug": "beyond-the-journey-why-migrants-matter-for-mena-s-development-8d127b2"
-    },
-    {
       "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
       "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
       "publisher": "The Guardian",
@@ -405,60 +729,6 @@
       "summary": "Reaching the far end of the mine could take ‌up to five more days with hopes of finding any survivors fading Rescuers battled toxic gases on the sixth day of operations ⁠at an underground coalmine in eastern India on Friday where dozens of workers are trapped after an explosion that has killed 42 people, the government",
       "date": "2026-12-18T05:33:27+00:00",
       "slug": "india-coalmine-explosion-kills-42-as-toxic-gases-impede-rescue-missi-3d8aa30"
-    },
-    {
-      "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
-      "publisher": "NASA",
-      "category": "Science",
-      "summary": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional",
-      "date": "2026-12-18T05:05:00+00:00",
-      "slug": "apod-2026-december-18-candidate-grb-lens-pair-20911ec"
-    },
-    {
-      "title": "A Gold View of the Blue Planet",
-      "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
-      "publisher": "NASA",
-      "category": "Science",
-      "summary": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
-      "date": "2026-12-18T05:01:00+00:00",
-      "slug": "a-gold-view-of-the-blue-planet-0cbe8bb"
-    },
-    {
-      "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "International diplomacy is not akin to a property deal and Trump’s envoys can easily acknowledge Russia’s invasion Steve Witkoff and Jared Kushner were in their element on the Belarus-Ukraine border this week as they oversaw a US-brokered exchange of about 3,400 Ukrainian and Russian prisoners . Witkoff, appointed as D",
-      "date": "2026-12-18T05:00:03+00:00",
-      "slug": "kushner-and-witkoff-s-fanciful-claim-of-neutrality-reveals-all-that--757a2b1"
-    },
-    {
-      "title": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
-      "url": "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Some centres in Saxony-Anhalt say they may have to turn away women fleeing violence before Christmas despite assurance from premier Ulrich Siegmund Women’s shelters in the east German state of Saxony-Anhalt have said their futures remain in doubt despite its far-right premier appearing to reverse a plan to freeze their",
-      "date": "2026-12-18T05:00:03+00:00",
-      "slug": "women-s-shelters-in-afd-run-german-state-fear-for-future-despite-fun-d5b8f4c"
-    },
-    {
-      "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
-      "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Chinese foreign ministry claimed Trump told Xi the US ‘does not support the views and actions’ of Taiwan’s leader The US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to irritate Beijing. After a dinner between the US and Chinese pres",
-      "date": "2026-12-18T03:33:59+00:00",
-      "slug": "us-says-china-quoted-trump-inaccurately-after-remarks-trigger-outrag-72d41cb"
-    },
-    {
-      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
-      "date": "2026-12-18T03:13:59+00:00",
-      "slug": "luigi-mangione-faces-up-to-life-in-prison-at-friday-sentencing-43f7782"
     },
     {
       "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
@@ -470,15 +740,6 @@
       "slug": "analysis-republican-loyalty-to-trump-in-congress-suddenly-comes-cras-168f5b7"
     },
     {
-      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-      "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-      "date": "2026-12-18T02:02:10+00:00",
-      "slug": "board-of-peace-and-cairo-sign-deal-to-train-new-gaza-police-force-in-d9b528f"
-    },
-    {
       "title": "Two Iranian men jailed for spying on UK-based journalists",
       "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
       "publisher": "The Guardian",
@@ -486,69 +747,6 @@
       "summary": "Mostafa Sepahvand and Farhad Javadi Manesh were sentenced to nine years and four years, respectively Two Iranian men were jailed on Thursday for spying on journalists in Britain on behalf of Iran’s ⁠Revolutionary Guards. Mostafa Sepahvand, 41, ⁠and Farhad Manesh, ​46, were convicted last month of carrying out surveilla",
       "date": "2026-12-18T01:34:24+00:00",
       "slug": "two-iranian-men-jailed-for-spying-on-uk-based-journalists-621da8c"
-    },
-    {
-      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-      "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
-      "date": "2026-12-18T01:30:09+00:00",
-      "slug": "judge-orders-release-of-girl-15-arrested-after-fatal-new-york-subway-42be7c7"
-    },
-    {
-      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
-      "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
-      "date": "2026-12-18T00:34:48+00:00",
-      "slug": "tragedy-of-a-social-media-moderator-in-spain-and-her-family-s-fight--044398e"
-    },
-    {
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "date": "2026-12-18T00:32:48+00:00",
-      "slug": "we-have-never-seen-this-many-cyber-attacks-this-is-why-they-re-happe-0220531"
-    },
-    {
-      "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
-      "date": "2026-12-18T00:17:57+00:00",
-      "slug": "his-death-is-still-in-my-mind-survivors-recount-horror-of-nigeria-co-a216604"
-    },
-    {
-      "title": "Amazon versus Walmart – the race for faster delivery",
-      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-      "date": "2026-12-18T00:02:50+00:00",
-      "slug": "amazon-versus-walmart-the-race-for-faster-delivery-007f5b6"
-    },
-    {
-      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
-      "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
-      "publisher": "NASA",
-      "category": "Science",
-      "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost,",
-      "date": "2026-12-17T23:11:51+00:00",
-      "slug": "nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control-f51492a"
-    },
-    {
-      "title": "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Duggan, accused by the US of illegally training Chinese military pilots, faces up to 65 years in prison Get our breaking news email , free app or daily news podcast Daniel Duggan faces up to 65 years in prison and will appear before a US court as soon as Friday, the United States Department of Justice has confirmed, af",
-      "date": "2026-12-17T22:51:33+00:00",
-      "slug": "former-us-marines-pilot-daniel-duggan-accused-of-profound-betrayal-a-ddea8d5"
     },
     {
       "title": "Watch: Why is the US population growing at its lowest rate in history?",
@@ -560,15 +758,6 @@
       "slug": "watch-why-is-the-us-population-growing-at-its-lowest-rate-in-history-155fea4"
     },
     {
-      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-      "date": "2026-12-17T22:13:02+00:00",
-      "slug": "police-sent-to-hq-of-spain-s-far-right-vox-party-in-eu-fraud-inquiry-33516bb"
-    },
-    {
       "title": "The EU fines TikTok $2 billion over its 'addictive' design",
       "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
       "publisher": "NPR",
@@ -576,15 +765,6 @@
       "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
       "date": "2026-12-17T22:09:22+00:00",
       "slug": "the-eu-fines-tiktok-2-billion-over-its-addictive-design-e62ca59"
-    },
-    {
-      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
-      "publisher": "NASA",
-      "category": "Science",
-      "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been m",
-      "date": "2026-12-17T22:05:52+00:00",
-      "slug": "curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark--713eeb5"
     },
     {
       "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
@@ -614,60 +794,6 @@
       "slug": "maduro-s-lawyer-urges-us-judge-to-grant-ousted-venezuelan-president--e4287c6"
     },
     {
-      "title": "Northern Coalsack Nebula",
-      "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
-      "publisher": "NASA",
-      "category": "Science",
-      "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the r",
-      "date": "2026-12-17T17:13:58+00:00",
-      "slug": "northern-coalsack-nebula-ce2ed1e"
-    },
-    {
-      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-      "publisher": "NASA",
-      "category": "Science",
-      "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surfa",
-      "date": "2026-12-17T16:52:46+00:00",
-      "slug": "nasa-updates-exploration-architecture-to-align-with-space-policy-dce1bd5"
-    },
-    {
-      "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
-      "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decision Mark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite company. The opposition leader called the penalty a “slap on ",
-      "date": "2026-12-17T16:38:44+00:00",
-      "slug": "mark-carney-fined-c-100-for-failing-to-disclose-friendship-with-tele-380da1c"
-    },
-    {
-      "title": "Macron condemns Le Pen’s father at ceremony for Holocaust survivor",
-      "url": "https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "President references Jean-Marie Le Pen’s remarks about gas chambers, as far-right politicians attend tribute to Ginette Kolinka against her family’s wishes Emmanuel Macron has condemned as “murderers of memory” those who seek to minimise the role of Nazi gas chambers, during a state tribute to one of France’s last Holo",
-      "date": "2026-12-17T16:09:50+00:00",
-      "slug": "macron-condemns-le-pen-s-father-at-ceremony-for-holocaust-survivor-bc5c345"
-    },
-    {
-      "title": "The store that lost its way: historic Paris emporium BHV facing collapse",
-      "url": "https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Decision to let fast-fashion retailer Shein open outlet in store was ‘beginning of the end’ for many shoppers For the last 170 years, the Bazar de l’Hôtel de Ville department store in central Paris has been a trusted purveyor of the capital’s shopping needs: first DIY, hardware and household items, later fashion, furni",
-      "date": "2026-12-17T15:49:29+00:00",
-      "slug": "the-store-that-lost-its-way-historic-paris-emporium-bhv-facing-colla-e47cfa6"
-    },
-    {
-      "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
-      "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte Philippine senators have found the country’s vice-president, Sara Duterte, guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualify her from running ",
-      "date": "2026-12-17T15:09:39+00:00",
-      "slug": "philippine-senate-convicts-sara-duterte-in-move-that-ends-her-2028-p-97c39a4"
-    },
-    {
       "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
       "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
       "publisher": "NPR",
@@ -677,15 +803,6 @@
       "slug": "trump-vetoes-epstein-bill-and-scotus-to-hear-doj-s-appeal-of-e-jean--c18ef62"
     },
     {
-      "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
-      "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possession Perched above Castries, St Lucia’s capital, and wrapped in lush green foliage, Fr Lambert St Rose’s rectory could easily be mistaken for a tranquil holiday retreat. Yet for the d",
-      "date": "2026-12-17T11:00:40+00:00",
-      "slug": "demonic-activity-is-alive-and-well-the-exorcists-of-the-caribbean-f4e058c"
-    },
-    {
       "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
       "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
       "publisher": "NPR",
@@ -693,123 +810,6 @@
       "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
       "date": "2026-12-17T10:22:33+00:00",
       "slug": "philippine-senators-find-sara-duterte-guilty-of-having-unexplained-w-a30d7c0"
-    },
-    {
-      "title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
-      "url": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "UK and US leaders learned of military action only after bombing began, newly declassified papers show The leaders of the UK and the US only learned their forces were involved in strikes against targets in Iraq in 2001 after the bombs had already begun to fall, it has emerged. Tony Blair, then the UK’s prime minister, a",
-      "date": "2026-12-17T10:00:10+00:00",
-      "slug": "blair-and-bush-caught-short-by-their-forces-strikes-on-iraq-in-2001--fc0c53e"
-    },
-    {
-      "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
-      "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by calling for the repeal of the country’s controversial anti-gay laws . Gen Muhoozi Kainerugaba, the 5",
-      "date": "2026-12-17T09:45:09+00:00",
-      "slug": "museveni-s-son-calls-for-repeal-of-uganda-s-draconian-anti-gay-laws-0d04f18"
-    },
-    {
-      "title": "Four states are suing AI giants. New Mexico's attorney general explains why",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
-      "publisher": "NPR",
-      "category": "World",
-      "summary": "Four states are invoking longstanding law to address the risks of advanced AI. New Mexico Attorney General Raúl Torrez explains their legal strategy.",
-      "date": "2026-12-17T09:26:44+00:00",
-      "slug": "four-states-are-suing-ai-giants-new-mexico-s-attorney-general-explai-0db77ed"
-    },
-    {
-      "title": "Is Cuba next? Trump ramps up pressure on Havana",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio",
-      "publisher": "NPR",
-      "category": "World",
-      "summary": "As U.S. pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.",
-      "date": "2026-12-17T09:21:11+00:00",
-      "slug": "is-cuba-next-trump-ramps-up-pressure-on-havana-e331fa5"
-    },
-    {
-      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-      "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
-      "date": "2026-12-17T07:52:54+00:00",
-      "slug": "watch-moment-trump-s-last-minute-veto-of-epstein-bill-is-read-to-hou-9ef3390"
-    },
-    {
-      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-      "publisher": "NASA",
-      "category": "Science",
-      "summary": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional",
-      "date": "2026-12-17T05:05:00+00:00",
-      "slug": "apod-2026-december-17-geminids-between-winter-walnut-trees-6977aab"
-    },
-    {
-      "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
-      "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims against the German energy company RWE. Three women and one man are filin",
-      "date": "2026-12-17T05:00:05+00:00",
-      "slug": "peruvians-living-with-flood-risk-begin-latest-climate-litigation-aga-d4a3c55"
-    },
-    {
-      "title": "Terra’s Parting Shot",
-      "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-      "publisher": "NASA",
-      "category": "Science",
-      "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
-      "date": "2026-12-17T05:00:00+00:00",
-      "slug": "terra-s-parting-shot-0342974"
-    },
-    {
-      "title": "Two catchy songs, one familiar tune and a $10m dispute",
-      "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know.",
-      "date": "2026-12-17T01:51:07+00:00",
-      "slug": "two-catchy-songs-one-familiar-tune-and-a-10m-dispute-2c50b09"
-    },
-    {
-      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-      "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
-      "date": "2026-12-17T00:30:57+00:00",
-      "slug": "vulnerable-girls-groomed-by-russia-to-poison-soldiers-in-ukraine-931d5cf"
-    },
-    {
-      "title": "Cuba frees 700 prisoners as Trump turns up pressure",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
-      "publisher": "NPR",
-      "category": "World",
-      "summary": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
-      "date": "2026-12-16T23:35:16+00:00",
-      "slug": "cuba-frees-700-prisoners-as-trump-turns-up-pressure-4ae16b3"
-    },
-    {
-      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-      "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-      "publisher": "NASA",
-      "category": "Science",
-      "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. ",
-      "date": "2026-12-16T23:03:19+00:00",
-      "slug": "perseverance-update-thirty-scientists-two-maps-one-crater-rim-55d9ab6"
-    },
-    {
-      "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-      "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
-      "date": "2026-12-16T21:30:21+00:00",
-      "slug": "bbc-verify-breaks-down-cctv-footage-showing-moments-before-deadly-ne-f85683a"
     }
   ]
 }
