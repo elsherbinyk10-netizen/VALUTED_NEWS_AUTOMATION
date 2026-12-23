@@ -1,6 +1,726 @@
 {
-  "updated": "2026-12-22T12:37:29.767961+00:00",
+  "updated": "2026-12-23T12:14:42.374035+00:00",
   "stories": [
+    {
+      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "date": "2026-12-23T12:13:13+00:00",
+      "slug": "russian-strikes-kill-at-least-10-in-ukraine-on-eve-of-christmas-ceas-ba57d48"
+    },
+    {
+      "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
+      "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Having backed Israel’s former PM in election, Trump talked of him in past tense while hosting ‘other guy’ at Mar-a-Lago Donald Trump’s first meeting as president with an Israeli prime minister other than Benjamin Netanyahu has the potential to define the final two years of his presidency. The great loser from the two h",
+      "date": "2026-12-23T11:55:29+00:00",
+      "slug": "eisenkot-meeting-shows-trump-ready-to-move-on-from-netanyahu-4a36537"
+    },
+    {
+      "title": "Why sale of the US Red Cross building to Trump foundation prompted backlash",
+      "url": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "The government says the $25m deal is a cost-saving measure but critics question the sale to a private foundation.",
+      "date": "2026-12-23T11:45:11+00:00",
+      "slug": "why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-b-c800da8"
+    },
+    {
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+      "date": "2026-12-23T11:09:01+00:00",
+      "slug": "kenya-declares-itself-free-of-ebola-after-42-days-with-no-new-cases-3576940"
+    },
+    {
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "date": "2026-12-23T10:59:03+00:00",
+      "slug": "no-immediate-plan-for-further-military-action-in-iran-says-trump-aft-440a118"
+    },
+    {
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
+      "date": "2026-12-23T10:54:54+00:00",
+      "slug": "trump-confirms-deal-to-sell-historic-property-near-white-house-to-hi-f80ba79"
+    },
+    {
+      "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Missile and drone strikes launched hours before Moscow and Kyiv due to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight, plunging Kyiv into darkness and killing at least 10 people across the country, hours before a Christmas truce was due to take effect. The assault on t",
+      "date": "2026-12-23T10:50:06+00:00",
+      "slug": "russian-attacks-on-ukraine-kill-at-least-10-people-before-christmas--ddeffab"
+    },
+    {
+      "title": "Nigel Farage accused of trying to revive his fortunes by demonising Albanians",
+      "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Albania’s PM Edi Rama tells Reform UK leader to ‘drop the lazy scapegoating’, saying he can ‘feel your stress’ UK politics live – latest updates Nigel Farage has become embroiled in a row with the prime minister of Albania, who accused him of trying to revive his political fortunes by “demonising” Albanians. The two be",
+      "date": "2026-12-23T10:47:26+00:00",
+      "slug": "nigel-farage-accused-of-trying-to-revive-his-fortunes-by-demonising--e9eceb6"
+    },
+    {
+      "title": "Israeli attacks kill at least five people in Gaza",
+      "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Muhammed Fathi al-Hafi, who was due to celebrate his engagement ceremony this week, among those killed.",
+      "date": "2026-12-23T10:39:05+00:00",
+      "slug": "israeli-attacks-kill-at-least-five-people-in-gaza-e04ef6a"
+    },
+    {
+      "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+      "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Campaigners say they fear for life of Jimmy Lai, who is serving 20-year sentence under Beijing-imposed national security law Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the pro",
+      "date": "2026-12-23T10:30:22+00:00",
+      "slug": "burnham-urged-to-act-after-jailed-hong-kong-media-tycoon-reportedly--223c4fd"
+    },
+    {
+      "title": "Children killed in Pakistani attack on Afghanistan, says Taliban",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "A Pakistani attack in Afghanistan has killed 12 people, mostly women and children, according to the Taliban government.",
+      "date": "2026-12-23T10:27:45+00:00",
+      "slug": "children-killed-in-pakistani-attack-on-afghanistan-says-taliban-fe95986"
+    },
+    {
+      "title": "First commercial flight departs from Rene Mouawad airport in Lebanon",
+      "url": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "The airport becomes a second hub for international flights from Lebanon.",
+      "date": "2026-12-23T10:26:58+00:00",
+      "slug": "first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon-88cb136"
+    },
+    {
+      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also weighing whethe",
+      "date": "2026-12-23T10:23:24+00:00",
+      "slug": "china-reportedly-considering-rare-earth-export-ban-after-us-curbs-on-52136ca"
+    },
+    {
+      "title": "Dozens killed in second deadly mudslide in Peru in a week",
+      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+      "date": "2026-12-23T10:18:51+00:00",
+      "slug": "dozens-killed-in-second-deadly-mudslide-in-peru-in-a-week-67f3863"
+    },
+    {
+      "title": "Are the US and Israel shifting strategy in the war on Iran?",
+      "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Analysts say sanctions, assassinations and sabotage could become central to efforts to weaken Iran.",
+      "date": "2026-12-23T10:07:28+00:00",
+      "slug": "are-the-us-and-israel-shifting-strategy-in-the-war-on-iran-a8bcd29"
+    },
+    {
+      "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
+      "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "The US president says he has ‘no immediate plan’ on the Iran war, as he meets the Israeli PM at his Mar-a-Lago estate.",
+      "date": "2026-12-23T10:06:54+00:00",
+      "slug": "us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting-7de207f"
+    },
+    {
+      "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
+      "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Ex-central bank governor Dejan Šoškić wins nomination after election that followed nearly two years of protests The Serbian student movement that won a historic election in October has nominated the former central bank governor Dejan Šoškić for prime ⁠minister. Candidates ​backed by student protesters secured a landsli",
+      "date": "2026-12-23T09:41:01+00:00",
+      "slug": "serbia-s-student-movement-picks-new-pm-in-aftermath-of-deadly-factor-9810af8"
+    },
+    {
+      "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Russia has unleashed deadly strikes on Kyiv and Zaporizhzhia, killing civilians, devastating residential areas",
+      "date": "2026-12-23T09:22:23+00:00",
+      "slug": "deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire-a17e2f4"
+    },
+    {
+      "title": "Jake Paul pledges to test ‘titanium jaw’ as barbs fly before Doumbe clash",
+      "url": "https://www.aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "The bout will be Paul’s first since his sixth-round knockout loss to former heavyweight champion Anthony Joshua.",
+      "date": "2026-12-23T09:11:30+00:00",
+      "slug": "jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-cl-2e18826"
+    },
+    {
+      "title": "‘Outrageous’: Florida blacklists EU nations over Israeli settlement curbs",
+      "url": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "The expansion of anti-boycott legislation has been pushed by the Israeli government.",
+      "date": "2026-12-23T08:42:43+00:00",
+      "slug": "outrageous-florida-blacklists-eu-nations-over-israeli-settlement-cur-477bf6c"
+    },
+    {
+      "title": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
+      "url": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Holy Family Church offers refuge and traditions for Gaza Christians facing war's devastation this Christmas season.",
+      "date": "2026-12-23T08:33:21+00:00",
+      "slug": "lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-55bff9a"
+    },
+    {
+      "title": "New Zealand mayor vows to stop drinking at events after threatening journalist",
+      "url": "https://www.theguardian.com/world/2026/dec/23/new-zealand-mayor-auckland-wayne-brown-stop-drinking-threatening-journalist",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Auckland’s Wayne Brown apologises to Anna Fifield and says he will attend anger management counselling The mercurial mayor of New Zealand’s largest city has promised to stop drinking at public functions and attend anger management counselling after threatening to kill a journalist who asked about his ties to China. Auc",
+      "date": "2026-12-23T08:28:44+00:00",
+      "slug": "new-zealand-mayor-vows-to-stop-drinking-at-events-after-threatening--b2a5b91"
+    },
+    {
+      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+      "date": "2026-12-23T08:04:26+00:00",
+      "slug": "uk-renews-calls-for-release-of-jimmy-lai-following-reports-he-is-in--aea4062"
+    },
+    {
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+      "date": "2026-12-23T08:03:46+00:00",
+      "slug": "serbia-s-student-movement-finally-agrees-choice-for-pm-two-months-af-e8c5d75"
+    },
+    {
+      "title": "Christmas tree in Beirut’s Martyrs’ Square set ablaze",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "The Christmas tree in Beirut’s Martyrs’ Square was set ablaze amid ongoing protests, prompting an emergency response",
+      "date": "2026-12-23T07:55:34+00:00",
+      "slug": "christmas-tree-in-beirut-s-martyrs-square-set-ablaze-dac2867"
+    },
+    {
+      "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Israel’s PM Gadi Eisenkot had his first meeting with US President Donald Trump. Al Jazeera’s Alan Fisher reports.",
+      "date": "2026-12-23T07:55:25+00:00",
+      "slug": "did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting-2234125"
+    },
+    {
+      "title": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
+      "url": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Buying US LNG can help Qatar diversify supplies, but long-term economic resilience requires investing beyond gas.",
+      "date": "2026-12-23T07:23:19+00:00",
+      "slug": "qatar-s-hedge-against-hormuz-and-the-opportunity-beyond-it-2b29f96"
+    },
+    {
+      "title": "Pakistan launches deadly air raids on Afghanistan",
+      "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Pakistan says military hit two sites in Afghanistan’s Paktika province, killing 19 members of armed groups.",
+      "date": "2026-12-23T07:05:53+00:00",
+      "slug": "pakistan-launches-deadly-air-raids-on-afghanistan-04f7e64"
+    },
+    {
+      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+      "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Rights groups say US's continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing.",
+      "date": "2026-12-23T06:49:52+00:00",
+      "slug": "us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-carib-3347e7c"
+    },
+    {
+      "title": "Mexican fisherman says SpaceX is hurting his catch",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "A Mexican fisherman says repeated SpaceX rocket launches across the border in Texas are scaring away fish.",
+      "date": "2026-12-23T06:43:04+00:00",
+      "slug": "mexican-fisherman-says-spacex-is-hurting-his-catch-5ec3b36"
+    },
+    {
+      "title": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Rainfall helps calm bushfires in Victoria, South Australia and Tasmania as temperatures drop by up to 20C Get our breaking news email , free app or daily news podcast Sydney has been lashed with severe thunderstorms and damaging winds less than a day after heatwave temperatures were recorded across south-eastern Austra",
+      "date": "2026-12-23T06:42:29+00:00",
+      "slug": "after-the-heatwave-came-the-storms-sydney-battered-by-damaging-winds-ea40aff"
+    },
+    {
+      "title": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
+      "url": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Bashar al-Assad is living an isolated life in Russia, but his extradition is still a longshot, analysts say.",
+      "date": "2026-12-23T06:18:09+00:00",
+      "slug": "syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unl-af6eba1"
+    },
+    {
+      "title": "Why ancient Greece and Rome still matter to the European far right",
+      "url": "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Nazism and fascism evoked their own versions of the ancient past for their agendas – a strategy employed today.",
+      "date": "2026-12-23T06:14:47+00:00",
+      "slug": "why-ancient-greece-and-rome-still-matter-to-the-european-far-right-8999507"
+    },
+    {
+      "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+      "publisher": "NPR",
+      "category": "World",
+      "summary": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
+      "date": "2026-12-23T06:11:14+00:00",
+      "slug": "trump-says-he-and-israel-s-eisenkot-have-no-immediate-plan-for-new-m-184004d"
+    },
+    {
+      "title": "Hezbollah supporters step up protests, block many roads in Lebanon’s Beirut",
+      "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Coordinated roadblocks lead to near-total paralysis of traffic in the capital, shutting bridges and highways.",
+      "date": "2026-12-23T06:07:12+00:00",
+      "slug": "hezbollah-supporters-step-up-protests-block-many-roads-in-lebanon-s--efe7bca"
+    },
+    {
+      "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+      "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form Ancient continental plates are the most stable places on the planet, but now one of them appears to be cracking open. The discovery has been a surprise to geologists and is challenging assumptions about how ",
+      "date": "2026-12-23T06:00:25+00:00",
+      "slug": "a-3-7bn-year-old-continental-core-in-botswana-is-rewriting-plate-tec-c0bb06c"
+    },
+    {
+      "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+      "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "The legendary actor, known for Dirty Harry and Unforgiven, died of natural causes on his ranch in California.",
+      "date": "2026-12-23T05:32:08+00:00",
+      "slug": "clint-eastwood-oscar-winning-hollywood-director-dies-aged-96-fc6b039"
+    },
+    {
+      "title": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
+      "url": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Police say the men hid materials for Molotov cocktails near the company, which makes components used in Ukraine.",
+      "date": "2026-12-23T05:14:58+00:00",
+      "slug": "germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-par-718b8f3"
+    },
+    {
+      "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
+      "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increase North Korea has denounced Japan’s new security strategy, describing its planned military buildup as “reckless” and warning the move could make Japan a target, the country’s state news agency reported on Wednes",
+      "date": "2026-12-23T05:12:59+00:00",
+      "slug": "north-korea-accuses-japan-of-escalating-tensions-with-reckless-milit-076fd97"
+    },
+    {
+      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+      "publisher": "NASA",
+      "category": "Science",
+      "summary": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professio",
+      "date": "2026-12-23T05:05:00+00:00",
+      "slug": "apod-2026-december-23-the-missing-corpse-in-snr-g156-2-5-7-9eefa17"
+    },
+    {
+      "title": "US says all Somali refugees must leave by February 15 or face deportation",
+      "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Over 4,000 legally admitted Somali refugees face February deadline to self-deport or risk immediate removal, DHS warns.",
+      "date": "2026-12-23T04:54:18+00:00",
+      "slug": "us-says-all-somali-refugees-must-leave-by-february-15-or-face-deport-a222e75"
+    },
+    {
+      "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Corporate regulator Asic apologises for disruption to business as blood donor medical records at research institute exposed Get our breaking news email , free app or daily news podcast Australia’s corporate regulator is one of several government bodies that will shut down online services over the Christmas break as the",
+      "date": "2026-12-23T04:42:33+00:00",
+      "slug": "australian-government-bodies-shut-down-online-services-over-christma-0bd1f82"
+    },
+    {
+      "title": "UK man filmed threatening to ‘go to mosque and kill’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "UK police have arrested a 41-year-old man after he was filmed threatening to ‘go to a mosque and kill as many as I can’.",
+      "date": "2026-12-23T04:38:18+00:00",
+      "slug": "uk-man-filmed-threatening-to-go-to-mosque-and-kill-078f63e"
+    },
+    {
+      "title": "Clint Eastwood dead at 96",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "Clint Eastwood, the Hollywood actor and Oscar-winning director has died at 96.",
+      "date": "2026-12-23T04:34:14+00:00",
+      "slug": "clint-eastwood-dead-at-96-71abc1b"
+    },
+    {
+      "title": "Plane’s dicey landing in Las Vegas",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "category": "World",
+      "summary": "A United Airlines plane has had a near miss in Las Vegas as strong winds forced it to abort its landing.",
+      "date": "2026-12-23T03:10:49+00:00",
+      "slug": "plane-s-dicey-landing-in-las-vegas-f9dc828"
+    },
+    {
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+      "date": "2026-12-23T03:03:02+00:00",
+      "slug": "dunesday-lifts-hollywood-box-office-past-10bn-for-first-time-since-p-d4ae590"
+    },
+    {
+      "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Debate on move-on laws delayed as Coalition plan to ram through six pieces of legislation before Christmas falters Get our breaking news email , free app or daily news podcast The Victorian Coalition government’s plan to introduce move-on laws for protesters ahead of the Invasion Day rally on 26 January has been derail",
+      "date": "2026-12-23T02:50:06+00:00",
+      "slug": "jess-wilson-fails-in-bid-to-pass-protest-laws-ahead-of-invasion-day--239b8f6"
+    },
+    {
+      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+      "date": "2026-12-23T01:18:57+00:00",
+      "slug": "india-bangladesh-tensions-simmer-as-hasina-signals-bid-to-return-f807b73"
+    },
+    {
+      "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+      "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot , to Mar-a-Lago for the first meeting since former leader Benjamin Netanyahu was ousted in an election defeat that",
+      "date": "2026-12-23T00:57:38+00:00",
+      "slug": "trump-says-no-immediate-plan-for-iran-action-after-first-meeting-wit-16f5b8d"
+    },
+    {
+      "title": "US homeland security orders Somali refugees to leave country or be deported",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation. Markwayne Mullin, homeland security secretary, said in a social media post on Tuesday: “Somali nationals ​wi",
+      "date": "2026-12-23T00:55:17+00:00",
+      "slug": "us-homeland-security-orders-somali-refugees-to-leave-country-or-be-d-0179c2d"
+    },
+    {
+      "title": "Chile charges Anglo American executives over copper mine river spill",
+      "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Anglo American has blamed the river pollution on an unusual build-up of snow in the Andes followed by a sudden thaw Chile has filed criminal charges against two executives of Anglo American’s local subsidiary and summoned the British mining company’s CEO over a copper mine spill that has threatened the capital’s drinki",
+      "date": "2026-12-23T00:44:34+00:00",
+      "slug": "chile-charges-anglo-american-executives-over-copper-mine-river-spill-9442d0d"
+    },
+    {
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+      "date": "2026-12-23T00:36:26+00:00",
+      "slug": "an-uncontacted-tribe-has-emerged-from-the-amazon-in-brazil-what-shou-2039a28"
+    },
+    {
+      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+      "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
+      "date": "2026-12-23T00:24:28+00:00",
+      "slug": "surrogacy-ban-in-georgia-leaves-couples-racing-to-save-their-embryos-0e5a04b"
+    },
+    {
+      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+      "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
+      "date": "2026-12-23T00:23:56+00:00",
+      "slug": "somalia-s-national-airline-is-back-but-for-how-long-can-it-stay-airb-e77e7d8"
+    },
+    {
+      "title": "Inside Trump's $25m deal to buy American Red Cross building",
+      "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
+      "date": "2026-12-22T23:17:10+00:00",
+      "slug": "inside-trump-s-25m-deal-to-buy-american-red-cross-building-1372b32"
+    },
+    {
+      "title": "‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Women experiencing missed miscarriages could soon pay $25 for treatment they can complete at home Get our breaking news email , free app or daily news podcast Tens of thousands of women are closer to accessing cheaper medication to manage a type of pregnancy loss known as a missed miscarriage. The Pharmaceutical Benefi",
+      "date": "2026-12-22T23:00:15+00:00",
+      "slug": "a-win-for-patients-pregnancy-loss-medication-could-soon-be-listed-on-781a177"
+    },
+    {
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+      "publisher": "NASA",
+      "category": "Science",
+      "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile [",
+      "date": "2026-12-22T22:28:49+00:00",
+      "slug": "nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage-89c66cd"
+    },
+    {
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+      "date": "2026-12-22T22:17:03+00:00",
+      "slug": "new-israeli-pm-eisenkot-meets-trump-for-first-time-with-iran-high-on-83d7443"
+    },
+    {
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+      "publisher": "NASA",
+      "category": "Science",
+      "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after",
+      "date": "2026-12-22T21:57:06+00:00",
+      "slug": "nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module-07a44b0"
+    },
+    {
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+      "publisher": "NASA",
+      "category": "Science",
+      "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roma",
+      "date": "2026-12-22T20:29:55+00:00",
+      "slug": "nasa-s-golden-age-historic-2026-from-moon-to-mars-527b692"
+    },
+    {
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "date": "2026-12-22T20:13:34+00:00",
+      "slug": "spacex-makes-historic-double-catch-of-starship-rocket-0d4061c"
+    },
+    {
+      "title": "What we know about Ukraine's new ballistic missile",
+      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "date": "2026-12-22T20:04:03+00:00",
+      "slug": "what-we-know-about-ukraine-s-new-ballistic-missile-a0d8e26"
+    },
+    {
+      "title": "Former military officer loses challenge against Afghanistan killings inquiry",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/22/former-military-officer-loses-challenge-against-afghanistan-killings-inquiry",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Soldier fails in high court legal case against decision to refuse him access to restricted evidence A former senior military officer who served in Afghanistan has lost a legal challenge against the inquiry looking into allegations of unlawful killings there by British special forces. The soldier, known only as witness ",
+      "date": "2026-12-22T18:17:04+00:00",
+      "slug": "former-military-officer-loses-challenge-against-afghanistan-killings-3cb0b2f"
+    },
+    {
+      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
+      "date": "2026-12-22T18:05:19+00:00",
+      "slug": "johannesburg-mayor-cuts-services-to-nigerian-diplomatic-mission-over-96f1a14"
+    },
+    {
+      "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
+      "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Ministers in new Israeli government have acknowledged ‘human tragedy’ but envoy says essential goods still denied Cold weather inflicts more misery on Gaza - in pictures The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a top UN official said Israel’s new govern",
+      "date": "2026-12-22T18:01:51+00:00",
+      "slug": "12-day-old-boy-dies-in-gaza-as-un-says-eisenkot-government-still-blo-07809c8"
+    },
+    {
+      "title": "Houthis and Yemen government trade blame after strike kills 17",
+      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+      "date": "2026-12-22T17:11:51+00:00",
+      "slug": "houthis-and-yemen-government-trade-blame-after-strike-kills-17-f9f3fb3"
+    },
+    {
+      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+      "date": "2026-12-22T16:41:08+00:00",
+      "slug": "spain-s-supreme-court-upholds-luis-rubiales-conviction-over-world-cu-e49e386"
+    },
+    {
+      "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+      "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to the football legend’s death in 2020. Three defendants were co",
+      "date": "2026-12-22T15:57:53+00:00",
+      "slug": "six-members-of-diego-maradona-s-medical-team-convicted-over-football-7cad5b3"
+    },
+    {
+      "title": "Space Out in the Large Magellanic Cloud",
+      "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+      "publisher": "NASA",
+      "category": "Science",
+      "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. […]",
+      "date": "2026-12-22T15:57:10+00:00",
+      "slug": "space-out-in-the-large-magellanic-cloud-74a3b66"
+    },
+    {
+      "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+      "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following the World Cup final in August 2023. The former president of",
+      "date": "2026-12-22T15:47:35+00:00",
+      "slug": "luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kis-faa3862"
+    },
+    {
+      "title": "Emergency bushfire warning near Ballarat as bushwalkers rescued from Tasman national park",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Operation under way to relocate more than 170 hikers and staff from fire-threatened park, while Launceston sresidents told to take shelter Get our breaking news email , free app or daily news podcast Emergency bushfire warnings have been issued across parts of Victoria, South Australia and Tasmania as millions of peopl",
+      "date": "2026-12-22T15:19:34+00:00",
+      "slug": "emergency-bushfire-warning-near-ballarat-as-bushwalkers-rescued-from-8715202"
+    },
+    {
+      "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people Britain is poised to block Argentina’s bid to join a Pacific trade deal potentially worth billions to its economy in response to the “economic warfare” being waged on the Falkland Isla",
+      "date": "2026-12-22T15:00:06+00:00",
+      "slug": "britain-may-veto-argentina-joining-trade-deal-over-economic-warfare--b54dcc5"
+    },
+    {
+      "title": "As famine looms, the people of the world's youngest nation are losing hope",
+      "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
+      "publisher": "NPR",
+      "category": "World",
+      "summary": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
+      "date": "2026-12-22T14:43:21+00:00",
+      "slug": "as-famine-looms-the-people-of-the-world-s-youngest-nation-are-losing-9386f44"
+    },
+    {
+      "title": "Ex-US ambassador who was spy for Cuba agrees to be stripped of citizenship",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Victor Manuel Rocha’s 2024 conviction revealed one of the longest-running betrayals in US foreign service history A former US ambassador who spent decades working for Cuba as a spy has agreed to be stripped of his citizenship – while also withdrawing a sworn admission that he began working for the Cuban government befo",
+      "date": "2026-12-22T14:18:33+00:00",
+      "slug": "ex-us-ambassador-who-was-spy-for-cuba-agrees-to-be-stripped-of-citiz-47afc85"
+    },
+    {
+      "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+      "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "An Iraqi militant also died in the attack, which Iraq’s prime minister called a ‘blatant violation of international law’ Iran has vowed “a painful revenge” and accused the US of terrorism and violating Iraqi sovereignty after America’s assassination on Monday of three Iranians and one Iraqi militant driving along the B",
+      "date": "2026-12-22T13:27:25+00:00",
+      "slug": "tehran-vows-painful-revenge-after-us-strike-kills-three-iranians-ins-ff8c267"
+    },
+    {
+      "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+      "publisher": "NPR",
+      "category": "World",
+      "summary": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
+      "date": "2026-12-22T13:19:50+00:00",
+      "slug": "china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-cont-08f4242"
+    },
+    {
+      "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+      "publisher": "NPR",
+      "category": "World",
+      "summary": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.",
+      "date": "2026-12-22T13:13:23+00:00",
+      "slug": "north-korean-leader-kim-calls-for-further-expansion-of-nuclear-force-ac0f974"
+    },
+    {
+      "title": "Chinese spies thought to have targeted US news site reporting on national security",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
+      "publisher": "The Guardian",
+      "category": "World",
+      "summary": "Investigation by Hewa Network finds link between attack on the Intercept tip line and Chinese hacking tools Suspected Chinese spies took control of a confidential tip line for a US news website specialising in national security stories, according to an investigation that has led to fresh concerns about cyber-espionage ",
+      "date": "2026-12-22T13:13:07+00:00",
+      "slug": "chinese-spies-thought-to-have-targeted-us-news-site-reporting-on-nat-9c56c6f"
+    },
+    {
+      "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+      "publisher": "NPR",
+      "category": "World",
+      "summary": "Officials believe the hackers seek financial gain, not widespread disruption.",
+      "date": "2026-12-22T13:10:33+00:00",
+      "slug": "australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-4fa5632"
+    },
+    {
+      "title": "Iran blames US for deadly drone strike in Iraq",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "category": "World",
+      "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
+      "date": "2026-12-22T12:47:13+00:00",
+      "slug": "iran-blames-us-for-deadly-drone-strike-in-iraq-df2963f"
+    },
     {
       "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
       "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
@@ -20,60 +740,6 @@
       "slug": "119th-congress-comes-to-a-close-and-trump-aims-to-expand-federal-chi-95da866"
     },
     {
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "date": "2026-12-22T12:11:00+00:00",
-      "slug": "new-israeli-pm-eisenkot-to-meet-trump-for-first-time-with-iran-high--a847a0f"
-    },
-    {
-      "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-      "date": "2026-12-22T11:56:42+00:00",
-      "slug": "us-federal-trade-commission-sues-roblox-and-its-ceo-for-empty-promis-e140921"
-    },
-    {
-      "title": "China decries US disruption of its Latin America ties after visas revoked",
-      "url": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "US imposed visa restrictions on nine individuals across Latin America, alleging ties to Chinese influence campaigns.",
-      "date": "2026-12-22T11:45:55+00:00",
-      "slug": "china-decries-us-disruption-of-its-latin-america-ties-after-visas-re-d885403"
-    },
-    {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-      "date": "2026-12-22T11:42:30+00:00",
-      "slug": "us-congress-passes-ai-chip-export-restrictions-in-wake-of-nvidia-sca-57d1e70"
-    },
-    {
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-      "date": "2026-12-22T11:40:09+00:00",
-      "slug": "nigeria-shuts-border-crossings-after-influx-of-arabs-expelled-from-n-87f3d20"
-    },
-    {
-      "title": "Tribunal overturns order for Mark Latham to pay Sydney MP Alex Greenwich $100,000",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/mark-latham-not-pay-sydney-mp-alex-greenwich-100000-tribunal-ntwnfb",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "New South Wales civil and administrative tribunal (Ncat) finds it lacks authority to judge Latham’s claim of constitutional breach A tribunal has thrown out a previous decision ordering Mark Latham to pay $100,000 to independent Sydney MP Alex Greenwich as compensation for alleged homosexual vilification and workplace ",
-      "date": "2026-12-22T11:29:52+00:00",
-      "slug": "tribunal-overturns-order-for-mark-latham-to-pay-sydney-mp-alex-green-3c30408"
-    },
-    {
       "title": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
       "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
       "publisher": "The Guardian",
@@ -81,141 +747,6 @@
       "summary": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era Archaeologists working at the royal gymnasium in northern Greece where Aristotle once taught Alexander the Great have unearthed a remarkable mosaic that officials have described as one of the finest surv",
       "date": "2026-12-22T11:19:18+00:00",
       "slug": "huge-mosaic-found-at-world-s-first-university-where-aristotle-taught-862020e"
-    },
-    {
-      "title": "India vs Sri Lanka LIVE: First T20 cricket international",
-      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Follow updates with live build-up, toss and team news coverage in our text commentary stream; Sooryavanshi headlines.",
-      "date": "2026-12-22T11:17:23+00:00",
-      "slug": "india-vs-sri-lanka-live-first-t20-cricket-international-c9253e0"
-    },
-    {
-      "title": "‘Our mission was to hold on as long as we could’: 320 days in a bunker on Ukraine’s frontline",
-      "url": "https://www.theguardian.com/world/2026/dec/22/320-days-in-bunker-ukraine-frontline",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Kyrylo and his comrades were prepared to hunker down for up to six weeks. But the time for the relief unit to arrive came and went When Kyrylo and three colleagues from Ukraine’s 65th Brigade approached the frontline position near Zaporizhzhia that they had been ordered to hold, he believed they would be in the dugout ",
-      "date": "2026-12-22T10:56:13+00:00",
-      "slug": "our-mission-was-to-hold-on-as-long-as-we-could-320-days-in-a-bunker--0159ef7"
-    },
-    {
-      "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-      "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Tehran accuses US of carrying out attack on a vehicle in Dhi Qar as Iraq's prime minister orders an investigation.",
-      "date": "2026-12-22T10:54:11+00:00",
-      "slug": "iran-blames-us-for-iraq-strike-that-killed-three-iranians-and-an-ira-e77e815"
-    },
-    {
-      "title": "Is Japan’s $410bn defence overhaul aimed at countering China?",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Tokyo to spend billions on defence as it announces plan amid growing military challenges in the Asia Pacific.",
-      "date": "2026-12-22T10:24:45+00:00",
-      "slug": "is-japan-s-410bn-defence-overhaul-aimed-at-countering-china-95b1aff"
-    },
-    {
-      "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island and bushwalkers rescued",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Operation under way to relocate more than 170 hikers and staff from Tasman national park by boat and helicopter due to fire threat Get our breaking news email , free app or daily news podcast Emergency bushfire warnings have been issued across parts of Victoria, South Australia and Tasmania on Tuesday and an operation ",
-      "date": "2026-12-22T10:19:12+00:00",
-      "slug": "emergency-bushfire-warning-near-ballarat-as-fire-flares-again-on-fli-126e9ea"
-    },
-    {
-      "title": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
-      "url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Spokesman for Iran's foreign ministry says Tehran has also formally conveyed its protest to the UAE government.",
-      "date": "2026-12-22T10:18:30+00:00",
-      "slug": "iran-to-refer-uae-to-un-security-council-over-official-s-claim-on-st-f580733"
-    },
-    {
-      "title": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
-      "url": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Three doctors, two nurses, and a psychologist are awaiting verdict in the trial that lasted six months.",
-      "date": "2026-12-22T09:56:59+00:00",
-      "slug": "argentina-court-to-announce-verdict-in-trial-over-maradona-s-2020-de-a97ae17"
-    },
-    {
-      "title": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
-      "url": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Barrick suspends operations at key copper-gold project as Pakistan claims evidence against India and Afghanistan.",
-      "date": "2026-12-22T09:51:07+00:00",
-      "slug": "canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-a-ebe7bf0"
-    },
-    {
-      "title": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
-      "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Heavy Pacific Northwest snow snarls Christmas travel and knocks out power for hundreds of thousands in Seattle.",
-      "date": "2026-12-22T09:26:52+00:00",
-      "slug": "hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-e0d4ef4"
-    },
-    {
-      "title": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
-      "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Deadlock among world powers has left the United Nations facing a leadership crisis.",
-      "date": "2026-12-22T09:25:20+00:00",
-      "slug": "who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next-eb7fbb5"
-    },
-    {
-      "title": "Singapore jails man who punched passenger for reclining seat on flight",
-      "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
-      "date": "2026-12-22T09:11:43+00:00",
-      "slug": "singapore-jails-man-who-punched-passenger-for-reclining-seat-on-flig-648ac4b"
-    },
-    {
-      "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
-      "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Fighting intensifies around the besieged Yemeni city as UNICEF says 12.2 million children need humanitarian aid.",
-      "date": "2026-12-22T09:07:35+00:00",
-      "slug": "saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famin-4702fe4"
-    },
-    {
-      "title": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
-      "url": "https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Scientists credit cleaner cars for 10-year turnaround but NO 2 levels remain above WHO guidelines in many cities Traffic-related nitrogen dioxide pollution has roughly halved in western European cities over the past decade, a study has found. NO 2 pollution can come from a wide range of sources, from wood-burning stove",
-      "date": "2026-12-22T09:00:02+00:00",
-      "slug": "nitrogen-dioxide-pollution-from-vehicles-has-halved-across-western-e-8eaa47a"
-    },
-    {
-      "title": "The German government risks losing the public on foreign policy",
-      "url": "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "The political centre has lost the language of peace to the fringes on the right and left.",
-      "date": "2026-12-22T08:18:29+00:00",
-      "slug": "the-german-government-risks-losing-the-public-on-foreign-policy-ac6efe6"
-    },
-    {
-      "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
-      "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Iran's Islamic Revolutionary Guard Corps (IRGC) says it targeted a US Patriot missile defence system.",
-      "date": "2026-12-22T08:14:20+00:00",
-      "slug": "kuwait-condemns-iran-attacks-after-irgc-says-it-hit-us-patriot-missi-61cf0ed"
     },
     {
       "title": "Deal to unify Libya after 15 years of east-west division falters over incendiary report",
@@ -227,15 +758,6 @@
       "slug": "deal-to-unify-libya-after-15-years-of-east-west-division-falters-ove-4d29539"
     },
     {
-      "title": "MERS cases confirmed in China: Here’s what you need to know",
-      "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Three people infected with MERS in Urumqi, but the UN health agency has advised against travel restrictions on China.",
-      "date": "2026-12-22T07:55:59+00:00",
-      "slug": "mers-cases-confirmed-in-china-here-s-what-you-need-to-know-6c8172c"
-    },
-    {
       "title": "India bans foreigners from joining anti-government protests",
       "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
@@ -245,85 +767,13 @@
       "slug": "india-bans-foreigners-from-joining-anti-government-protests-e1f7276"
     },
     {
-      "title": "Famine to hit several areas of South Sudan imminently, experts warn",
-      "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
-      "publisher": "Al Jazeera",
+      "title": "Inside the fight to stop Ebola spreading in DR Congo",
+      "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
       "category": "World",
-      "summary": "Famine Review Committee expects it to occur in three largely opposition-held counties of Jonglei State.",
-      "date": "2026-12-22T07:43:20+00:00",
-      "slug": "famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn-c670632"
-    },
-    {
-      "title": "Hack involving Queensland Health affects 30,000 people as cyber-attacks in Australia surge 70% in a year",
-      "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "State Trustees Victoria and JB Hi-Fi among latest organisations to report being affected by hacks Get our breaking news email , free app or daily news podcast The data of nearly 30,000 people and 6,900 businesses have been accessed in a hack involving Queensland Health as security agencies reveal cyber-attacks in Austr",
-      "date": "2026-12-22T07:12:12+00:00",
-      "slug": "hack-involving-queensland-health-affects-30-000-people-as-cyber-atta-fc325df"
-    },
-    {
-      "title": "As the AfD enters power, some in eastern Germany organise to resist",
-      "url": "https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "After a far-right triumph in east Germany, local politicians and activists resist by building on community engagement.",
-      "date": "2026-12-22T07:05:48+00:00",
-      "slug": "as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist-eb0a588"
-    },
-    {
-      "title": "Are Israel’s far-right media outlets and Nation State Law under attack?",
-      "url": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "PM Eisenkot denies plans to repeal the law or shut down far-right media outlets following accusations by Netanyahu.",
-      "date": "2026-12-22T07:02:18+00:00",
-      "slug": "are-israel-s-far-right-media-outlets-and-nation-state-law-under-atta-1b9bc47"
-    },
-    {
-      "title": "Sweden has highest rate of post-Brexit residency rejections in EU, data shows",
-      "url": "https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Country-by-country data analysed by UK Foreign Office reveals one in 10 refused applications were in Sweden British people had a higher chance of being refused post-Brexit residency in Sweden than in any other country in the EU, data shows. Country-by-country data analysed by the UK Foreign Office reveals that one in 1",
-      "date": "2026-12-22T07:00:56+00:00",
-      "slug": "sweden-has-highest-rate-of-post-brexit-residency-rejections-in-eu-da-570eff4"
-    },
-    {
-      "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny Get our breaking news email , free app or daily news podcast As Victoria’s 61st parliament opened, the state’s new premier, Jess Wilson, vowed once again to “get st",
-      "date": "2026-12-22T06:10:55+00:00",
-      "slug": "the-six-bills-jess-wilson-wants-passed-in-victoria-before-christmas-fe3c355"
-    },
-    {
-      "title": "Why cleaning human waste in Pakistan is a question of caste",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/why-cleaning-human-waste-in-pakistan-is-a-question-of-caste?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "They descend into sewers, clear human waste with their bare hands and risk dying from toxic gases.",
-      "date": "2026-12-22T06:01:05+00:00",
-      "slug": "why-cleaning-human-waste-in-pakistan-is-a-question-of-caste-b32db1f"
-    },
-    {
-      "title": "TV drama based on Cachou the poisoned bear sparks row in rural Spain",
-      "url": "https://www.theguardian.com/world/2026/dec/22/matar-a-un-oso-cachou-bear-spain-sparks-row",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Authorities in region where animal died have accused series of peddling rural stereotypes, but makers say it is fictional Authorities in a small region of the Spanish Pyrenees have accused the makers of a new TV drama based on the notorious poisoning of a brown bear of peddling urban-centric “stereotypes and distortion",
-      "date": "2026-12-22T06:00:56+00:00",
-      "slug": "tv-drama-based-on-cachou-the-poisoned-bear-sparks-row-in-rural-spain-9d9fb8b"
-    },
-    {
-      "title": "Human rights experts urge Oman to call off deportation of Guantánamo Yemenis",
-      "url": "https://www.theguardian.com/world/2026/dec/22/human-rights-experts-oman-deportation-guantanamo-yemenis",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "UN panel says moving the 11 men to Yemen despite the dire security conditions would put their lives at grave risk A UN panel of human rights experts has called on Oman to halt the proposed deportation of 11 former Guantánamo prisoners to Yemen, saying it would put their lives at “grave risk”. The 11 Yemeni men have bee",
-      "date": "2026-12-22T06:00:55+00:00",
-      "slug": "human-rights-experts-urge-oman-to-call-off-deportation-of-guant-namo-2c4d664"
+      "summary": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.",
+      "date": "2026-12-22T07:35:32+00:00",
+      "slug": "inside-the-fight-to-stop-ebola-spreading-in-dr-congo-234caed"
     },
     {
       "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
@@ -333,42 +783,6 @@
       "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
       "date": "2026-12-22T06:00:17+00:00",
       "slug": "they-want-to-traumatise-a-generation-iranians-tell-of-escalating-tor-08573b1"
-    },
-    {
-      "title": "Palestine Weekly: New Israeli government talks change, but attacks continue",
-      "url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "In its first full week, Israel's new government pledged restraint. But arrests, settlement approvals, killings carry on.",
-      "date": "2026-12-22T05:30:27+00:00",
-      "slug": "palestine-weekly-new-israeli-government-talks-change-but-attacks-con-9a49f83"
-    },
-    {
-      "title": "UN appoints caretaker chief as search for Guterres successor stalls",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Catherine Pollard will serve as caretaker UN secretary-general from January 1.",
-      "date": "2026-12-22T05:11:45+00:00",
-      "slug": "un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls-8c09934"
-    },
-    {
-      "title": "NASA chief urges Space Force protection amid ‘threatening assets’",
-      "url": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Jared Isaacman calls for the US Space Force to protect moon missions amid observations of 'unsettling things' in space.",
-      "date": "2026-12-22T05:06:16+00:00",
-      "slug": "nasa-chief-urges-space-force-protection-amid-threatening-assets-2b60c52"
-    },
-    {
-      "title": "Death toll rises to 19 as search for Ecuador flood victims continues",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "The death toll from flash floods in Ecuador has more than doubled to 19.",
-      "date": "2026-12-22T05:05:02+00:00",
-      "slug": "death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues-dd5b0a3"
     },
     {
       "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
@@ -389,69 +803,6 @@
       "slug": "ethiopian-refugees-fleeing-fighting-told-to-leave-school-shelters-in-8e98ce0"
     },
     {
-      "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
-      "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Israel's new prime minister faces the challenge of repairing a relationship strained by US political divisions.",
-      "date": "2026-12-22T05:00:41+00:00",
-      "slug": "trump-to-meet-israel-s-eisenkot-in-florida-what-to-expect-ba3750e"
-    },
-    {
-      "title": "One Nation tells members of $16m war chest ahead of next federal election",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/one-nation-16m-war-chest-federal-election-report-ntwnfb",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Exclusive: Unaudited accounts shared with members at federal party’s AGM suggest revenues grew from $4m to $21.9m Get our breaking news email , free app or daily news podcast One Nation has claimed to hold a $16m war chest ahead of the federal election, with registered donations increasing from $2.1m to $11m in just 12",
-      "date": "2026-12-22T04:54:35+00:00",
-      "slug": "one-nation-tells-members-of-16m-war-chest-ahead-of-next-federal-elec-00a88c2"
-    },
-    {
-      "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
-      "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Prime Minister Anthony Albanese vows to protect consumers and businesses, keep supply chains running.",
-      "date": "2026-12-22T04:15:33+00:00",
-      "slug": "australia-s-spy-agency-blames-opportunistic-criminals-for-cyberattac-aaddfc3"
-    },
-    {
-      "title": "UN Security Council backs interim secretary-general",
-      "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
-      "publisher": "NPR",
-      "category": "World",
-      "summary": "The Security Council has failed to agree on who should replace Secretary General Antonio Guterres, so now it is suggesting a caretaker will oversee the world body starting Jan. 1.",
-      "date": "2026-12-22T04:12:42+00:00",
-      "slug": "un-security-council-backs-interim-secretary-general-c77a042"
-    },
-    {
-      "title": "Palestinian man saves puppy after Israeli demolition",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "A Palestinian man rescued a puppy trapped under the rubble of a home demolished by Israel in the Occupied West Bank.",
-      "date": "2026-12-22T03:58:42+00:00",
-      "slug": "palestinian-man-saves-puppy-after-israeli-demolition-f427cdd"
-    },
-    {
-      "title": "New York mass shooter convicted of hate crimes, may face death penalty",
-      "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "category": "World",
-      "summary": "Jury finds Payton Gendron guilty of killing 10 Black people in the 2022 Buffalo supermarket attack.",
-      "date": "2026-12-22T03:40:06+00:00",
-      "slug": "new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalt-34df56b"
-    },
-    {
-      "title": "US passes bill to ban prediction market bets on death and war",
-      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-      "date": "2026-12-22T02:55:57+00:00",
-      "slug": "us-passes-bill-to-ban-prediction-market-bets-on-death-and-war-4328054"
-    },
-    {
       "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
       "url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
@@ -459,357 +810,6 @@
       "summary": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.",
       "date": "2026-12-22T00:34:03+00:00",
       "slug": "i-outgrew-canada-some-africans-are-moving-back-home-but-it-s-not-alw-f1629a2"
-    },
-    {
-      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-      "publisher": "NASA",
-      "category": "Science",
-      "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Neverthele",
-      "date": "2026-12-21T23:43:48+00:00",
-      "slug": "curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-v-109dcc5"
-    },
-    {
-      "title": "Why Canada is asking citizens to keep cash on hand",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
-      "date": "2026-12-21T23:02:47+00:00",
-      "slug": "why-canada-is-asking-citizens-to-keep-cash-on-hand-c3f681b"
-    },
-    {
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "date": "2026-12-21T22:46:57+00:00",
-      "slug": "openai-shuts-down-ai-model-after-it-created-virtual-world-for-weddin-e4b18d5"
-    },
-    {
-      "title": "SpaceX successfully catches booster after Starship rocket launch",
-      "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
-      "date": "2026-12-21T22:13:31+00:00",
-      "slug": "spacex-successfully-catches-booster-after-starship-rocket-launch-b4464b3"
-    },
-    {
-      "title": "NASA Awards Contracts to Expand Moon Base Development",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-      "publisher": "NASA",
-      "category": "Science",
-      "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integrati",
-      "date": "2026-12-21T22:06:50+00:00",
-      "slug": "nasa-awards-contracts-to-expand-moon-base-development-628fb34"
-    },
-    {
-      "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
-      "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Catherine Pollard takes up role for two months as supporters of blocked Emirati candidate Lana Nusseibeh round on Britain The UN security council was forced on Monday to appoint a caretaker secretary general for an initial two months as the British decision to block Lana Nusseibeh, the candidate from the United Arab Em",
-      "date": "2026-12-21T21:56:46+00:00",
-      "slug": "un-forced-to-appoint-caretaker-secretary-general-as-uk-row-with-uae--794c7ac"
-    },
-    {
-      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-      "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
-      "publisher": "NASA",
-      "category": "Science",
-      "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, a",
-      "date": "2026-12-21T21:27:20+00:00",
-      "slug": "nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers-7aeece6"
-    },
-    {
-      "title": "NASA Looks Ahead to Moon Base Mission Control",
-      "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
-      "publisher": "NASA",
-      "category": "Science",
-      "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
-      "date": "2026-12-21T21:05:16+00:00",
-      "slug": "nasa-looks-ahead-to-moon-base-mission-control-36cb3da"
-    },
-    {
-      "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-      "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
-      "publisher": "NASA",
-      "category": "Science",
-      "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
-      "date": "2026-12-21T20:28:21+00:00",
-      "slug": "nasa-learned-how-to-fly-spacecraft-for-decades-on-single-tank-of-fue-3408a8a"
-    },
-    {
-      "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
-      "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
-      "publisher": "NASA",
-      "category": "Science",
-      "summary": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can a",
-      "date": "2026-12-21T20:25:40+00:00",
-      "slug": "2026-the-year-of-extraordinary-science-let-s-take-a-look-back-a5bc3d5"
-    },
-    {
-      "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-      "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
-      "publisher": "NASA",
-      "category": "Science",
-      "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will s",
-      "date": "2026-12-21T19:56:24+00:00",
-      "slug": "spacex-super-heavy-booster-heads-to-launch-pad-bc71e29"
-    },
-    {
-      "title": "Two polar bears killed in Iceland after rare sighting in country",
-      "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-      "date": "2026-12-21T18:58:37+00:00",
-      "slug": "two-polar-bears-killed-in-iceland-after-rare-sighting-in-country-672d5db"
-    },
-    {
-      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-      "date": "2026-12-21T18:35:49+00:00",
-      "slug": "ukrainians-in-tormented-city-see-life-upended-by-russian-strikes-8c33fd5"
-    },
-    {
-      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-      "date": "2026-12-21T17:59:27+00:00",
-      "slug": "large-mosaic-unearthed-at-school-where-aristotle-taught-alexander-th-c309596"
-    },
-    {
-      "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
-      "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
-      "date": "2026-12-21T17:38:19+00:00",
-      "slug": "beirut-port-blast-judge-issues-new-arrest-warrants-for-former-senior-f102b1e"
-    },
-    {
-      "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
-      "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Yair Golan says ‘elected officials are under attack’ after violent far-right protests and incitement by opposition politicians Israel has increased protection for the security minister, Yair Golan, after a week of violent far-right protests and incitement by opposition politicians prompted warnings that Benjamin Netany",
-      "date": "2026-12-21T16:50:44+00:00",
-      "slug": "israel-tightens-minister-s-protection-as-he-warns-of-netanyahu-s-int-201b721"
-    },
-    {
-      "title": "Greenland's PM says plan made in case he was seized by US",
-      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
-      "date": "2026-12-21T16:47:35+00:00",
-      "slug": "greenland-s-pm-says-plan-made-in-case-he-was-seized-by-us-b5c3f9b"
-    },
-    {
-      "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
-      "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, died on Monday aged 72. In a statement a",
-      "date": "2026-12-21T16:37:32+00:00",
-      "slug": "king-of-egyptian-pop-mohamed-mounir-dies-aged-72-3a40410"
-    },
-    {
-      "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-      "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
-      "publisher": "NASA",
-      "category": "Science",
-      "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was a",
-      "date": "2026-12-21T16:36:57+00:00",
-      "slug": "nasa-odyssey-s-final-images-of-mars-show-cratered-landscape-801fdb5"
-    },
-    {
-      "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
-      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Miner says it has halted discharges it blamed on Andes snowmelt and is working to stop more spillage, while president demands ‘exemplary sanctions’ The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a river in Chile, which it blamed on high l",
-      "date": "2026-12-21T16:32:03+00:00",
-      "slug": "anglo-american-mine-s-toxic-spill-into-chilean-river-creates-environ-13c0209"
-    },
-    {
-      "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
-      "publisher": "NASA",
-      "category": "Science",
-      "summary": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
-      "date": "2026-12-21T15:00:28+00:00",
-      "slug": "nasa-s-hubble-data-helps-crack-egg-shaped-dwarf-planet-s-interior-b285e56"
-    },
-    {
-      "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
-      "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Jean-Noël Barrot makes symbolic crossing to criticise Israeli controls on aid shipments amid cold weather in Gaza A 38-day-old girl in Gaza has died of hypothermia, the fourth baby killed by cold in the territory this winter, as France’s foreign minister made a symbolic entry to Gaza to highlight the lack of diplomatic",
-      "date": "2026-12-21T14:31:15+00:00",
-      "slug": "french-foreign-minister-enters-gaza-after-38-day-old-girl-dies-of-hy-4dc4603"
-    },
-    {
-      "title": "Four Seasons singer Frankie Valli dies aged 92",
-      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-      "date": "2026-12-21T13:26:08+00:00",
-      "slug": "four-seasons-singer-frankie-valli-dies-aged-92-e5603e1"
-    },
-    {
-      "title": "European investigators to help Serbia establish cause of deadly explosion",
-      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-      "date": "2026-12-21T13:08:30+00:00",
-      "slug": "european-investigators-to-help-serbia-establish-cause-of-deadly-expl-2bb460f"
-    },
-    {
-      "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
-      "url": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "In 2024, he was awarded a star on the Hollywood Walk of Fame for his work as the frontman for the band the Four Seasons.",
-      "date": "2026-12-21T12:31:25+00:00",
-      "slug": "when-frankie-valli-was-awarded-a-star-on-hollywood-walk-of-fame-09092a3"
-    },
-    {
-      "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-      "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
-      "publisher": "NPR",
-      "category": "World",
-      "summary": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
-      "date": "2026-12-21T12:00:25+00:00",
-      "slug": "trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions-cfeafbc"
-    },
-    {
-      "title": "Escalating US threats against Cuba raise fears of surprise attack",
-      "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Washington sends hundreds of troops for training amid new sanctions, echoing buildup to raid on Venezuela in January The US is beefing up its military posture and escalating its threats against Cuba, sparking fears that Donald Trump could order a surprise attack over the holiday season modelled on the raid in January t",
-      "date": "2026-12-21T10:00:31+00:00",
-      "slug": "escalating-us-threats-against-cuba-raise-fears-of-surprise-attack-4062f07"
-    },
-    {
-      "title": "3 people survive U.S. strike on boat in Eastern Pacific",
-      "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
-      "publisher": "NPR",
-      "category": "World",
-      "summary": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\"",
-      "date": "2026-12-21T09:51:22+00:00",
-      "slug": "3-people-survive-u-s-strike-on-boat-in-eastern-pacific-34d0b2f"
-    },
-    {
-      "title": "Storm Diane batters Spain with 20-metre waves",
-      "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Galicia records 100mph winds, as elsewhere Tanzania is hit by deluge and large parts of US brace for freezing conditions Much of the western coastline of Spain and Portugal has been under a red warning over the weekend, as the passing of Storm Diane brought strong winds and high waves. On Saturday evening, it produced ",
-      "date": "2026-12-21T09:28:17+00:00",
-      "slug": "storm-diane-batters-spain-with-20-metre-waves-c743e99"
-    },
-    {
-      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
-      "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
-      "date": "2026-12-21T06:24:40+00:00",
-      "slug": "the-young-are-dying-drones-carrying-heroin-plague-skies-of-india-s-p-fbf69e1"
-    },
-    {
-      "title": "China confirms first Mers virus cases since 2015, including one death",
-      "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Virus infected three people over 50 with underlying medical conditions in Urumqi, the WHO says China has confirmed three cases of Middle East respiratory syndrome coronavirus (Mers-CoV) infection, including one death, the World Health Organization said. The cases – confirmed in Urumqi, the capital of China’s arid north",
-      "date": "2026-12-21T05:58:56+00:00",
-      "slug": "china-confirms-first-mers-virus-cases-since-2015-including-one-death-fa6c673"
-    },
-    {
-      "title": "We're optimistic about the new Spanish government",
-      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-      "date": "2026-12-21T00:27:51+00:00",
-      "slug": "we-re-optimistic-about-the-new-spanish-government-2e1e7f3"
-    },
-    {
-      "title": "US Senate passes export-control bill amid Nvidia concerns",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its",
-      "date": "2026-12-21T00:19:42+00:00",
-      "slug": "us-senate-passes-export-control-bill-amid-nvidia-concerns-c7afcd6"
-    },
-    {
-      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-      "date": "2026-12-21T00:12:22+00:00",
-      "slug": "drug-carrying-drones-leave-india-s-punjab-gripped-by-fear-and-addict-0d73af9"
-    },
-    {
-      "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and unlawful” renaming of Lake Ontario to Lake America. Amid an escalating trade war with Canada that he",
-      "date": "2026-12-20T23:07:02+00:00",
-      "slug": "trump-sued-over-renaming-lake-ontario-lake-america-in-a-fit-of-pique-a7bba96"
-    },
-    {
-      "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
-      "publisher": "NPR",
-      "category": "World",
-      "summary": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
-      "date": "2026-12-20T22:28:46+00:00",
-      "slug": "hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns-988ac32"
-    },
-    {
-      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "category": "World",
-      "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
-      "date": "2026-12-20T16:23:27+00:00",
-      "slug": "hezbollah-supporters-protest-in-beirut-amid-stand-off-with-lebanese--cc94fd9"
-    },
-    {
-      "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-      "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-      "publisher": "NPR",
-      "category": "World",
-      "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
-      "date": "2026-12-20T14:12:40+00:00",
-      "slug": "pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-cea-2793de3"
-    },
-    {
-      "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
-      "publisher": "The Guardian",
-      "category": "World",
-      "summary": "And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer? Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a doctor in Alberta. Makis, whose research has been publicly supported by Florida’s surgeon general, J",
-      "date": "2026-12-20T14:09:17+00:00",
-      "slug": "how-did-a-doctor-banned-from-practicing-medicine-in-canada-get-licen-4323b4d"
     }
   ]
 }
